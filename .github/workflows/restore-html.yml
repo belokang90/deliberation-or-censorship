@@ -1,0 +1,25 @@
+name: Restore HTML
+on:
+  push:
+    paths:
+      - 'transfer/v9/**'
+permissions:
+  contents: write
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Restore and verify
+        run: |
+          python - <<'PY'
+          import pathlib, hashlib
+          p=pathlib.Path('transfer/v9')
+          data=b''.join(x.read_bytes() for x in sorted(p.glob('part-*.txt')))
+          assert hashlib.sha256(data).hexdigest()==(p/'sha256.txt').read_text().strip()
+          pathlib.Path('index.html').write_bytes(data)
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index.html
+          git commit -m 'v9: restore verified HTML' && git push
