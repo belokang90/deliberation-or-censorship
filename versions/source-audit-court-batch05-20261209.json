@@ -1,0 +1,50 @@
+{
+  "scope": "판결문 원문 텍스트에서 사건번호, 주문, 방송일, 의결일과 제재 수위 문자열 확인.",
+  "rows": [
+    {
+      "filename": "서울행정법원-2024구합72827 (MBC 뉴스데스크 파란색 미세먼지 숫자 1).pdf",
+      "number": "2024구합72827",
+      "id": "2024-총선-10-0072",
+      "caseNumberInHead": true,
+      "order": "1. 피고가 2024. 4. 26. 원고에 대하여 한 제재조치 처분을 취소한다.\r\n2. 소송비용은 피고가 부담한다.",
+      "expectedBroadcastDates": [
+        "2024-02-20",
+        "2024-02-27",
+        "2024-02-29"
+      ],
+      "matchingBroadcastDates": [
+        "2024-02-20",
+        "2024-02-27"
+      ],
+      "decisionDate": "2024-04-04",
+      "decisionDateInText": true,
+      "expectedSanction": "관계자 징계",
+      "sanctionInText": true,
+      "baselineReason": "심의대상 및 규정 적용 오류",
+      "length": 7045
+    },
+    {
+      "filename": "서울행정법원-2024구합78061 (MBC 바이든 자막 보도 과징금).pdf",
+      "number": "2024구합78061",
+      "id": "2024-08-0034",
+      "caseNumberInHead": true,
+      "order": "1. 피고가 2024. 6. 11. 원고에게 한 과징금 30,000,000원의 부과처분을 취소한다.\r\n2. 소송비용은 피고가 부담한다.",
+      "expectedBroadcastDates": [
+        "2022-09-22",
+        "2022-09-22",
+        "2022-09-23"
+      ],
+      "matchingBroadcastDates": [
+        "2022-09-22",
+        "2022-09-22",
+        "2022-09-23"
+      ],
+      "decisionDate": "2024-04-15",
+      "decisionDateInText": false,
+      "expectedSanction": "과징금",
+      "sanctionInText": true,
+      "baselineReason": "처분사유 불인정",
+      "length": 3788
+    }
+  ]
+}
