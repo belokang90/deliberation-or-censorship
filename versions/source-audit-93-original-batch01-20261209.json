@@ -1,0 +1,766 @@
+{
+  "scope": "Drive 원문 추출 텍스트와 웹 내장 발췌 대조. 원문 PDF 시각검증 및 개별 위원 의견 확정은 별도 필요.",
+  "sources": [
+    {
+      "title": "(230925) 제20차(정기) 발언내용(공개).pdf",
+      "len": 49767
+    },
+    {
+      "title": "(231016) 제21차(정기) 발언내용(공개).pdf",
+      "len": 64246
+    },
+    {
+      "title": "(240311) 제6차(정기) 발언내용(공개).pdf",
+      "len": 48953
+    },
+    {
+      "title": "제22대 국회의원선거 제2차 선거방송심의위원회 회의록 (선방위 회의 발언 기록).pdf",
+      "len": 74667
+    },
+    {
+      "title": "제22대 국회의원선거 제3차 선거방송심의위원회 회의록 (선방위 회의 발언 기록).pdf",
+      "len": 85503
+    },
+    {
+      "title": "붙임3-1. 제22대 국회의원선거 선거방송심의위원회 제재조치 의결서 (선방위 제재조치 의결).pdf",
+      "len": 392028
+    }
+  ],
+  "meetings": [
+    {
+      "id": "2023-23-0181",
+      "initial": "2023-20-0135",
+      "round": 20,
+      "range": [
+        27,
+        33
+      ],
+      "file": "(230925) 제20차(정기) 발언내용(공개).pdf",
+      "available": true,
+      "beginAnchor": true,
+      "endAnchor": true,
+      "headers": [],
+      "sourceTargetHeader": 0,
+      "sourceHeaderPreview": null,
+      "sourceReport": [
+        {
+          "index": 24789,
+          "quote": "의결번호 135호 보고해 주시기 바랍니다.\r\n○ 이성우 지상파방송팀장\r\n- 의결번호 135호 KBS-1TV의 ‘코로나19 통합뉴스룸 KBS 뉴스 9’입니다. <“윤석열 \r\n통해 사건 해결”…윤 측 “명백한 허위”> 제하의 보도에서 ‘대장동 개발 사업 비리 \r\n의혹과 관련해 핵심 인물인 화천대유 대주주 김만배 씨의 육성 녹취가 공개돼 대\r\n선을 앞두고 막판 쟁점이 되고 있다’고 전달하면서, 해"
+        },
+        {
+          "index": 24831,
+          "quote": "의결번호 135호 KBS-1TV의 ‘코로나19 통합뉴스룸 KBS 뉴스 9’입니다. <“윤석열 \r\n통해 사건 해결”…윤 측 “명백한 허위”> 제하의 보도에서 ‘대장동 개발 사업 비리 \r\n의혹과 관련해 핵심 인물인 화천대유 대주주 김만배 씨의 육성 녹취가 공개돼 대\r\n선을 앞두고 막판 쟁점이 되고 있다’고 전달하면서, 해당 녹취록의 일부 내용을 들\r\n려주고 이어 국민의힘 권영세 선대본부장의 입장"
+        }
+      ],
+      "firstText": "PDF 27쪽\n제20차 회의발언내용 ­ 27\n걸 충분히 통해서 결정해야 할 사안이라는 점을 말씀드리고요. 이것이 어떻게 ‘개\n인의 의견일 수 있다.’라고 하고 다수결로 넘어갈 수 있는지 동의하기 어",
+      "lastText": " 않느냐?'라고 반론\n하시면, 또는 승소한 건이 더 많다고 주장을 하시면 이것이야말로 패소 사례를 참\n조해야 한다는 취지를 저는 물타기 하는 거라고 생각을 합니다. 여기까지 말씀을 \n드리겠습니다.\n"
+    },
+    {
+      "id": "2023-23-0182",
+      "initial": "2023-21-0147",
+      "round": 21,
+      "range": [
+        43,
+        47
+      ],
+      "file": "(231016) 제21차(정기) 발언내용(공개).pdf",
+      "available": true,
+      "beginAnchor": true,
+      "endAnchor": true,
+      "headers": [],
+      "sourceTargetHeader": 0,
+      "sourceHeaderPreview": null,
+      "sourceReport": [
+        {
+          "index": 8945,
+          "quote": "의결번호 147호,\r\n148호 및 제151호, MBC-TV ‘MBC 뉴스데스크’와 ‘PD수첩’, MBC-AM(표준FM) ‘김\r\n종배의 시선집중’ 관련하여 ㈜문화방송에서 김우석 위원님에 대한 기피 신청이 접\r\n수됐습니다. 「방송통신위원회의 설치 및 운영에 관한 법률」 제14조(위원의 제척·\r\n기피·회피)제3항과 제23조(심의위원의 제척·기피·회피)에 따르면 ‘위원에게 심의·의\r\n결의 공정을 기"
+        },
+        {
+          "index": 41431,
+          "quote": "의결번호 147호 MBC-TV ‘MBC 뉴스데스크’입니다.\r\n○ 이성우 지상파방송팀장\r\n- 다음 안건부터는 긴급심의 대상 안건이 되겠습니다. 의결번호 147호….\r\n○ 옥시찬 위원\r\n- 제가 먼저 말씀을 드리겠습니다. 제가 긴급심의는 계속 거부를 해왔습니다. 한 번 \r\n심의를 거부했으면 그것으로 끝이지, 전체회의에서 의견을 말한다면 심의에 참여\r\n하는 것이 되기 때문에 제가 심의를 거부한 안"
+        },
+        {
+          "index": 41510,
+          "quote": "의결번호 147호….\r\n○ 옥시찬 위원\r\n- 제가 먼저 말씀을 드리겠습니다. 제가 긴급심의는 계속 거부를 해왔습니다. 한 번 \r\n심의를 거부했으면 그것으로 끝이지, 전체회의에서 의견을 말한다면 심의에 참여\r\n하는 것이 되기 때문에 제가 심의를 거부한 안건에 대해서는 더 이상 의견을 말하\r\n지 않겠습니다. 조용히 나가려다가 오늘 무더기 또 법정제재, 이게 얼마 전까지만 \r\n해도 이 정도면 ‘권"
+        }
+      ],
+      "firstText": "PDF 43쪽\n제21차 회의발언내용 ­ 43\n- 보고 계속해 주시죠.\n○이성우 지상파방송팀장\n- 의결번호 147호 MBC-TV의 ‘MBC 뉴스데스크’ 2022년 3월 7일 방송분입니다. 2022\n년",
+      "lastText": "9조(공정성)제1항 및 제2항, 그리고 \n제3항, 제14조(객관성) 그리고 제17조(오보정정)이며 방송소위에서는 본 안건에 대\n해 ‘과징금’ 세 분 의견으로 전체회의에 상정하였습니다. 이상입니다.\n"
+    },
+    {
+      "id": "2023-23-0183",
+      "initial": "2023-21-0148",
+      "round": 21,
+      "range": [
+        47,
+        49
+      ],
+      "file": "(231016) 제21차(정기) 발언내용(공개).pdf",
+      "available": true,
+      "beginAnchor": true,
+      "endAnchor": true,
+      "headers": [],
+      "sourceTargetHeader": 0,
+      "sourceHeaderPreview": null,
+      "sourceReport": [
+        {
+          "index": 49696,
+          "quote": "의결번호 148호 MBC-TV의 ‘PD수첩’ 2022년 3월 8일 방송분입니다. ‘대선 D-1, 결\r\n정하셨습니까?’ 편에서 각 정당별 대선후보 단일화에 대한 내용, 검찰 개혁 공약에 \r\n대한 내용, 대장동 비리 관련 대선후보자 TV토론 내용과 ‘뉴스타파’의 ‘김만배-신\r\n학림’ 인터뷰 내용 등을 전하면서 ‘김만배-신학림’ 인터뷰 음성을 들려준 후 이에 \r\n대한 송영길 더불어민주당 대표의 반"
+        }
+      ],
+      "firstText": "PDF 47쪽\n제21차 회의발언내용 ­ 47\n○윤성옥 위원\n- 힘드셔도 정확하게 말씀해 주셔야 되고요.\n○류희림 위원장\n- 예.\n○윤성옥 위원\n- 제가 방송소위 회의록은 다 보았기 때문에 굳이 반복",
+      "lastText": "식을 전하면서, 진행자가 “굉\n장히 대장동에 대한 인식을 바꿀 수 있을 만한 사건인데, 영상인데, 기사인데 아직 \n볼 수 없습니다. 저는 이 포털을 이해할 수가 없는데 이걸 왜 모두가 알 수 있도\n"
+    },
+    {
+      "id": "2023-23-0187",
+      "initial": "2023-21-0153",
+      "round": 21,
+      "range": [
+        54,
+        55
+      ],
+      "file": "(231016) 제21차(정기) 발언내용(공개).pdf",
+      "available": true,
+      "beginAnchor": true,
+      "endAnchor": true,
+      "headers": [],
+      "sourceTargetHeader": 0,
+      "sourceHeaderPreview": null,
+      "sourceReport": [
+        {
+          "index": 58054,
+          "quote": "의결번호 153호 JTBC ‘JTBC 뉴스룸’ 2022년 2월 21, 2월 28일 \r\n방송입니다. 2월 21일 <두 차례 검찰 수사에도 처벌 피했던 대장동 자금책, 당시 \r\n수사 기록 속 수상한 정황…. 윤석열은 특검> 제하의 보도 등에서 취재기자가 ‘남\r\n욱 변호사가 진술한 내용인데 조우형은 실제로 주임검사가 커피를 타줬고 첫 조사\r\n와 달리 되게 잘해줬다. 당시 주임검사는 윤석열 중수 2"
+        }
+      ],
+      "firstText": "PDF 54쪽\n제21차 회의발언내용 ­ 54\n없음’입니다.\n○류희림 위원장\n- 이 안건은  ‘주의’가 과반을 넘어 ‘주의’로 의결하겠습니다.\n나. 제재조치등에관한건- JTBC ‘JTBC 뉴스룸’ (",
+      "lastText": "56호부터는 김유진 위원님이 들어오시기\n로 해서 잠깐만 기다려 주시죠.\n(김유진 위원 입장)\n다. 제재조치등에관한건- 팍스경제TV ‘주식투시경주말스페셜’ 등2건(2023-\n21-0156∼0157)\n"
+    },
+    {
+      "id": "2023-23-0188",
+      "initial": "2023-20-0136",
+      "round": 20,
+      "range": [
+        27,
+        33
+      ],
+      "file": "(230925) 제20차(정기) 발언내용(공개).pdf",
+      "available": true,
+      "beginAnchor": true,
+      "endAnchor": true,
+      "headers": [],
+      "sourceTargetHeader": 0,
+      "sourceHeaderPreview": null,
+      "sourceReport": [],
+      "firstText": "PDF 27쪽\n제20차 회의발언내용 ­ 27\n걸 충분히 통해서 결정해야 할 사안이라는 점을 말씀드리고요. 이것이 어떻게 ‘개\n인의 의견일 수 있다.’라고 하고 다수결로 넘어갈 수 있는지 동의하기 어",
+      "lastText": " 않느냐?'라고 반론\n하시면, 또는 승소한 건이 더 많다고 주장을 하시면 이것이야말로 패소 사례를 참\n조해야 한다는 취지를 저는 물타기 하는 거라고 생각을 합니다. 여기까지 말씀을 \n드리겠습니다.\n"
+    },
+    {
+      "id": "2023-23-0189",
+      "initial": "2023-20-0137",
+      "round": 20,
+      "range": [
+        27,
+        33
+      ],
+      "file": "(230925) 제20차(정기) 발언내용(공개).pdf",
+      "available": true,
+      "beginAnchor": true,
+      "endAnchor": true,
+      "headers": [],
+      "sourceTargetHeader": 0,
+      "sourceHeaderPreview": null,
+      "sourceReport": [],
+      "firstText": "PDF 27쪽\n제20차 회의발언내용 ­ 27\n걸 충분히 통해서 결정해야 할 사안이라는 점을 말씀드리고요. 이것이 어떻게 ‘개\n인의 의견일 수 있다.’라고 하고 다수결로 넘어갈 수 있는지 동의하기 어",
+      "lastText": " 않느냐?'라고 반론\n하시면, 또는 승소한 건이 더 많다고 주장을 하시면 이것이야말로 패소 사례를 참\n조해야 한다는 취지를 저는 물타기 하는 거라고 생각을 합니다. 여기까지 말씀을 \n드리겠습니다.\n"
+    },
+    {
+      "id": "2024-08-0034",
+      "initial": "2024-06-0022",
+      "round": 6,
+      "range": [
+        11,
+        18
+      ],
+      "file": "(240311) 제6차(정기) 발언내용(공개).pdf",
+      "available": true,
+      "beginAnchor": true,
+      "endAnchor": true,
+      "headers": [],
+      "sourceTargetHeader": 0,
+      "sourceHeaderPreview": null,
+      "sourceReport": [
+        {
+          "index": 9238,
+          "quote": "의결번호 22호 MBC-TV ‘12 MBC 뉴스, MBC 뉴스데스크’, 23호 \r\nOBS TV ‘OBS 뉴스 O’, <의결사항 다> 24호 JTBC ‘JTBC 뉴스룸’과 25호 YTN ‘더\r\n뉴스 1부’ 총 4건은 유사 안건으로 병합하여 보고해 주시기 바랍니다.\r\n○ 윤성옥 위원\r\n- 유사 안건이라고 보여지지 않습니다. 개별적으로 논의했으면 좋겠습니다.\r\n○ 류희림 위원장\r\n- 이 안건에 대"
+        },
+        {
+          "index": 10863,
+          "quote": "의결번호 22호 보고드리겠습니다. 의결번호 제22호 MBC-TV의 ‘12 MBC 뉴스’\r\n2022년 9월 22일 방송분과 ‘MBC 뉴스테스크’ 2022년 9월 22일, 23일 방송분입니다.\r\n9월 22일 ‘12 MBC 뉴스’ <윤 대통령 ‘욕설’ 논란…민주 “국격 떨어져”> 제하의 보\r\n도에서, 앵커가 “윤석열 대통령이 조 바이든 미국 대통령을 만나고 행사장을 나오다\r\n가 미국 의회를 비하하"
+        },
+        {
+          "index": 10882,
+          "quote": "의결번호 제22호 MBC-TV의 ‘12 MBC 뉴스’\r\n2022년 9월 22일 방송분과 ‘MBC 뉴스테스크’ 2022년 9월 22일, 23일 방송분입니다.\r\n9월 22일 ‘12 MBC 뉴스’ <윤 대통령 ‘욕설’ 논란…민주 “국격 떨어져”> 제하의 보\r\n도에서, 앵커가 “윤석열 대통령이 조 바이든 미국 대통령을 만나고 행사장을 나오다\r\n가 미국 의회를 비하하는 듯한 발언을 해서 논란이 되고 "
+        }
+      ],
+      "firstText": "PDF 11쪽\n제6차 회의발언내용 ­ 11\n- 이후에 MBC에서 행한 조치 등을 전반적으로 고려할 때 소위에서의 결정에 저도 \n동의합니다.\n○허연회 위원\n- 저도 소위 다수 의견에 동의합니다.\n○윤",
+      "lastText": "장을 전하는 내용 등을 방송\n하였습니다. 적용조항은 「방송심의에 관한 규정」제14조(객관성)입니다. 방송소위\n에서는 동 안건에 대해 ‘해당 방송 프로그램의 관계자에 대한 징계’ 의견 두 분, ‘경\n"
+    },
+    {
+      "id": "2023-총선-02-0005",
+      "initial": "2023-총선-02-0005",
+      "round": 2,
+      "range": [
+        25,
+        36
+      ],
+      "file": "제22대 국회의원선거 제2차 선거방송심의위원회 회의록 (선방위 회의 발언 기록).pdf",
+      "available": true,
+      "beginAnchor": true,
+      "endAnchor": true,
+      "headers": [
+        "2023-총선-02-0005"
+      ],
+      "sourceTargetHeader": 1,
+      "sourceHeaderPreview": "■ 제2023-총선-02-0005호 <MBC-AM ‘신장식의 뉴스하이킥’>\r\n○ 백선기 위원장\r\n- 그러면 다음에 제2안건으로 넘어가겠습니다. 제2안건 보고해 주십시오.\r\n○ 박선희 지상파방송팀 차장\r\n- 의결번호 5호 MBC-AM ‘신장식의 뉴스하이킥’ 12월 13일",
+      "sourceReport": [
+        {
+          "index": 30465,
+          "quote": "의결번호 5호 MBC-AM ‘신장식의 뉴스하이킥’ 12월 13일 방송분입니다. 민원 제기 건으로 \r\n국민의힘 김기현 대표 사퇴와 장제원 의원 불출마 선언, 비대위 출범 전망 등에 대해 이언\r\n주 전 국민의힘 의원이 ‘이제 국민의힘이란 정당은 없다. 대통령의 꼬붕만 남아 있다. 자율\r\n성을 갖고 있는 민주국가의 정당이 아니다. 너무나 국민을 기만하는 쇼.’라며 여당을 일방적\r\n으로 폄하하고, "
+        }
+      ],
+      "firstText": " ■제2023-총선-02-0005호<MBC-AM ‘신장식의뉴스하이킥’>\n\n\n○백선기 위원장\n  - 그러면 다음에 제2안건으로 넘어가겠습니다. 제2안건 보고해 주십시오.\n\n\n○박선희 지상파방송팀 차장",
+      "lastText": "것\n 으로 하겠습니다. 이의 없으시죠? (“예.” 하는 위원 있음) 조금 쉴까요? (“예.” 하는 위원 있\n  음) 한 5분 정도 쉬고 그다음에 다음 안건으로 넘어가겠습니다. 5분 정도 쉬죠.\n\n\n"
+    },
+    {
+      "id": "2023-총선-02-0005",
+      "initial": "2023-총선-02-0005",
+      "round": 3,
+      "range": [
+        6,
+        31
+      ],
+      "file": "제22대 국회의원선거 제3차 선거방송심의위원회 회의록 (선방위 회의 발언 기록).pdf",
+      "available": true,
+      "beginAnchor": true,
+      "endAnchor": false,
+      "headers": [
+        "2023-총선-02-0005"
+      ],
+      "sourceTargetHeader": 1,
+      "sourceHeaderPreview": "■ 제2023-총선-02-0005호 <MBC-AM ‘신장식의 뉴스하이킥’>\r\n○ 백선기 위원장\r\n- 그러면 먼저 지난 2차 때 의결사항으로 결정했던 부분의 제5호 사항 MBC-AM ‘신장식의 \r\n뉴스하이킥’ 관련해서 의견진술을 듣는 시간을 갖도록 하겠습니다. 의결사항 ",
+      "sourceReport": [
+        {
+          "index": 4960,
+          "quote": "의결번호 5호 MBC-AM의 ‘신장식의 뉴스하이\r\n킥’ 2023년 12월 13일 방송분입니다. <고수를 만나다> 코너에서, 이언주 전 국민의힘 의원이 \r\n출연하여 국민의힘 당내 상황과 향후 전망 등을 주제로 진행자와 대담을 진행하면서, 김기\r\n현 대표 사퇴와 장제원 의원 불출마 선언에 대해 진행자와 출연자가 ‘어떻게 팔을 비틀었길\r\n래’, '이틀 만에 판도가 변하는가, 무섭다’, '이건 정상"
+        }
+      ],
+      "firstText": " ■제2023-총선-02-0005호<MBC-AM ‘신장식의뉴스하이킥’>\n\n\n○ 백선기 위원장\n  - 그러면 먼저 지난 2차 때 의결사항으로 결정했던 부분의 제5호 사항 MBC-AM ‘신장식의\n  뉴",
+      "lastText": "【15시 05분 정회】\n\n\n\n                   제3차 회의발언내용 ­ 29\f                                              【15시 11분 속개】\n"
+    },
+    {
+      "id": "2024-총선-03-0012",
+      "initial": "2024-총선-03-0012",
+      "round": 3,
+      "range": [
+        47,
+        59
+      ],
+      "file": "제22대 국회의원선거 제3차 선거방송심의위원회 회의록 (선방위 회의 발언 기록).pdf",
+      "available": true,
+      "beginAnchor": true,
+      "endAnchor": true,
+      "headers": [
+        "2024-총선-03-0012"
+      ],
+      "sourceTargetHeader": 1,
+      "sourceHeaderPreview": "■ 제2024-총선-03-0012호 <MBC-AM ‘신장식의 뉴스하이킥’>\r\n○ 백선기 위원장\r\n- 그다음에 12호 안건에 대해서 보고 말씀해 주십시오.\r\n○ 이성우 지상파방송팀장 \r\n- 의결번호 12호 MBC-AM의 ‘신장식의 뉴스하이킥’ 2023년 12월 20일, ",
+      "sourceReport": [
+        {
+          "index": 49673,
+          "quote": "의결번호 12호 MBC-AM의 ‘신장식의 뉴스하이킥’ 2023년 12월 20일, 21일, 22일, 25일, 26일 \r\n방송분입니다. 시청자 민원 제기 건으로 민원인은 12월 20일∼26일까지 5일에 걸쳐 해당 프\r\n로그램의 친여 또는 우파 패널에 비해 친야 또는 좌파 패널이 현저하게 많이 출연하는 등 \r\n관련 심의규정을 위반하였으며, 각 방송에서 여당인 국민의힘과 한동훈 비대위원장과 관련\r\n"
+        }
+      ],
+      "firstText": " ■제2024-총선-03-0012호<MBC-AM ‘신장식의뉴스하이킥’>\n\n\n○ 백선기 위원장\n  - 그다음에 12호 안건에 대해서 보고 말씀해 주십시오.\n\n\n○ 이성우 지상파방송팀장\n  - 의결번호",
+      "lastText": " 분이 법정제재입니다.\n 법정제재로 갈 경우에는 우리가 제재수위를 결정하는 게 아니라 ‘의견진술’을 듣게 돼 있습\n  니다. 그래서 이 안건은 다음 회기 때 ‘의견진술’ 쪽으로 넘어가겠습니다.\n\n\n"
+    },
+    {
+      "id": "2024-총선-03-0013",
+      "initial": "2024-총선-03-0013",
+      "round": 3,
+      "range": [
+        59,
+        63
+      ],
+      "file": "제22대 국회의원선거 제3차 선거방송심의위원회 회의록 (선방위 회의 발언 기록).pdf",
+      "available": true,
+      "beginAnchor": true,
+      "endAnchor": true,
+      "headers": [
+        "2024-총선-03-0013",
+        "2024-총선-03-0014"
+      ],
+      "sourceTargetHeader": 1,
+      "sourceHeaderPreview": "■ 제2024-총선-03-0013호 <MBC-AM ‘신장식의 뉴스하이킥’>\r\n○ 백선기 위원장\r\n- 그다음 안건 13호 안건으로 넘어가겠습니다.\r\n○ 이성우 지상파방송팀장 \r\n- 의결번호 13호 MBC-AM의 ‘신장식의 뉴스하이킥’ 2023년 12월 27일 방송분입니다",
+      "sourceReport": [
+        {
+          "index": 63138,
+          "quote": "의결번호 13호 MBC-AM의 ‘신장식의 뉴스하이킥’ 2023년 12월 27일 방송분입니다. 시청자 \r\n민원 제기 건으로 민원인은 뉴스브리핑에서 진행자와 출연자들이 이준석 전 대표의 탈당에 \r\n대해 크로스체크는 하지 않았다면서도 ‘상당한 중진이 이준석 신당으로 옮길 가능성이 제기\r\n된다’라며 여당의 분열 가능성을 부각하거나, 한동훈 비대위원장과 이 전 대표의 연설문을 \r\n비교하며 ‘이준석 승"
+        }
+      ],
+      "firstText": " ■제2024-총선-03-0013호<MBC-AM ‘신장식의뉴스하이킥’>\n\n\n○ 백선기 위원장\n  - 그다음 안건 13호 안건으로 넘어가겠습니다.\n\n\n○ 이성우 지상파방송팀장\n  - 의결번호 13호 ",
+      "lastText": " 부분 관련해서 주의는 조금 줘야 되겠다는 생각이 있\n 어서 저는 행정지도 ‘권고'로 하겠습니다. 이 안건은 아홉 분 중 여덟 분이 행정지도 그 가\n 운데 ‘권고'로 결정되었음을 말씀드립니다.\n\n\n"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "2023-총선-02-0005",
+      "range": [
+        1,
+        14
+      ],
+      "originalHeader": "2023-총선-02-0005",
+      "exactId": true,
+      "originalProgram": true,
+      "originalOrder": "주 문\r\n피심인의 위 채널에서 방송된 방송프로그램 ‘신장식의 뉴스하이킥’\r\n에 대하여 ‘해당 방송프로그램의 관계자에 대한 징계’를 정한다.\r\n",
+      "firstAnchor": true,
+      "lastAnchor": true,
+      "pageCount": 14,
+      "sourceNo": "2023-총선-02-0005"
+    },
+    {
+      "id": "2024-총선-03-0012",
+      "range": [
+        15,
+        42
+      ],
+      "originalHeader": "2024-총선-03-0012",
+      "exactId": true,
+      "originalProgram": true,
+      "originalOrder": "주 문\r\n피심인의 위 채널에서 방송된 방송프로그램 ‘신장식의 뉴스하이킥’\r\n에 대하여 ‘해당 방송프로그램의 관계자에 대한 징계’를 정한다.\r\n",
+      "firstAnchor": true,
+      "lastAnchor": true,
+      "pageCount": 28,
+      "sourceNo": "2024-총선-03-0012"
+    },
+    {
+      "id": "2024-총선-03-0013",
+      "range": [
+        43,
+        55
+      ],
+      "originalHeader": "2024-총선-03-0013",
+      "exactId": true,
+      "originalProgram": true,
+      "originalOrder": "주 문\r\n피심인의 위 채널에서 방송된 방송프로그램 ‘신장식의 뉴스하이킥’\r\n에 대하여 ‘해당 방송프로그램의 관계자에 대한 징계’를 정한다.\r\n",
+      "firstAnchor": true,
+      "lastAnchor": true,
+      "pageCount": 13,
+      "sourceNo": "2024-총선-03-0013"
+    },
+    {
+      "id": "2024-총선-04-0026",
+      "range": [
+        56,
+        68
+      ],
+      "originalHeader": "2024-총선-04-0026",
+      "exactId": true,
+      "originalProgram": true,
+      "originalOrder": "주 문\r\n피심인의 위 채널에서 방송된 방송프로그램 ‘신장식의 뉴스하이킥’\r\n에 대하여 ‘해당 방송프로그램의 관계자에 대한 징계’를 정한다.\r\n",
+      "firstAnchor": true,
+      "lastAnchor": true,
+      "pageCount": 13,
+      "sourceNo": "2024-총선-04-0026"
+    },
+    {
+      "id": "2024-총선-04-0028",
+      "range": [
+        82,
+        90
+      ],
+      "originalHeader": "2024-총선-04-0028",
+      "exactId": true,
+      "originalProgram": true,
+      "originalOrder": "주 문\r\n피심인의 위 채널에서 방송된 방송프로그램 ‘신장식의 뉴스하이킥’\r\n에 대하여 ‘해당 방송프로그램의 관계자에 대한 징계’를 정한다.\r\n",
+      "firstAnchor": true,
+      "lastAnchor": true,
+      "pageCount": 9,
+      "sourceNo": "2024-총선-04-0028"
+    },
+    {
+      "id": "2024-총선-05-0038",
+      "range": [
+        117,
+        135
+      ],
+      "originalHeader": "2024-05-0038",
+      "exactId": false,
+      "originalProgram": true,
+      "originalOrder": "주 문\r\n피심인의 위 채널에서 방송된 방송프로그램 ‘박재홍의 한판 승부’에 \r\n대하여 ‘해당 방송프로그램의 관계자에 대한 징계’를 정한다.\r\n",
+      "firstAnchor": true,
+      "lastAnchor": true,
+      "pageCount": 19,
+      "sourceNo": "2024-05-0038"
+    },
+    {
+      "id": "2024-총선-08-0059",
+      "range": [
+        156,
+        161
+      ],
+      "originalHeader": "2024-총선-08-0059",
+      "exactId": true,
+      "originalProgram": true,
+      "originalOrder": "주 문\r\n피심인의 위 채널에서 방송된 방송프로그램 ‘뉴스킹 박지훈입니다’\r\n에 대하여 ‘해당 방송프로그램의 관계자에 대한 징계’를 정한다.\r\n",
+      "firstAnchor": true,
+      "lastAnchor": true,
+      "pageCount": 6,
+      "sourceNo": "2024-총선-08-0059"
+    },
+    {
+      "id": "2024-총선-07-0046",
+      "range": [
+        184,
+        197
+      ],
+      "originalHeader": "2024-총선-07-0046",
+      "exactId": true,
+      "originalProgram": true,
+      "originalOrder": "주 문\r\n피심인의 위 채널에서 방송된 방송프로그램 ‘박재홍의 한판 승부’에 대\r\n하여 ‘해당 방송프로그램의 관계자에 대한 징계’를 정한다.\r\n",
+      "firstAnchor": true,
+      "lastAnchor": true,
+      "pageCount": 14,
+      "sourceNo": "2024-총선-07-0046"
+    },
+    {
+      "id": "2024-총선-09-0064",
+      "range": [
+        162,
+        173
+      ],
+      "originalHeader": "2024-총선-09-0064",
+      "exactId": true,
+      "originalProgram": true,
+      "originalOrder": "주 문\r\n피심인의 위 채널에서 방송된 방송프로그램 ‘신장식의 뉴스하이킥’\r\n에 대하여 ‘해당 방송프로그램의 관계자에 대한 징계’를 정한다.\r\n",
+      "firstAnchor": true,
+      "lastAnchor": true,
+      "pageCount": 12,
+      "sourceNo": "2024-총선-09-0064"
+    },
+    {
+      "id": "2024-총선-09-0063",
+      "range": [
+        198,
+        204
+      ],
+      "originalHeader": "2024-총선-09-0063",
+      "exactId": true,
+      "originalProgram": true,
+      "originalOrder": "주 문\r\n피심인의 위 채널에서 방송된 방송프로그램 ‘MBC 뉴스데스크 대\r\n전’에 대하여 ‘해당 방송프로그램의 관계자에 대한 징계’를 정한다.\r\n",
+      "firstAnchor": true,
+      "lastAnchor": true,
+      "pageCount": 7,
+      "sourceNo": "2024-총선-09-0063"
+    },
+    {
+      "id": "2024-총선-10-0073",
+      "range": [
+        205,
+        217
+      ],
+      "originalHeader": "2024-총선-10-0073",
+      "exactId": true,
+      "originalProgram": true,
+      "originalOrder": "주 문\r\n피심인의 위 채널에서 방송된 방송프로그램 ‘김종배의 시선집중’에\r\n대하여 ‘해당 방송프로그램의 관계자에 대한 징계’를 정한다.\r\n",
+      "firstAnchor": true,
+      "lastAnchor": true,
+      "pageCount": 13,
+      "sourceNo": "2024-총선-10-0073"
+    },
+    {
+      "id": "2024-총선-10-0072",
+      "range": [
+        218,
+        238
+      ],
+      "originalHeader": "2024-총선-10-0072",
+      "exactId": true,
+      "originalProgram": true,
+      "originalOrder": "주 문\r\n피심인의 위 채널에서 방송된 방송프로그램 ‘MBC 뉴스데스크’에\r\n대하여 ‘해당 방송프로그램의 관계자에 대한 징계’를 정한다.\r\n",
+      "firstAnchor": true,
+      "lastAnchor": true,
+      "pageCount": 21,
+      "sourceNo": "2024-총선-10-0072"
+    },
+    {
+      "id": "2024-총선-04-0027",
+      "range": [
+        69,
+        81
+      ],
+      "originalHeader": "2024-총선-04-0027",
+      "exactId": true,
+      "originalProgram": true,
+      "originalOrder": "주 문\r\n피심인의 위 채널에서 방송된 방송프로그램 ‘신장식의 뉴스하이킥’\r\n에 대하여 ‘경고’를 정한다.\r\n",
+      "firstAnchor": true,
+      "lastAnchor": true,
+      "pageCount": 13,
+      "sourceNo": "2024-총선-04-0027"
+    },
+    {
+      "id": "2024-총선-05-0036",
+      "range": [
+        105,
+        116
+      ],
+      "originalHeader": "2024-총선-05-0036",
+      "exactId": true,
+      "originalProgram": true,
+      "originalOrder": "주 문\r\n피심인의 위 채널에서 방송된 방송프로그램 ‘신장식의 뉴스하이킥’\r\n에 대하여 ‘경고’를 정한다.\r\n",
+      "firstAnchor": true,
+      "lastAnchor": true,
+      "pageCount": 12,
+      "sourceNo": "2024-총선-05-0036"
+    },
+    {
+      "id": "2024-총선-12-0095",
+      "range": [
+        325,
+        337
+      ],
+      "originalHeader": "2024-총선-12-0095",
+      "exactId": true,
+      "originalProgram": true,
+      "originalOrder": "주 문 \r\n피심인의 위 채널에서 방송된 방송프로그램 ‘김현정의 뉴스쇼’에 \r\n대하여 ‘경고’를 정한다.\r\n",
+      "firstAnchor": true,
+      "lastAnchor": true,
+      "pageCount": 13,
+      "sourceNo": "2024-총선-12-0095"
+    },
+    {
+      "id": "2024-총선-08-0056",
+      "range": [
+        136,
+        140
+      ],
+      "originalHeader": "2024-총선-08-0056",
+      "exactId": true,
+      "originalProgram": true,
+      "originalOrder": "주 문\r\n피심인의 위 채널에서 방송된 방송프로그램 ‘MBC 뉴스데스크 울\r\n산’에 대하여 ‘주의’를 정한다.\r\n",
+      "firstAnchor": true,
+      "lastAnchor": true,
+      "pageCount": 5,
+      "sourceNo": "2024-총선-08-0056"
+    },
+    {
+      "id": "2024-총선-08-0057",
+      "range": [
+        141,
+        155
+      ],
+      "originalHeader": "2024-총선-08-0057",
+      "exactId": true,
+      "originalProgram": true,
+      "originalOrder": "주 문\r\n피심인의 위 채널에서 방송된 방송프로그램 ‘김종배의 시선집중’에\r\n대하여 ‘주의’를 정한다.\r\n",
+      "firstAnchor": true,
+      "lastAnchor": true,
+      "pageCount": 15,
+      "sourceNo": "2024-총선-08-0057"
+    },
+    {
+      "id": "2024-총선-09-0067",
+      "range": [
+        174,
+        183
+      ],
+      "originalHeader": "2024-총선-09-0067",
+      "exactId": true,
+      "originalProgram": true,
+      "originalOrder": "주 문\r\n피심인의 위 채널에서 방송된 방송프로그램 ‘김혜영의 뉴스공감’에\r\n대하여 ‘주의’를 정한다.\r\n",
+      "firstAnchor": true,
+      "lastAnchor": true,
+      "pageCount": 10,
+      "sourceNo": "2024-총선-09-0067"
+    },
+    {
+      "id": "2024-총선-13-0106",
+      "range": [
+        381,
+        393
+      ],
+      "originalHeader": "2024-총선-13-0106",
+      "exactId": true,
+      "originalProgram": true,
+      "originalOrder": "주 문 \r\n피심인의 위 채널에서 방송된 방송프로그램 ‘김현정의 뉴스쇼’에 \r\n대하여 ‘경고’를 정한다.\r\n",
+      "firstAnchor": true,
+      "lastAnchor": true,
+      "pageCount": 13,
+      "sourceNo": "2024-총선-13-0106"
+    },
+    {
+      "id": "2024-총선-13-0103",
+      "range": [
+        338,
+        354
+      ],
+      "originalHeader": "2024-총선-13-0103",
+      "exactId": true,
+      "originalProgram": true,
+      "originalOrder": "주 문\r\n피심인의 위 채널에서 방송된 방송프로그램 ‘MBC 뉴스데스크’에\r\n대하여 ‘해당 방송프로그램의 관계자에 대한 징계’를 정한다.\r\n",
+      "firstAnchor": true,
+      "lastAnchor": true,
+      "pageCount": 17,
+      "sourceNo": "2024-총선-13-0103"
+    },
+    {
+      "id": "2024-총선-14-0115",
+      "range": [
+        407,
+        418
+      ],
+      "originalHeader": "2024-총선-14-0115",
+      "exactId": true,
+      "originalProgram": true,
+      "originalOrder": "주 문 \r\n피심인의 위 채널에서 방송된 방송프로그램 ‘스트레이트’에 대하여 \r\n‘해당 방송프로그램의 관계자에 대한 징계’를 정한다.\r\n",
+      "firstAnchor": true,
+      "lastAnchor": true,
+      "pageCount": 12,
+      "sourceNo": "2024-총선-14-0115"
+    },
+    {
+      "id": "2024-총선-04-0033",
+      "range": [
+        91,
+        104
+      ],
+      "originalHeader": "2024-총선-04-0033",
+      "exactId": true,
+      "originalProgram": true,
+      "originalOrder": "주 문\r\n피심인의 위 채널에서 방송된 방송프로그램 ‘뉴스킹 박지훈입니다’\r\n에 대하여 ‘경고’를 정한다.\r\n",
+      "firstAnchor": true,
+      "lastAnchor": true,
+      "pageCount": 14,
+      "sourceNo": "2024-총선-04-0033"
+    },
+    {
+      "id": "2024-총선-10-0081",
+      "range": [
+        246,
+        253
+      ],
+      "originalHeader": "2024-총선-10-0081",
+      "exactId": true,
+      "originalProgram": true,
+      "originalOrder": "주 문 \r\n피심인의 위 채널에서 방송된 방송프로그램 ‘뉴스 TOP10’에 대하여 \r\n‘경고’를 정한다.\r\n",
+      "firstAnchor": true,
+      "lastAnchor": true,
+      "pageCount": 8,
+      "sourceNo": "2024-총선-10-0081"
+    },
+    {
+      "id": "2024-총선-12-0098",
+      "range": [
+        239,
+        245
+      ],
+      "originalHeader": "2024-총선-12-0098",
+      "exactId": true,
+      "originalProgram": true,
+      "originalOrder": "주 문\r\n피심인의 위 채널에서 방송된 방송프로그램 ‘김혜영의 뉴스공감’에\r\n대하여 ‘경고’를 정한다.\r\n",
+      "firstAnchor": true,
+      "lastAnchor": true,
+      "pageCount": 7,
+      "sourceNo": "2024-총선-12-0098"
+    },
+    {
+      "id": "2024-총선-12-0091",
+      "range": [
+        254,
+        288
+      ],
+      "originalHeader": "2024-총선-12-0091",
+      "exactId": true,
+      "originalProgram": true,
+      "originalOrder": "주 문 \r\n피심인의 위 채널에서 방송된 방송프로그램 ‘MBC 뉴스데스크’에 \r\n대하여 ‘경고’를 정한다.\r\n",
+      "firstAnchor": true,
+      "lastAnchor": true,
+      "pageCount": 35,
+      "sourceNo": "2024-총선-12-0091"
+    },
+    {
+      "id": "2024-총선-12-0093",
+      "range": [
+        289,
+        309
+      ],
+      "originalHeader": "2024-총선-12-0093",
+      "exactId": true,
+      "originalProgram": true,
+      "originalOrder": "주 문\r\n피심인의 위 채널에서 방송된 방송프로그램 ‘신장식의 뉴스하이킥’\r\n에 대하여 ‘경고’를 정한다.\r\n",
+      "firstAnchor": true,
+      "lastAnchor": true,
+      "pageCount": 21,
+      "sourceNo": "2024-총선-12-0093"
+    },
+    {
+      "id": "2024-총선-13-0104",
+      "range": [
+        355,
+        380
+      ],
+      "originalHeader": "2024-총선-13-0104",
+      "exactId": true,
+      "originalProgram": true,
+      "originalOrder": "주 문\r\n피심인의 위 채널에서 방송된 방송프로그램 ‘권순표의 뉴스하이킥’\r\n에 대하여 ‘경고’를 정한다.\r\n",
+      "firstAnchor": true,
+      "lastAnchor": true,
+      "pageCount": 26,
+      "sourceNo": "2024-총선-13-0104"
+    },
+    {
+      "id": "2024-총선-12-0094",
+      "range": [
+        310,
+        324
+      ],
+      "originalHeader": "2024-총선-12-0094",
+      "exactId": true,
+      "originalProgram": true,
+      "originalOrder": "주 문 \r\n피심인의 위 채널에서 방송된 방송프로그램 ‘김종배의 시선집중’에 \r\n대하여 ‘주의’를 정한다.\r\n",
+      "firstAnchor": true,
+      "lastAnchor": true,
+      "pageCount": 15,
+      "sourceNo": "2024-총선-12-0094"
+    },
+    {
+      "id": "2024-총선-13-0114",
+      "range": [
+        400,
+        406
+      ],
+      "originalHeader": "2024-총선-13-0114",
+      "exactId": true,
+      "originalProgram": true,
+      "originalOrder": "주 문 \r\n피심인의 위 채널에서 방송된 방송프로그램 ‘뉴스A’에 대하여 ‘주\r\n의’를 정한다.\r\n",
+      "firstAnchor": true,
+      "lastAnchor": true,
+      "pageCount": 7,
+      "sourceNo": "2024-총선-13-0114"
+    },
+    {
+      "id": "2024-총선-14-0116",
+      "range": [
+        394,
+        399
+      ],
+      "originalHeader": "2024-총선-14-0116",
+      "exactId": true,
+      "originalProgram": true,
+      "originalOrder": "주 문 \r\n피심인의 위 채널에서 방송된 방송프로그램 ‘MBC 뉴스데스크 대\r\n전’에 대하여 ‘주의’를 정한다.\r\n",
+      "firstAnchor": true,
+      "lastAnchor": true,
+      "pageCount": 6,
+      "sourceNo": "2024-총선-14-0116"
+    }
+  ]
+}
