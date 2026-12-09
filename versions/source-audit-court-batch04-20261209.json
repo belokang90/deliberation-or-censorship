@@ -1,0 +1,142 @@
+{
+  "scope": "판결문 원문 텍스트에서 사건번호, 주문, 방송일, 의결일과 제재 수위 문자열 확인. 날짜 미검출은 비실명·약식 날짜 표기 가능하므로 불일치 단정 금지.",
+  "rows": [
+    {
+      "filename": "서울행정법원-2024구합71459 (CBS 한판승부 마포을 공천·김건희 논평).pdf",
+      "number": "2024구합71459",
+      "id": "2024-총선-07-0046",
+      "caseNumberInHead": true,
+      "order": "1. 이 사건 소 중 고지방송명령에 관한 부분을 각하한다.\r\n2. 피고가 2024. 4. 24. 원고에 대하여 한 해당 프로그램 관계자에 대한 징계 조치 제재처분(선거방송심의 B)을 취소\r\n한다.\r\n3. 소송비용은 피고가 부담한다.",
+      "expectedBroadcastDates": [
+        "2024-01-17"
+      ],
+      "matchingBroadcastDates": [
+        "2024-01-17"
+      ],
+      "decisionDate": "2024-03-21",
+      "decisionDateInText": false,
+      "expectedSanction": "관계자 징계",
+      "sanctionInText": true,
+      "baselineReason": "처분사유 불인정",
+      "length": 18299
+    },
+    {
+      "filename": "서울행정법원-2024구합71466 (울산MBC 뉴스데스크 후보별 방송 노출시간).pdf",
+      "number": "2024구합71466",
+      "id": "2024-총선-08-0056",
+      "caseNumberInHead": true,
+      "order": "1. 피고가 2024. 4. 22. 원고에게 한 제재조치명령(선거방송심의 B)을 취소한다.\r\n2. 소송비용은 피고가 부담한다.",
+      "expectedBroadcastDates": [
+        "2024-01-18"
+      ],
+      "matchingBroadcastDates": [
+        "2024-01-18"
+      ],
+      "decisionDate": "2024-03-14",
+      "decisionDateInText": true,
+      "expectedSanction": "주의",
+      "sanctionInText": true,
+      "baselineReason": "처분사유 불인정",
+      "length": 7976
+    },
+    {
+      "filename": "서울행정법원-2024구합72063 (YTN 뉴스킹 정동영 전북 홀대론·패널 구성).pdf",
+      "number": "2024구합72063",
+      "id": "2024-총선-08-0059",
+      "caseNumberInHead": true,
+      "order": "1. 피고가 2024. 4. 22. 원고에게 한 선거방송심의 제2024-12호 제재조치명령을 취소한다.\r\n2. 소송비용은 피고가 부담한다.",
+      "expectedBroadcastDates": [
+        "2024-01-22"
+      ],
+      "matchingBroadcastDates": [
+        "2024-01-22"
+      ],
+      "decisionDate": "2024-03-14",
+      "decisionDateInText": true,
+      "expectedSanction": "관계자 징계",
+      "sanctionInText": true,
+      "baselineReason": "처분사유 불인정",
+      "length": 5383
+    },
+    {
+      "filename": "서울행정법원-2024구합72537 (CBS 뉴스쇼 이태원 특별법·위성정당).pdf",
+      "number": "2024구합72537",
+      "id": "2024-총선-12-0095",
+      "caseNumberInHead": true,
+      "order": "1. 피고가 2024. 5. 2. 원고에 대하여 한 제재조치명령 처분(선거방송심의 제2024-**호)을 취소한다.\r\n2. 소송비용은 피고가 부담한다.",
+      "expectedBroadcastDates": [
+        "2024-01-31",
+        "2024-02-01"
+      ],
+      "matchingBroadcastDates": [
+        "2024-01-31",
+        "2024-02-01"
+      ],
+      "decisionDate": "2024-04-18",
+      "decisionDateInText": false,
+      "expectedSanction": "경고",
+      "sanctionInText": true,
+      "baselineReason": "처분사유 불인정",
+      "length": 17165
+    },
+    {
+      "filename": "서울행정법원-2024구합72544 (CBS 뉴스쇼 김건희 명품백·주가조작 의혹).pdf",
+      "number": "2024구합72544",
+      "id": "2024-총선-13-0106",
+      "caseNumberInHead": true,
+      "order": "1. 이 사건 소 중 피고가 2024. 5. 2. 원고에게 한 제재조치명령 및 고지방송명령의 취소를 구하는 부분을 모두 각하한\r\n다.\r\n2. 피고가 2024. 6. 21. 원고에게 한 재심결정에 따른 제재조치명령을 취소한다.\r\n3. 소송비용은 피고가 부담한다.",
+      "expectedBroadcastDates": [
+        "2024-02-02"
+      ],
+      "matchingBroadcastDates": [
+        "2024-02-02"
+      ],
+      "decisionDate": "2024-04-25",
+      "decisionDateInText": true,
+      "expectedSanction": "경고",
+      "sanctionInText": true,
+      "baselineReason": "심의대상 및 규정 적용 오류",
+      "length": 10087
+    },
+    {
+      "filename": "서울행정법원-2024구합72650 (MBC 시선집중 양승태 무죄·이탄희 인터뷰).pdf",
+      "number": "2024구합72650",
+      "id": "2024-총선-10-0073",
+      "caseNumberInHead": true,
+      "order": "1. 피고가 2024. 4. 26. 원고에게 한 제재조치 처분을 취소한다.\r\n2. 소송비용은 피고가 부담한다.",
+      "expectedBroadcastDates": [
+        "2024-01-29"
+      ],
+      "matchingBroadcastDates": [
+        "2024-01-29"
+      ],
+      "decisionDate": "2024-03-28",
+      "decisionDateInText": true,
+      "expectedSanction": "관계자 징계",
+      "sanctionInText": true,
+      "baselineReason": "심의대상 및 규정 적용 오류",
+      "length": 7099
+    },
+    {
+      "filename": "서울행정법원-2024구합72711 (대전MBC 뉴스데스크 의원 공약 완료율).pdf",
+      "number": "2024구합72711",
+      "id": "2024-총선-09-0063",
+      "caseNumberInHead": true,
+      "order": "1. 피고가 2024. 4. 26. 원고에 대하여 한 제재조치 처분(선거방송심의 제2024-16호)을 취소한다.\r\n2. 소송비용은 피고가 부담한다.",
+      "expectedBroadcastDates": [
+        "2024-01-31",
+        "2024-02-01"
+      ],
+      "matchingBroadcastDates": [
+        "2024-01-31",
+        "2024-02-01"
+      ],
+      "decisionDate": "2024-03-28",
+      "decisionDateInText": true,
+      "expectedSanction": "관계자 징계",
+      "sanctionInText": true,
+      "baselineReason": "처분사유 불인정",
+      "length": 12893
+    }
+  ]
+}
