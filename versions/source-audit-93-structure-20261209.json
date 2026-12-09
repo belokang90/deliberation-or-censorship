@@ -1,0 +1,5112 @@
+{
+  "date": "2026-12-09",
+  "scope": "93건 웹 내장 데이터 구조 전수 점검. 원문 검증 완료 판정 아님. 문서 부재는 웹 내장 상세 발췌 부재이며 실제 원문 미확보로 단정하지 않음.",
+  "source": {
+    "path": "versions/v9.html",
+    "sha": "99a30da50547590dd231cc8caa2be24ddf689d94"
+  },
+  "stats": {
+    "cases": 93,
+    "uniqueIds": 93,
+    "decisionPresent": 39,
+    "decisionHeaderMatch": 29,
+    "decisionHeaderMismatch": 1,
+    "decisionExcerptOnly": 9,
+    "decisionNo": 54,
+    "decisionNoncontiguous": 0,
+    "meetingPresent": 41,
+    "pageHitsPresent": 47,
+    "meetingOrHits": 81,
+    "otherNumbers": 19,
+    "voteRecorded": 93,
+    "courtNumber": 28,
+    "courtUnknown": 2,
+    "courtMismatch": 0
+  },
+  "rows": [
+    {
+      "id": "2023-23-0181",
+      "program": "코로나19 통합뉴스룸 KBS 뉴스 9",
+      "decisionDate": "2023-11-13",
+      "initialSanction": "과징금",
+      "decision": null,
+      "meeting": [
+        {
+          "round": 20,
+          "pages": [
+            27,
+            33
+          ],
+          "headerIds": [],
+          "agendaNumbers": [],
+          "containsOtherNumber": false,
+          "firstText": "PDF 27쪽\n제20차 회의발언내용 ­ 27\n걸 충분히 통해서 결정해야 할 사안이라는 점을 말씀드리고요. 이것이 어떻게 ‘개\n인의 의견일 수 있다.’라고 하고 다수결로 넘어갈 수 있는지 동의하기 어렵습니다.\n그리고 방송사를 대변하는 발언은 위험하다고 ",
+          "lastText": "금보다 낮은 ‘주의’나 ‘경고’ 등을 내리고도 패소한 사례를 \n참조하는 것이 너무 당연한 겁니다. 이것을 ‘왜 승소한 건 보지 않느냐?'라고 반론\n하시면, 또는 승소한 건이 더 많다고 주장을 하시면 이것이야말로 패소 사례를 참\n조해야 한다는 취지를 저는 물타기 하는 거라고 생각을 합니다. 여기까지 말씀을 \n드리겠습니다.\n"
+        }
+      ],
+      "pageHits": [
+        {
+          "file": "(231113) 제23차(정기) 의결서.pdf",
+          "page": 2
+        },
+        {
+          "file": "(231113) 제23차(정기) 발언내용(공개).pdf",
+          "page": 15
+        },
+        {
+          "file": "(231113) 제23차(정기) 발언내용(공개).pdf",
+          "page": 18
+        },
+        {
+          "file": "(231113) 제23차(정기) 발언내용(공개).pdf",
+          "page": 19
+        },
+        {
+          "file": "(231113) 제23차(정기) 발언내용(공개).pdf",
+          "page": 16
+        }
+      ],
+      "vote": {
+        "source": "(230925) 제20차(정기) 발언내용(공개).pdf",
+        "page": "27~33",
+        "initialDecisionNo": "2023-20-0135",
+        "recordedCount": 7,
+        "values": {
+          "김우석": "과징금",
+          "윤성옥": "문제없음",
+          "옥시찬": "미참여",
+          "김유진": "미참여",
+          "류희림": "과징금",
+          "황성욱": "과징금",
+          "허연회": "과징금"
+        }
+      },
+      "court": {
+        "baseline": "2024구합56887",
+        "linked": "2024구합56887",
+        "reason": "처분사유 불인정",
+        "location": "판결문 10쪽",
+        "urls": [
+          "https://milkway1024.tistory.com/3574",
+          "https://www.scourt.go.kr/portal/dcboard/DcNewsViewAction.work?gubun=44&seqnum=27521",
+          "https://www.kmcc.go.kr/download.do?fileSeq=57852"
+        ],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2023-23-0182",
+      "program": "MBC 뉴스데스크",
+      "decisionDate": "2023-11-13",
+      "initialSanction": "과징금",
+      "decision": null,
+      "meeting": [
+        {
+          "round": 21,
+          "pages": [
+            43,
+            47
+          ],
+          "headerIds": [],
+          "agendaNumbers": [
+            147,
+            148
+          ],
+          "containsOtherNumber": true,
+          "firstText": "PDF 43쪽\n제21차 회의발언내용 ­ 43\n- 보고 계속해 주시죠.\n○이성우 지상파방송팀장\n- 의결번호 147호 MBC-TV의 ‘MBC 뉴스데스크’ 2022년 3월 7일 방송분입니다. 2022\n년 대선을 앞두고 공개된 ‘뉴스타파’의 ‘김만배-신학림’",
+          "lastText": "명 \n후보의 언급과 윤석열 후보의 언급을 순차적으로 보여주는 내용 등을 방송하였습\n니다. 적용조항은 「방송심의에 관한 규정」제9조(공정성)제1항 및 제2항, 그리고 \n제3항, 제14조(객관성) 그리고 제17조(오보정정)이며 방송소위에서는 본 안건에 대\n해 ‘과징금’ 세 분 의견으로 전체회의에 상정하였습니다. 이상입니다.\n"
+        }
+      ],
+      "pageHits": [
+        {
+          "file": "(231113) 제23차(정기) 의결서.pdf",
+          "page": 2
+        },
+        {
+          "file": "(231113) 제23차(정기) 발언내용(공개).pdf",
+          "page": 19
+        },
+        {
+          "file": "(231113) 제23차(정기) 발언내용(공개).pdf",
+          "page": 20
+        },
+        {
+          "file": "(231113) 제23차(정기) 발언내용(공개).pdf",
+          "page": 21
+        },
+        {
+          "file": "(231113) 제23차(정기) 발언내용(공개).pdf",
+          "page": 16
+        }
+      ],
+      "vote": {
+        "source": "(231016) 제21차(정기) 발언내용(공개).pdf",
+        "page": "43~47",
+        "initialDecisionNo": "2023-21-0147",
+        "recordedCount": 7,
+        "values": {
+          "김우석": "과징금",
+          "윤성옥": "문제없음",
+          "옥시찬": "미참여",
+          "김유진": "미참여",
+          "류희림": "과징금",
+          "황성욱": "과징금",
+          "허연회": "과징금"
+        }
+      },
+      "court": {
+        "baseline": "2024구합56283",
+        "linked": "2024구합56283",
+        "reason": "처분사유 불인정",
+        "location": "판결문 7~9, 22쪽",
+        "urls": [
+          "https://milkway1024.tistory.com/2742",
+          "https://www.scourt.go.kr/portal/dcboard/DcNewsViewAction.work?gubun=44&seqnum=26896",
+          "https://www.kmcc.go.kr/download.do?fileSeq=57852",
+          "https://www.kmcc.go.kr/download.do?fileSeq=61357"
+        ],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2023-23-0183",
+      "program": "PD수첩",
+      "decisionDate": "2023-11-13",
+      "initialSanction": "과징금",
+      "decision": null,
+      "meeting": [
+        {
+          "round": 21,
+          "pages": [
+            47,
+            49
+          ],
+          "headerIds": [],
+          "agendaNumbers": [
+            148,
+            149
+          ],
+          "containsOtherNumber": true,
+          "firstText": "PDF 47쪽\n제21차 회의발언내용 ­ 47\n○윤성옥 위원\n- 힘드셔도 정확하게 말씀해 주셔야 되고요.\n○류희림 위원장\n- 예.\n○윤성옥 위원\n- 제가 방송소위 회의록은 다 보았기 때문에 굳이 반복은 안 하셔도 됩니다.\n○류희림 위원장\n- 예, 알겠습",
+          "lastText": "질문이었습니다.”라고 언급하는 내용, ‘이 정도는 알아야 할 아침뉴스’ 코너\n에서 진행자와 출연자가 뉴스타파의 녹취록 보도 소식을 전하면서, 진행자가 “굉\n장히 대장동에 대한 인식을 바꿀 수 있을 만한 사건인데, 영상인데, 기사인데 아직 \n볼 수 없습니다. 저는 이 포털을 이해할 수가 없는데 이걸 왜 모두가 알 수 있도\n"
+        }
+      ],
+      "pageHits": [
+        {
+          "file": "(231113) 제23차(정기) 의결서.pdf",
+          "page": 2
+        },
+        {
+          "file": "(231113) 제23차(정기) 발언내용(공개).pdf",
+          "page": 19
+        },
+        {
+          "file": "(231113) 제23차(정기) 발언내용(공개).pdf",
+          "page": 20
+        },
+        {
+          "file": "(231113) 제23차(정기) 발언내용(공개).pdf",
+          "page": 21
+        },
+        {
+          "file": "(231113) 제23차(정기) 발언내용(공개).pdf",
+          "page": 16
+        }
+      ],
+      "vote": {
+        "source": "(231016) 제21차(정기) 발언내용(공개).pdf",
+        "page": "47~49",
+        "initialDecisionNo": "2023-21-0148",
+        "recordedCount": 7,
+        "values": {
+          "김우석": "과징금",
+          "윤성옥": "문제없음",
+          "옥시찬": "미참여",
+          "김유진": "미참여",
+          "류희림": "과징금",
+          "황성욱": "과징금",
+          "허연회": "과징금"
+        }
+      },
+      "court": {
+        "baseline": "2024구합56245",
+        "linked": "2024구합56245",
+        "reason": "방통위 의결 절차 위법",
+        "location": "판결문 1~3, 16~17쪽",
+        "urls": [
+          "https://klep.or.kr/homepage/boardMedia/173613",
+          "https://busan.scourt.go.kr/dcboard/new/DcNewsViewAction.work?cbub_code=&gubun=182&pageIndex=1&scode_kname=&searchWord=&seqnum=108",
+          "https://www.kmcc.go.kr/download.do?fileSeq=57852"
+        ],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2023-23-0187",
+      "program": "JTBC 뉴스룸",
+      "decisionDate": "2023-11-13",
+      "initialSanction": "과징금",
+      "decision": null,
+      "meeting": [
+        {
+          "round": 21,
+          "pages": [
+            54,
+            55
+          ],
+          "headerIds": [],
+          "agendaNumbers": [
+            153
+          ],
+          "containsOtherNumber": false,
+          "firstText": "PDF 54쪽\n제21차 회의발언내용 ­ 54\n없음’입니다.\n○류희림 위원장\n- 이 안건은  ‘주의’가 과반을 넘어 ‘주의’로 의결하겠습니다.\n나. 제재조치등에관한건- JTBC ‘JTBC 뉴스룸’ (2023-21-0153)\n○류희림 위원장\n- 다음 안건",
+          "lastText": "지지 않은 상황에서 제재하는 것은 바람직\n하지 않다고 봅니다.\n○류희림 위원장\n- 알겠습니다. 다음 안건 보고해 주십시오. 156호부터는 김유진 위원님이 들어오시기\n로 해서 잠깐만 기다려 주시죠.\n(김유진 위원 입장)\n다. 제재조치등에관한건- 팍스경제TV ‘주식투시경주말스페셜’ 등2건(2023-\n21-0156∼0157)\n"
+        }
+      ],
+      "pageHits": [
+        {
+          "file": "(231113) 제23차(정기) 의결서.pdf",
+          "page": 3
+        },
+        {
+          "file": "(231113) 제23차(정기) 발언내용(공개).pdf",
+          "page": 22
+        },
+        {
+          "file": "(231113) 제23차(정기) 발언내용(공개).pdf",
+          "page": 23
+        }
+      ],
+      "vote": {
+        "source": "(231016) 제21차(정기) 발언내용(공개).pdf",
+        "page": "54~55",
+        "initialDecisionNo": "2023-21-0153",
+        "recordedCount": 7,
+        "values": {
+          "김우석": "과징금",
+          "윤성옥": "문제없음",
+          "옥시찬": "미참여",
+          "김유진": "미참여",
+          "류희림": "과징금",
+          "황성욱": "과징금",
+          "허연회": "과징금"
+        }
+      },
+      "court": {
+        "baseline": "2024구합56269",
+        "linked": "2024구합56269",
+        "reason": "방통위 의결 절차 위법",
+        "location": "서울행정법원_2024구합56269(1).pdf 5~7, 13쪽",
+        "urls": [
+          "https://www.moj.go.kr/bbs/moj/183/598800/artclView.do"
+        ],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2023-23-0188",
+      "program": "JTBC 뉴스룸",
+      "decisionDate": "2023-11-13",
+      "initialSanction": "과징금",
+      "decision": null,
+      "meeting": [
+        {
+          "round": 20,
+          "pages": [
+            27,
+            33
+          ],
+          "headerIds": [],
+          "agendaNumbers": [],
+          "containsOtherNumber": false,
+          "firstText": "PDF 27쪽\n제20차 회의발언내용 ­ 27\n걸 충분히 통해서 결정해야 할 사안이라는 점을 말씀드리고요. 이것이 어떻게 ‘개\n인의 의견일 수 있다.’라고 하고 다수결로 넘어갈 수 있는지 동의하기 어렵습니다.\n그리고 방송사를 대변하는 발언은 위험하다고 ",
+          "lastText": "금보다 낮은 ‘주의’나 ‘경고’ 등을 내리고도 패소한 사례를 \n참조하는 것이 너무 당연한 겁니다. 이것을 ‘왜 승소한 건 보지 않느냐?'라고 반론\n하시면, 또는 승소한 건이 더 많다고 주장을 하시면 이것이야말로 패소 사례를 참\n조해야 한다는 취지를 저는 물타기 하는 거라고 생각을 합니다. 여기까지 말씀을 \n드리겠습니다.\n"
+        }
+      ],
+      "pageHits": [
+        {
+          "file": "(231113) 제23차(정기) 의결서.pdf",
+          "page": 3
+        },
+        {
+          "file": "(231113) 제23차(정기) 발언내용(공개).pdf",
+          "page": 23
+        }
+      ],
+      "vote": {
+        "source": "(230925) 제20차(정기) 발언내용(공개).pdf",
+        "page": "27~33",
+        "initialDecisionNo": "2023-20-0136",
+        "recordedCount": 7,
+        "values": {
+          "김우석": "과징금",
+          "윤성옥": "문제없음",
+          "옥시찬": "미참여",
+          "김유진": "미참여",
+          "류희림": "과징금",
+          "황성욱": "과징금",
+          "허연회": "과징금"
+        }
+      },
+      "court": {
+        "baseline": "2024구합56276",
+        "linked": "2024구합56276",
+        "reason": "처분사유 불인정",
+        "location": "판결문 22쪽",
+        "urls": [
+          "https://milkway1024.tistory.com/2830",
+          "https://www.scourt.go.kr/portal/dcboard/DcNewsViewAction.work?gubun=44&seqnum=26940",
+          "https://www.kmcc.go.kr/download.do?fileSeq=57852"
+        ],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2023-23-0189",
+      "program": "뉴스가 있는 저녁",
+      "decisionDate": "2023-11-13",
+      "initialSanction": "과징금",
+      "decision": null,
+      "meeting": [
+        {
+          "round": 20,
+          "pages": [
+            27,
+            33
+          ],
+          "headerIds": [],
+          "agendaNumbers": [],
+          "containsOtherNumber": false,
+          "firstText": "PDF 27쪽\n제20차 회의발언내용 ­ 27\n걸 충분히 통해서 결정해야 할 사안이라는 점을 말씀드리고요. 이것이 어떻게 ‘개\n인의 의견일 수 있다.’라고 하고 다수결로 넘어갈 수 있는지 동의하기 어렵습니다.\n그리고 방송사를 대변하는 발언은 위험하다고 ",
+          "lastText": "금보다 낮은 ‘주의’나 ‘경고’ 등을 내리고도 패소한 사례를 \n참조하는 것이 너무 당연한 겁니다. 이것을 ‘왜 승소한 건 보지 않느냐?'라고 반론\n하시면, 또는 승소한 건이 더 많다고 주장을 하시면 이것이야말로 패소 사례를 참\n조해야 한다는 취지를 저는 물타기 하는 거라고 생각을 합니다. 여기까지 말씀을 \n드리겠습니다.\n"
+        }
+      ],
+      "pageHits": [
+        {
+          "file": "(231113) 제23차(정기) 의결서.pdf",
+          "page": 3
+        },
+        {
+          "file": "(231113) 제23차(정기) 발언내용(공개).pdf",
+          "page": 23
+        }
+      ],
+      "vote": {
+        "source": "(230925) 제20차(정기) 발언내용(공개).pdf",
+        "page": "27~33",
+        "initialDecisionNo": "2023-20-0137",
+        "recordedCount": 7,
+        "values": {
+          "김우석": "과징금",
+          "윤성옥": "문제없음",
+          "옥시찬": "미참여",
+          "김유진": "미참여",
+          "류희림": "과징금",
+          "황성욱": "과징금",
+          "허연회": "과징금"
+        }
+      },
+      "court": {
+        "baseline": "2024구합56870",
+        "linked": "2024구합56870",
+        "reason": "재량권 일탈 및 남용",
+        "location": "판결문 17쪽",
+        "urls": [
+          "https://milkway1024.tistory.com/2766",
+          "https://www.scourt.go.kr/portal/dcboard/DcNewsViewAction.work?gubun=44&seqnum=26912",
+          "https://www.kmcc.go.kr/download.do?fileSeq=57852",
+          "https://www.kmcc.go.kr/download.do?fileSeq=61357"
+        ],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-08-0034",
+      "program": "12 MBC 뉴스, MBC 뉴스데스크",
+      "decisionDate": "2024-04-15",
+      "initialSanction": "과징금",
+      "decision": null,
+      "meeting": [
+        {
+          "round": 6,
+          "pages": [
+            11,
+            18
+          ],
+          "headerIds": [],
+          "agendaNumbers": [
+            24,
+            25
+          ],
+          "containsOtherNumber": true,
+          "firstText": "PDF 11쪽\n제6차 회의발언내용 ­ 11\n- 이후에 MBC에서 행한 조치 등을 전반적으로 고려할 때 소위에서의 결정에 저도 \n동의합니다.\n○허연회 위원\n- 저도 소위 다수 의견에 동의합니다.\n○윤성옥 위원\n- 원래 방송소위에 계셨던 김유진 위원님 먼",
+          "lastText": "에서 이 XX들이 승인 안 해주면 바이든이 쪽팔려서 어떡하나?’라고 고지\n하는 내용을 방송하고, 이어서 민주당과 국민의힘의 입장을 전하는 내용 등을 방송\n하였습니다. 적용조항은 「방송심의에 관한 규정」제14조(객관성)입니다. 방송소위\n에서는 동 안건에 대해 ‘해당 방송 프로그램의 관계자에 대한 징계’ 의견 두 분, ‘경\n"
+        }
+      ],
+      "pageHits": [
+        {
+          "file": "(240415) 제8차(정기) 의결서.pdf",
+          "page": 2
+        },
+        {
+          "file": "(240415) 제8차(정기) 발언내용(공개).pdf",
+          "page": 6
+        }
+      ],
+      "vote": {
+        "source": "(240311) 제6차(정기) 발언내용(공개).pdf",
+        "page": "11~18",
+        "initialDecisionNo": "2024-06-0022",
+        "recordedCount": 8,
+        "values": {
+          "김우석": "과징금",
+          "윤성옥": "문제없음",
+          "김유진": "문제없음",
+          "허연회": "과징금",
+          "문재완": "과징금",
+          "류희림": "과징금",
+          "황성욱": "과징금",
+          "이정옥": "과징금"
+        }
+      },
+      "court": {
+        "baseline": "2024구합78061",
+        "linked": "2024구합78061",
+        "reason": "처분사유 불인정",
+        "location": "서울행정법원-2024구합78061.pdf 2~3쪽",
+        "urls": [
+          "https://www.yna.co.kr/view/AKR20260311113251004"
+        ],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2023-총선-02-0005",
+      "program": "신장식의 뉴스하이킥",
+      "decisionDate": "2024-01-11",
+      "initialSanction": "관계자 징계",
+      "decision": {
+        "sourceNo": "2023-총선-02-0005",
+        "pages": [
+          1,
+          14
+        ],
+        "pageCount": 14,
+        "headerIds": [
+          "2023-총선-02-0005"
+        ],
+        "headerCheck": "일치",
+        "programInHeader": true,
+        "contiguous": true
+      },
+      "meeting": [
+        {
+          "round": 2,
+          "pages": [
+            25,
+            36
+          ],
+          "headerIds": [
+            "2023-총선-02-0005"
+          ],
+          "agendaNumbers": [
+            5
+          ],
+          "containsOtherNumber": false,
+          "firstText": " ■제2023-총선-02-0005호<MBC-AM ‘신장식의뉴스하이킥’>\n\n\n○백선기 위원장\n  - 그러면 다음에 제2안건으로 넘어가겠습니다. 제2안건 보고해 주십시오.\n\n\n○박선희 지상파방송팀 차장\n  - 의결번호 5호 MBC-AM ‘신장식의 뉴스하이",
+          "lastText": "그렇습니다.\n\n\n○백선기 위원장\n  - 그러면 이 안건은 ‘의견진술’을 먼저 듣고 그다음에 법정제재의 단계별 수준을 결정하는 것\n 으로 하겠습니다. 이의 없으시죠? (“예.” 하는 위원 있음) 조금 쉴까요? (“예.” 하는 위원 있\n  음) 한 5분 정도 쉬고 그다음에 다음 안건으로 넘어가겠습니다. 5분 정도 쉬죠.\n\n\n"
+        },
+        {
+          "round": 3,
+          "pages": [
+            6,
+            31
+          ],
+          "headerIds": [
+            "2023-총선-02-0005"
+          ],
+          "agendaNumbers": [
+            5
+          ],
+          "containsOtherNumber": false,
+          "firstText": " ■제2023-총선-02-0005호<MBC-AM ‘신장식의뉴스하이킥’>\n\n\n○ 백선기 위원장\n  - 그러면 먼저 지난 2차 때 의결사항으로 결정했던 부분의 제5호 사항 MBC-AM ‘신장식의\n  뉴스하이킥’ 관련해서 의견진술을 듣는 시간을 갖도록 하겠",
+          "lastText": "회하고요. 다음 심의하도록 하겠습니다.\n\n\n                                              【15시 05분 정회】\n\n\n\n                   제3차 회의발언내용 ­ 29\f                                              【15시 11분 속개】\n"
+        }
+      ],
+      "pageHits": [],
+      "vote": {
+        "page": "1~14",
+        "recordedCount": 10,
+        "values": {
+          "백선기": "징계",
+          "권재홍": "징계",
+          "최철호": "징계",
+          "손형기": "징계",
+          "박애성": "주의",
+          "김문환": "미참여",
+          "임정열": "경고",
+          "이미나": "주의",
+          "최창근": "징계",
+          "심재흔": "행정지도"
+        }
+      },
+      "court": {
+        "baseline": "2024구합60473",
+        "linked": "2024구합60473",
+        "reason": "심의대상 및 규정 적용 오류",
+        "location": "서울행정법원_2024구합60473 (1).pdf 12~15쪽",
+        "urls": [
+          "https://milkway1024.tistory.com/2759"
+        ],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-총선-03-0012",
+      "program": "신장식의 뉴스하이킥",
+      "decisionDate": "2024-01-25",
+      "initialSanction": "관계자 징계",
+      "decision": {
+        "sourceNo": "2024-총선-03-0012",
+        "pages": [
+          15,
+          42
+        ],
+        "pageCount": 28,
+        "headerIds": [
+          "2024-총선-03-0012"
+        ],
+        "headerCheck": "일치",
+        "programInHeader": true,
+        "contiguous": true
+      },
+      "meeting": [
+        {
+          "round": 3,
+          "pages": [
+            47,
+            59
+          ],
+          "headerIds": [
+            "2024-총선-03-0012"
+          ],
+          "agendaNumbers": [
+            12
+          ],
+          "containsOtherNumber": false,
+          "firstText": " ■제2024-총선-03-0012호<MBC-AM ‘신장식의뉴스하이킥’>\n\n\n○ 백선기 위원장\n  - 그다음에 12호 안건에 대해서 보고 말씀해 주십시오.\n\n\n○ 이성우 지상파방송팀장\n  - 의결번호 12호 MBC-AM의 ‘신장식의 뉴스하이킥’ 2023",
+          "lastText": " 관계자들이 조금 주의하면서 봐야 되겠다, 해서 저도 역시\n 법정재제 쪽으로 갑니다. 이 안건 전체적으로 아홉 분 가운데 여덟 분이 법정제재입니다.\n 법정제재로 갈 경우에는 우리가 제재수위를 결정하는 게 아니라 ‘의견진술’을 듣게 돼 있습\n  니다. 그래서 이 안건은 다음 회기 때 ‘의견진술’ 쪽으로 넘어가겠습니다.\n\n\n"
+        },
+        {
+          "round": 4,
+          "pages": [
+            3,
+            25
+          ],
+          "headerIds": [
+            "2024-총선-03-0012"
+          ],
+          "agendaNumbers": [
+            12,
+            13
+          ],
+          "containsOtherNumber": true,
+          "firstText": " ■제2024-총선-03-0012호<MBC-AM(표준FM) ‘신장식의뉴스하이킥’>, 제2024-총\n   선-03-0013호<MBC-AM(표준FM) ‘신장식의뉴스하이킥’>\n\n\n○ 백선기 위원장\n  - 오늘 안건에 관련한 설명에서 말씀드렸듯이 의결사항에 ",
+          "lastText": "리고 MBC 경영진이 얼마만큼 이\n 걸 심각하게 받아들일까, 참 고민이 많습니다. 하지만 현실적으로 우리가 할 수 있는 게 이\n 것밖에 없기 때문에 하는데, 그런 부분에 참 고민이 많은데요. 뭐라고 말씀드려야 할지. 참\n  답답합니다.\n\n\n○백선기 위원장\n  - 거기까지 하시죠. 각 위원님들 얘기하시려면 한정 없습니다.\n"
+        }
+      ],
+      "pageHits": [],
+      "vote": {
+        "page": "15~42",
+        "recordedCount": 10,
+        "values": {
+          "백선기": "징계",
+          "권재홍": "징계",
+          "최철호": "징계",
+          "손형기": "징계",
+          "박애성": "징계",
+          "김문환": "미참여",
+          "임정열": "징계",
+          "이미나": "미참여",
+          "최창근": "징계",
+          "심재흔": "행정지도"
+        }
+      },
+      "court": {
+        "baseline": "2024구합62578",
+        "linked": "2024구합62578",
+        "reason": "심의대상 및 규정 적용 오류",
+        "location": "서울행정법원-2024구합62578.pdf 9~11쪽",
+        "urls": [
+          "https://www.yna.co.kr/view/AKR20250530114451004"
+        ],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-총선-03-0013",
+      "program": "신장식의 뉴스하이킥",
+      "decisionDate": "2024-01-25",
+      "initialSanction": "관계자 징계",
+      "decision": {
+        "sourceNo": "2024-총선-03-0013",
+        "pages": [
+          43,
+          55
+        ],
+        "pageCount": 13,
+        "headerIds": [
+          "2024-총선-03-0013"
+        ],
+        "headerCheck": "일치",
+        "programInHeader": true,
+        "contiguous": true
+      },
+      "meeting": [
+        {
+          "round": 3,
+          "pages": [
+            59,
+            63
+          ],
+          "headerIds": [
+            "2024-총선-03-0013",
+            "2024-총선-03-0014"
+          ],
+          "agendaNumbers": [
+            13,
+            14
+          ],
+          "containsOtherNumber": true,
+          "firstText": " ■제2024-총선-03-0013호<MBC-AM ‘신장식의뉴스하이킥’>\n\n\n○ 백선기 위원장\n  - 그다음 안건 13호 안건으로 넘어가겠습니다.\n\n\n○ 이성우 지상파방송팀장\n  - 의결번호 13호 MBC-AM의 ‘신장식의 뉴스하이킥’ 2023년 12월",
+          "lastText": "성 같은 것이 조금 문제가 됩니다. 그러나 전반적으로 이런 정도는 프로그램에서 비판적으\n 로할 수 있는 것 아닌가. 그런데 그 부분 관련해서 주의는 조금 줘야 되겠다는 생각이 있\n 어서 저는 행정지도 ‘권고'로 하겠습니다. 이 안건은 아홉 분 중 여덟 분이 행정지도 그 가\n 운데 ‘권고'로 결정되었음을 말씀드립니다.\n\n\n"
+        }
+      ],
+      "pageHits": [],
+      "vote": {
+        "page": "43~55",
+        "recordedCount": 10,
+        "values": {
+          "백선기": "징계",
+          "권재홍": "징계",
+          "최철호": "징계",
+          "손형기": "징계",
+          "박애성": "징계",
+          "김문환": "미참여",
+          "임정열": "징계",
+          "이미나": "미참여",
+          "최창근": "징계",
+          "심재흔": "행정지도"
+        }
+      },
+      "court": {
+        "baseline": "2024구합62615",
+        "linked": "2024구합62615",
+        "reason": "심의대상 및 규정 적용 오류",
+        "location": "공식 판결 요지",
+        "urls": [
+          "https://www.scourt.go.kr/portal/dcboard/DcNewsViewAction.work?gubun=44&seqnum=26855"
+        ],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-총선-04-0026",
+      "program": "신장식의 뉴스하이킥",
+      "decisionDate": "2024-02-15",
+      "initialSanction": "관계자 징계",
+      "decision": {
+        "sourceNo": "2024-총선-04-0026",
+        "pages": [
+          56,
+          68
+        ],
+        "pageCount": 13,
+        "headerIds": [
+          "2024-총선-04-0026"
+        ],
+        "headerCheck": "일치",
+        "programInHeader": true,
+        "contiguous": true
+      },
+      "meeting": [
+        {
+          "round": 4,
+          "pages": [
+            57,
+            67
+          ],
+          "headerIds": [
+            "2024-총선-04-0026"
+          ],
+          "agendaNumbers": [
+            26,
+            27,
+            28
+          ],
+          "containsOtherNumber": true,
+          "firstText": " ■제2024-총선-04-0026호<MBC-AM(표준FM) ‘신장식의뉴스하이킥’>, 제2024-총\n  선-04-0027호<MBC-AM(표준FM) ‘신장식의뉴스하이킥’>, 제2024-총선-04-0028\n  호<MBC-AM(표준FM) ‘신장식의뉴스하이킥’",
+          "lastText": "지\n 적은 적당하고 또 적절하고 때로는 준엄해야 된다고 생각합니다. 바로 그런 부분에서 이 프\n 로그램이 갖고 있는 구조적 문제는 여전히 지적해야 한다고 생각합니다. 저 역시 법정제재\n 로 결정했습니다. 이 안건은 일곱 분이 법정제재, 그다음에 한 분이 ‘문제없음’으로 해서, 이\n 것은 의견진술을 듣도록 하겠습니다.\n\n\n"
+        },
+        {
+          "round": 6,
+          "pages": [
+            59,
+            93
+          ],
+          "headerIds": [
+            "2024-총선-04-0026"
+          ],
+          "agendaNumbers": [
+            26
+          ],
+          "containsOtherNumber": false,
+          "firstText": " ■제2024-총선-04-0026호<MBC-AM(표준FM) ‘신장식의뉴스하이킥’>,\n\n\n\n                   제6차 회의발언내용 ­ 58\f   제2024-총선-04-0027호<MBC-AM(표준FM) ‘신장식의뉴스하이킥’>,\n   제202",
+          "lastText": " 있음) 10분 정도 쉬십시다.\n\n\n\n                                              【17시 35분 정회】\n\n\n\n                   제6차 회의발언내용 ­ 91\f                                              【17시 42분 속개】\n\n\n\n"
+        }
+      ],
+      "pageHits": [],
+      "vote": {
+        "page": "56~68",
+        "recordedCount": 10,
+        "values": {
+          "백선기": "징계",
+          "권재홍": "징계",
+          "최철호": "징계",
+          "손형기": "징계",
+          "박애성": "경고",
+          "김문환": "미참여",
+          "임정열": "행정지도",
+          "이미나": "주의",
+          "최창근": "징계",
+          "심재흔": "문제없음"
+        }
+      },
+      "court": {
+        "baseline": "2024구합68293",
+        "linked": "2024구합68293",
+        "reason": "재량권 일탈 및 남용",
+        "location": "재게시 판결문 9~16쪽",
+        "urls": [
+          "https://milkway1024.tistory.com/3408"
+        ],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-총선-04-0028",
+      "program": "신장식의 뉴스하이킥",
+      "decisionDate": "2024-02-15",
+      "initialSanction": "관계자 징계",
+      "decision": {
+        "sourceNo": "2024-총선-04-0028",
+        "pages": [
+          82,
+          90
+        ],
+        "pageCount": 9,
+        "headerIds": [
+          "2024-총선-04-0028"
+        ],
+        "headerCheck": "일치",
+        "programInHeader": true,
+        "contiguous": true
+      },
+      "meeting": [],
+      "pageHits": [],
+      "vote": {
+        "page": "82~90",
+        "recordedCount": 10,
+        "values": {
+          "백선기": "징계",
+          "권재홍": "징계",
+          "최철호": "징계",
+          "손형기": "징계",
+          "박애성": "경고",
+          "김문환": "미참여",
+          "임정열": "경고",
+          "이미나": "경고",
+          "최창근": "징계",
+          "심재흔": "경고"
+        }
+      },
+      "court": {
+        "baseline": "2024구합68347",
+        "linked": "2024구합68347",
+        "reason": "심의대상 및 규정 적용 오류",
+        "location": "판결문 15~16쪽",
+        "urls": [
+          "https://milkway1024.tistory.com/2515"
+        ],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-총선-05-0038",
+      "program": "박재홍의 한판승부",
+      "decisionDate": "2024-02-29",
+      "initialSanction": "관계자 징계",
+      "decision": {
+        "sourceNo": "2024-05-0038",
+        "pages": [
+          117,
+          135
+        ],
+        "pageCount": 19,
+        "headerIds": [
+          "2024-05-0038"
+        ],
+        "headerCheck": "불일치",
+        "programInHeader": true,
+        "contiguous": true
+      },
+      "meeting": [
+        {
+          "round": 5,
+          "pages": [
+            34,
+            43
+          ],
+          "headerIds": [
+            "2024-총선-05-0038"
+          ],
+          "agendaNumbers": [
+            38
+          ],
+          "containsOtherNumber": false,
+          "firstText": " ■제2024-총선-05-0038호<CBS-AM ‘박재홍의한판승부’>\n\n\n○ 백선기 위원장\n  - 38호 안건에 대해서 보고하십시오.\n\n\n○ 이성우 지상파방송팀장\n  - 의결번호 38호 CBS-AM의 ‘박재홍의 한판 승부’ 1월 16일 방송분입니다. ",
+          "lastText": "런데 조금 과격하게 나갔습니다.\n\n\n○ 최철호 위원\n  - 횟수를 줄여서 저도 자제하겠습니다. 아예 하지 마라 하시는 건 좀….\n\n\n○ 백선기 위원장\n  - 아유, 그렇지 않습니다.\n\n\n○ 최철호 위원\n  - 다시 한번 죄송하다는 말씀드리겠습니다.\n\n\n○ 백선기 위원장\n  - 예, 그렇게 양해해 주시니까 고맙습니다.\n\n\n"
+        }
+      ],
+      "pageHits": [],
+      "vote": {
+        "source": "붙임3-1 원문 번호 2024-05-0038",
+        "page": "117~135",
+        "recordedCount": 8,
+        "values": {
+          "백선기": "징계",
+          "손형기": "징계",
+          "권재홍": "징계",
+          "임정열": "징계",
+          "최철호": "징계",
+          "심재흔": "행정지도",
+          "이미나": "경고",
+          "박애성": "주의"
+        }
+      },
+      "court": {
+        "baseline": "미확인",
+        "linked": "미확인",
+        "reason": "심의대상 및 규정 적용 오류",
+        "location": "미디어오늘 2025-07-31",
+        "urls": [
+          "https://v.daum.net/v/9x4IbY2XCn"
+        ],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-총선-08-0059",
+      "program": "뉴스킹 박지훈입니다",
+      "decisionDate": "2024-03-14",
+      "initialSanction": "관계자 징계",
+      "decision": {
+        "sourceNo": "2024-총선-08-0059",
+        "pages": [
+          156,
+          161
+        ],
+        "pageCount": 6,
+        "headerIds": [
+          "2024-총선-08-0059"
+        ],
+        "headerCheck": "일치",
+        "programInHeader": true,
+        "contiguous": true
+      },
+      "meeting": [],
+      "pageHits": [],
+      "vote": {
+        "page": "156~161",
+        "recordedCount": 10,
+        "values": {
+          "백선기": "징계",
+          "권재홍": "징계",
+          "최철호": "징계",
+          "손형기": "징계",
+          "박애성": "경고",
+          "김문환": "징계",
+          "임정열": "경고",
+          "이미나": "경고",
+          "최창근": "미참여",
+          "심재흔": "주의"
+        }
+      },
+      "court": {
+        "baseline": "2024구합72063",
+        "linked": "2024구합72063",
+        "reason": "처분사유 불인정",
+        "location": "공식 판결 요지",
+        "urls": [
+          "https://sladmin.scourt.go.kr/dcboard/new/DcNewsViewAction.work?cbub_code=000220&gubun=44&pageIndex=1&scode_kname=&searchWord=&seqnum=27280"
+        ],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-총선-07-0046",
+      "program": "박재홍의 한판승부",
+      "decisionDate": "2024-03-21",
+      "initialSanction": "관계자 징계",
+      "decision": {
+        "sourceNo": "2024-총선-07-0046",
+        "pages": [
+          184,
+          197
+        ],
+        "pageCount": 14,
+        "headerIds": [
+          "2024-총선-07-0046"
+        ],
+        "headerCheck": "일치",
+        "programInHeader": true,
+        "contiguous": true
+      },
+      "meeting": [
+        {
+          "round": 7,
+          "pages": [
+            38,
+            44
+          ],
+          "headerIds": [
+            "2024-총선-07-0046"
+          ],
+          "agendaNumbers": [
+            46
+          ],
+          "containsOtherNumber": false,
+          "firstText": " ■제2024-총선-07-0046호<CBS-AM ‘박재홍의한판승부’>\n\n\n○백선기 위원장\n  - 자, 그러면 46호 안건에 대해서 보고하십시오.\n\n\n○이성우 지상파방송팀장\n  - 의결번호 46호 CBS-AM의 ‘박재홍의 한판 승부’ 1월 17일 방송분",
+          "lastText": "된다고 생각합니다. 이 안건은 5대1대1로 법정제재인데 수위를 결정하\n  겠습니다.\n\n\n○최창근 부위원장\n  - 의견진술 들은 다음에 수위 결정하는 것 아니에요?\n\n\n○백선기 위원장\n  - 그렇죠, 역시 최 위원님 확실하십니다. 이 안건은 법정제재인데 그 수위를 결정하기 위해서\n 다음 회의 때 의견진술을 듣겠습니다.\n\n\n"
+        }
+      ],
+      "pageHits": [],
+      "vote": {
+        "page": "184~197",
+        "recordedCount": 10,
+        "values": {
+          "백선기": "징계",
+          "권재홍": "징계",
+          "최철호": "징계",
+          "손형기": "징계",
+          "박애성": "주의",
+          "김문환": "징계",
+          "임정열": "징계",
+          "이미나": "미참여",
+          "최창근": "미참여",
+          "심재흔": "주의"
+        }
+      },
+      "court": {
+        "baseline": "2024구합71459",
+        "linked": "2024구합71459",
+        "reason": "처분사유 불인정",
+        "location": "재게시 판결문 20~22쪽",
+        "urls": [
+          "https://milkway1024.tistory.com/2885"
+        ],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-총선-09-0064",
+      "program": "신장식의 뉴스하이킥",
+      "decisionDate": "2024-03-21",
+      "initialSanction": "관계자 징계",
+      "decision": {
+        "sourceNo": "2024-총선-09-0064",
+        "pages": [
+          162,
+          173
+        ],
+        "pageCount": 12,
+        "headerIds": [
+          "2024-총선-09-0064"
+        ],
+        "headerCheck": "일치",
+        "programInHeader": true,
+        "contiguous": true
+      },
+      "meeting": [],
+      "pageHits": [],
+      "vote": {
+        "page": "162~173",
+        "recordedCount": 10,
+        "values": {
+          "백선기": "징계",
+          "권재홍": "징계",
+          "최철호": "징계",
+          "손형기": "징계",
+          "박애성": "경고",
+          "김문환": "징계",
+          "임정열": "경고",
+          "이미나": "미참여",
+          "최창근": "미참여",
+          "심재흔": "행정지도"
+        }
+      },
+      "court": {
+        "baseline": "미확인",
+        "linked": "미확인",
+        "reason": "판결 이유 미확인",
+        "location": "기존 의결서·보도",
+        "urls": [
+          "https://v.daum.net/v/Fvxf7I41e6?f=p"
+        ],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-총선-09-0063",
+      "program": "MBC 뉴스데스크 대전",
+      "decisionDate": "2024-03-28",
+      "initialSanction": "관계자 징계",
+      "decision": {
+        "sourceNo": "2024-총선-09-0063",
+        "pages": [
+          198,
+          204
+        ],
+        "pageCount": 7,
+        "headerIds": [
+          "2024-총선-09-0063"
+        ],
+        "headerCheck": "일치",
+        "programInHeader": true,
+        "contiguous": true
+      },
+      "meeting": [],
+      "pageHits": [],
+      "vote": {
+        "page": "198~204",
+        "recordedCount": 10,
+        "values": {
+          "백선기": "징계",
+          "권재홍": "징계",
+          "최철호": "징계",
+          "손형기": "징계",
+          "박애성": "경고",
+          "김문환": "징계",
+          "임정열": "주의",
+          "이미나": "주의",
+          "최창근": "미참여",
+          "심재흔": "문제없음"
+        }
+      },
+      "court": {
+        "baseline": "2024구합72711",
+        "linked": "2024구합72711",
+        "reason": "처분사유 불인정",
+        "location": "판결문 8~9쪽",
+        "urls": [
+          "https://milkway1024.tistory.com/3571"
+        ],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-총선-10-0073",
+      "program": "김종배의 시선집중",
+      "decisionDate": "2024-03-28",
+      "initialSanction": "관계자 징계",
+      "decision": {
+        "sourceNo": "2024-총선-10-0073",
+        "pages": [
+          205,
+          217
+        ],
+        "pageCount": 13,
+        "headerIds": [
+          "2024-총선-10-0073"
+        ],
+        "headerCheck": "일치",
+        "programInHeader": true,
+        "contiguous": true
+      },
+      "meeting": [],
+      "pageHits": [],
+      "vote": {
+        "page": "205~217",
+        "recordedCount": 10,
+        "values": {
+          "백선기": "징계",
+          "권재홍": "징계",
+          "최철호": "징계",
+          "손형기": "징계",
+          "박애성": "경고",
+          "김문환": "징계",
+          "임정열": "행정지도",
+          "이미나": "경고",
+          "최창근": "미참여",
+          "심재흔": "문제없음"
+        }
+      },
+      "court": {
+        "baseline": "2024구합72650",
+        "linked": "2024구합72650",
+        "reason": "심의대상 및 규정 적용 오류",
+        "location": "판결문 11쪽",
+        "urls": [
+          "https://milkway1024.tistory.com/m/3566"
+        ],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-총선-10-0072",
+      "program": "MBC 뉴스데스크",
+      "decisionDate": "2024-04-04",
+      "initialSanction": "관계자 징계",
+      "decision": {
+        "sourceNo": "2024-총선-10-0072",
+        "pages": [
+          218,
+          238
+        ],
+        "pageCount": 21,
+        "headerIds": [
+          "2024-총선-10-0072"
+        ],
+        "headerCheck": "일치",
+        "programInHeader": true,
+        "contiguous": true
+      },
+      "meeting": [
+        {
+          "round": 13,
+          "pages": [
+            3,
+            50
+          ],
+          "headerIds": [
+            "2024-총선-10-0072"
+          ],
+          "agendaNumbers": [
+            72
+          ],
+          "containsOtherNumber": false,
+          "firstText": " ■제2024-총선-10-0072호<MBC-TV ‘MBC 뉴스데스크’>\n\n\n○백선기 위원장\n - 그러면 아까 말씀드린 대로 두 가지 의견진술 사항에 관련해서 말씀 듣도록 하겠습니다. 먼저\n  72호 안건 관련해서 보고 말씀해 주시고 끝나면 의견진술자를",
+          "lastText": "됐는\n 데 10분 쉴까요.\n\n\n                                               【15시 53분 정회】\n\n\n\n                     제13차 회의발언내용 ­ 49\f                                               【16시 02분 속개】\n\n\n"
+        }
+      ],
+      "pageHits": [],
+      "vote": {
+        "page": "218~238",
+        "recordedCount": 10,
+        "values": {
+          "백선기": "징계",
+          "권재홍": "징계",
+          "최철호": "징계",
+          "손형기": "징계",
+          "박애성": "행정지도",
+          "김문환": "징계",
+          "임정열": "행정지도",
+          "이미나": "행정지도",
+          "최창근": "미참여",
+          "심재흔": "문제없음"
+        }
+      },
+      "court": {
+        "baseline": "2024구합72827",
+        "linked": "2024구합72827",
+        "reason": "심의대상 및 규정 적용 오류",
+        "location": "서울행정법원-2024구합72827(1).pdf 3~8쪽",
+        "urls": [
+          "https://imnews.imbc.com/replay/2025/nwdesk/article/6779498_36800.html",
+          "https://lbox.kr/v2/case/서울행정법원/2024구합72827"
+        ],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-총선-04-0027",
+      "program": "신장식의 뉴스하이킥",
+      "decisionDate": "2024-02-15",
+      "initialSanction": "경고",
+      "decision": {
+        "sourceNo": "2024-총선-04-0027",
+        "pages": [
+          69,
+          81
+        ],
+        "pageCount": 13,
+        "headerIds": [
+          "2024-총선-04-0027"
+        ],
+        "headerCheck": "일치",
+        "programInHeader": true,
+        "contiguous": true
+      },
+      "meeting": [],
+      "pageHits": [],
+      "vote": {
+        "page": "69~81",
+        "recordedCount": 10,
+        "values": {
+          "백선기": "징계",
+          "권재홍": "징계",
+          "최철호": "징계",
+          "손형기": "징계",
+          "박애성": "경고",
+          "김문환": "미참여",
+          "임정열": "경고",
+          "이미나": "경고",
+          "최창근": "경고",
+          "심재흔": "경고"
+        }
+      },
+      "court": {
+        "baseline": "2024구합68330",
+        "linked": "2024구합68330",
+        "reason": "심의대상 및 규정 적용 오류",
+        "location": "판결문 16쪽",
+        "urls": [
+          "https://milkway1024.tistory.com/2656"
+        ],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-총선-05-0036",
+      "program": "신장식의 뉴스하이킥",
+      "decisionDate": "2024-02-22",
+      "initialSanction": "경고",
+      "decision": {
+        "sourceNo": "2024-총선-05-0036",
+        "pages": [
+          105,
+          116
+        ],
+        "pageCount": 12,
+        "headerIds": [
+          "2024-총선-05-0036"
+        ],
+        "headerCheck": "일치",
+        "programInHeader": true,
+        "contiguous": true
+      },
+      "meeting": [
+        {
+          "round": 5,
+          "pages": [
+            21,
+            26
+          ],
+          "headerIds": [
+            "2024-총선-05-0036"
+          ],
+          "agendaNumbers": [
+            36
+          ],
+          "containsOtherNumber": false,
+          "firstText": " ■제2024-총선-05-0036호<MBC-AM(표준FM) ‘신장식의뉴스하이킥’>\n\n\n○ 백선기 위원장\n  - 다음 36호 관련해서 보고 말씀해 주십시오.\n\n\n○ 이성우 지상파방송팀장\n  - 보고드리겠습니다. 의결번호 36호 MBC-AM(표준FM) ‘",
+          "lastText": "견진술을 다음에\n 듣도록 하겠습니다. 조금 쉴까요? (“예” 하는 의원 있음) 10분간 휴정하겠습니다.\n\n\n                                              【15시 19분 정회】\n                                              【15시 28분 속개】\n\n\n"
+        },
+        {
+          "round": 7,
+          "pages": [
+            3,
+            17
+          ],
+          "headerIds": [
+            "2024-총선-05-0036"
+          ],
+          "agendaNumbers": [
+            36
+          ],
+          "containsOtherNumber": false,
+          "firstText": " ■제2024-총선-05-0036호<MBC-AM(표준FM) ‘신장식의뉴스하이킥’>\n\n\n○백선기 위원장\n  - 그러면 먼저 오늘 ‘의견진술 청취에 관한 건’ 36호와 관련해서 일단 보고해 주십시오.\n\n\n○이성우 지상파방송팀장\n  - 의결번호 36호 MB",
+          "lastText": "   제7차 회의발언내용 ­ 15\f  - 예.\n\n\n○백선기 위원장\n  - 저도 이것 ‘경고’로 가겠습니다. 관계자 징계 정도까지는 아닌 것 같고요, 이 안건은 ‘경고’.\n 그래서 4대2대1로 법정제재 가운데 ‘경고’로 결정되었습니다.\n\n\n나. 의결보류에관한건(지상파방송부문)(제2024-총선-06-0042∼0044호)\n\n\n"
+        }
+      ],
+      "pageHits": [],
+      "vote": {
+        "page": "105~116",
+        "recordedCount": 10,
+        "values": {
+          "백선기": "경고",
+          "권재홍": "경고",
+          "최철호": "징계",
+          "손형기": "징계",
+          "박애성": "미참여",
+          "김문환": "미참여",
+          "임정열": "미참여",
+          "이미나": "경고",
+          "최창근": "경고",
+          "심재흔": "행정지도"
+        }
+      },
+      "court": {
+        "baseline": "2024구합68354",
+        "linked": "2024구합68354",
+        "reason": "심의대상 및 규정 적용 오류",
+        "location": "판결문 14쪽",
+        "urls": [
+          "https://milkway1024.tistory.com/3299"
+        ],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-05-0019",
+      "program": "MBC 뉴스데스크",
+      "decisionDate": "2024-02-26",
+      "initialSanction": "경고",
+      "decision": {
+        "sourceNo": "2024-05-0019",
+        "pages": [
+          9,
+          10
+        ],
+        "pageCount": 2,
+        "headerIds": [],
+        "headerCheck": "표제 없음(발췌)",
+        "programInHeader": false,
+        "contiguous": true
+      },
+      "meeting": [],
+      "pageHits": [
+        {
+          "file": "(240226) 제5차(정기) 의결서.pdf",
+          "page": 3
+        }
+      ],
+      "vote": {
+        "source": "전체회의 지상파방송 부문 의결서(제2024-05차).pdf",
+        "page": "9~10",
+        "recordedCount": 7,
+        "values": {
+          "류희림": "경고",
+          "황성욱": "경고",
+          "허연회": "경고",
+          "김우석": "경고",
+          "이정옥": "경고",
+          "문재완": "권고",
+          "윤성옥": "미참여"
+        }
+      },
+      "court": {
+        "baseline": "2024구합70401",
+        "linked": "2024구합70401",
+        "reason": "방통위 의결 절차 위법",
+        "location": "판결문 18~24쪽",
+        "urls": [
+          "https://file.scourt.go.kr/dcboard/1769733250537_093410.pdf"
+        ],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-05-0020",
+      "program": "신장식의 뉴스하이킥",
+      "decisionDate": "2024-02-26",
+      "initialSanction": "경고",
+      "decision": {
+        "sourceNo": "2024-05-0020",
+        "pages": [
+          14,
+          15
+        ],
+        "pageCount": 2,
+        "headerIds": [],
+        "headerCheck": "표제 없음(발췌)",
+        "programInHeader": false,
+        "contiguous": true
+      },
+      "meeting": [],
+      "pageHits": [
+        {
+          "file": "(240226) 제5차(정기) 의결서.pdf",
+          "page": 3
+        }
+      ],
+      "vote": {
+        "source": "전체회의 지상파방송 부문 의결서(제2024-05차).pdf",
+        "page": "14~15",
+        "recordedCount": 7,
+        "values": {
+          "류희림": "경고",
+          "황성욱": "경고",
+          "허연회": "경고",
+          "김우석": "경고",
+          "문재완": "경고",
+          "이정옥": "징계",
+          "윤성옥": "미참여"
+        }
+      },
+      "court": {
+        "baseline": "2024구합70302",
+        "linked": "2024구합70302",
+        "reason": "심의기간 예외 요건 불충족",
+        "location": "판결문 12~13쪽",
+        "urls": [
+          "https://milkway1024.tistory.com/3376"
+        ],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-총선-12-0095",
+      "program": "김현정의 뉴스쇼",
+      "decisionDate": "2024-04-18",
+      "initialSanction": "경고",
+      "decision": {
+        "sourceNo": "2024-총선-12-0095",
+        "pages": [
+          325,
+          337
+        ],
+        "pageCount": 13,
+        "headerIds": [
+          "2024-총선-12-0095"
+        ],
+        "headerCheck": "일치",
+        "programInHeader": true,
+        "contiguous": true
+      },
+      "meeting": [
+        {
+          "round": 15,
+          "pages": [
+            70,
+            86
+          ],
+          "headerIds": [
+            "2024-총선-12-0095"
+          ],
+          "agendaNumbers": [
+            95
+          ],
+          "containsOtherNumber": false,
+          "firstText": " ■제2024-총선-12-0095호<CBS-AM ‘김현정의뉴스쇼’>\n\n\n○백선기 위원장\n - 95호 안건에 관련해서 보고 말씀해 주십시오.\n\n\n○이성우 지상파방송팀장\n - 의결번호 95호 CBS-AM의 <김현정의 뉴스쇼> 1월 31일, 2월 1일 방송",
+          "lastText": "다. 그럼 본 안건은 5:3으로 ‘경고’. ‘법정제재’ 가운데 ‘경고’로 결정됐습니다. 10\n 분 쉬겠습니다.\n\n\n                                            【18시 31분 정회】\n                                            【18시 41분 속개】\n\n\n"
+        }
+      ],
+      "pageHits": [],
+      "vote": {
+        "page": "325~337",
+        "recordedCount": 10,
+        "values": {
+          "백선기": "경고",
+          "권재홍": "경고",
+          "최철호": "경고",
+          "손형기": "경고",
+          "박애성": "행정지도",
+          "김문환": "경고",
+          "임정열": "행정지도",
+          "이미나": "미참여",
+          "최창근": "미참여",
+          "심재흔": "행정지도"
+        }
+      },
+      "court": {
+        "baseline": "2024구합72537",
+        "linked": "2024구합72537",
+        "reason": "처분사유 불인정",
+        "location": "재게시 판결문 17~21쪽",
+        "urls": [
+          "https://milkway1024.tistory.com/3149",
+          "https://m.nocutnews.co.kr/news/6580647",
+          "https://www.kmcc.go.kr/download.do?fileSeq=59184#page=1"
+        ],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2023-21-0151",
+      "program": "김종배의 시선집중",
+      "decisionDate": "2023-10-16",
+      "initialSanction": "주의",
+      "decision": null,
+      "meeting": [],
+      "pageHits": [
+        {
+          "file": "(231016) 제21차(정기) 발언내용(공개).pdf",
+          "page": 51
+        },
+        {
+          "file": "(231016) 제21차(정기) 발언내용(공개).pdf",
+          "page": 52
+        }
+      ],
+      "vote": {
+        "source": "(231016) 제21차(정기) 발언내용(공개).pdf",
+        "page": "52",
+        "recordedCount": 7,
+        "values": {
+          "김우석": "주의",
+          "윤성옥": "문제없음",
+          "옥시찬": "미참여",
+          "김유진": "미참여",
+          "류희림": "주의",
+          "황성욱": "주의",
+          "허연회": "주의"
+        }
+      },
+      "court": {
+        "baseline": "2024구합54409",
+        "linked": "2024구합54409",
+        "reason": "방통위 의결 절차 위법",
+        "location": "서울행정법원-2024구합54409.pdf 5~10쪽",
+        "urls": [
+          "https://www.yna.co.kr/amp/view/AKR20241210119100004"
+        ],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2023-22-0166",
+      "program": "MBC 뉴스데스크",
+      "decisionDate": "2023-10-30",
+      "initialSanction": "주의",
+      "decision": {
+        "sourceNo": "2023-22-0166",
+        "pages": [
+          17,
+          19
+        ],
+        "pageCount": 3,
+        "headerIds": [],
+        "headerCheck": "표제 없음(발췌)",
+        "programInHeader": false,
+        "contiguous": true
+      },
+      "meeting": [],
+      "pageHits": [
+        {
+          "file": "(231030) 제22차(정기) 발언내용(공개).pdf",
+          "page": 11
+        },
+        {
+          "file": "(231030) 제22차(정기) 의결서.pdf",
+          "page": 2
+        },
+        {
+          "file": "(231030) 제22차(정기) 의결서.pdf",
+          "page": 3
+        }
+      ],
+      "vote": {
+        "source": "전체회의 지상파방송 부문 의결서(제2023-22차).pdf",
+        "page": "17~19",
+        "recordedCount": 7,
+        "values": {
+          "류희림": "주의",
+          "황성욱": "주의",
+          "허연회": "주의",
+          "김우석": "주의",
+          "옥시찬": "문제없음",
+          "윤성옥": "문제없음",
+          "김유진": "문제없음"
+        }
+      },
+      "court": {
+        "baseline": "2024구합54829 / 2025누5802",
+        "linked": "2024구합54829 / 2025누5802",
+        "reason": "처분사유 불인정",
+        "location": "서울고등법원-2025누5802.pdf 1~2, 9, 32쪽",
+        "urls": [
+          "https://imnews.imbc.com/replay/2024/nwdesk/article/6665772_36515.html",
+          "https://news.mbc.co.kr/news/2025/society/article/6780209_36718.html"
+        ],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-총선-08-0056",
+      "program": "MBC 뉴스데스크 울산",
+      "decisionDate": "2024-03-14",
+      "initialSanction": "주의",
+      "decision": {
+        "sourceNo": "2024-총선-08-0056",
+        "pages": [
+          136,
+          140
+        ],
+        "pageCount": 5,
+        "headerIds": [
+          "2024-총선-08-0056"
+        ],
+        "headerCheck": "일치",
+        "programInHeader": true,
+        "contiguous": true
+      },
+      "meeting": [],
+      "pageHits": [],
+      "vote": {
+        "page": "136~140",
+        "recordedCount": 10,
+        "values": {
+          "백선기": "주의",
+          "권재홍": "주의",
+          "최철호": "주의",
+          "손형기": "주의",
+          "박애성": "주의",
+          "김문환": "미참여",
+          "임정열": "주의",
+          "이미나": "주의",
+          "최창근": "미참여",
+          "심재흔": "주의"
+        }
+      },
+      "court": {
+        "baseline": "2024구합71466",
+        "linked": "2024구합71466",
+        "reason": "처분사유 불인정",
+        "location": "판결문 12쪽",
+        "urls": [
+          "https://www.scourt.go.kr/portal/dcboard/DcNewsViewAction.work?gubun=44&seqnum=26904"
+        ],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-총선-08-0057",
+      "program": "김종배의 시선집중",
+      "decisionDate": "2024-03-14",
+      "initialSanction": "주의",
+      "decision": {
+        "sourceNo": "2024-총선-08-0057",
+        "pages": [
+          141,
+          155
+        ],
+        "pageCount": 15,
+        "headerIds": [
+          "2024-총선-08-0057"
+        ],
+        "headerCheck": "일치",
+        "programInHeader": true,
+        "contiguous": true
+      },
+      "meeting": [],
+      "pageHits": [],
+      "vote": {
+        "page": "141~155",
+        "recordedCount": 10,
+        "values": {
+          "백선기": "주의",
+          "권재홍": "경고",
+          "최철호": "경고",
+          "손형기": "경고",
+          "박애성": "주의",
+          "김문환": "미참여",
+          "임정열": "주의",
+          "이미나": "주의",
+          "최창근": "미참여",
+          "심재흔": "주의"
+        }
+      },
+      "court": {
+        "baseline": "2024구합71343",
+        "linked": "2024구합71343",
+        "reason": "심의대상 및 규정 적용 오류",
+        "location": "판결문 7~14쪽",
+        "urls": [
+          "https://milkway1024.tistory.com/3479"
+        ],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-총선-09-0067",
+      "program": "김혜영의 뉴스공감",
+      "decisionDate": "2024-03-21",
+      "initialSanction": "주의",
+      "decision": {
+        "sourceNo": "2024-총선-09-0067",
+        "pages": [
+          174,
+          183
+        ],
+        "pageCount": 10,
+        "headerIds": [
+          "2024-총선-09-0067"
+        ],
+        "headerCheck": "일치",
+        "programInHeader": true,
+        "contiguous": true
+      },
+      "meeting": [],
+      "pageHits": [],
+      "vote": {
+        "page": "174~183",
+        "recordedCount": 10,
+        "values": {
+          "백선기": "주의",
+          "권재홍": "주의",
+          "최철호": "주의",
+          "손형기": "주의",
+          "박애성": "주의",
+          "김문환": "주의",
+          "임정열": "행정지도",
+          "이미나": "미참여",
+          "최창근": "미참여",
+          "심재흔": "행정지도"
+        }
+      },
+      "court": {
+        "baseline": "2024구합72643",
+        "linked": "2024구합72643",
+        "reason": "심의대상 및 규정 적용 오류",
+        "location": "서울행정법원_2024구합72643.pdf 8~9쪽",
+        "urls": [
+          "https://milkway1024.tistory.com/3469",
+          "https://www.scourt.go.kr/portal/dcboard/DcNewsViewAction.work?gubun=44&seqnum=27415"
+        ],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-총선-13-0106",
+      "program": "김현정의 뉴스쇼",
+      "decisionDate": "2024-04-25",
+      "initialSanction": "경고",
+      "decision": {
+        "sourceNo": "2024-총선-13-0106",
+        "pages": [
+          381,
+          393
+        ],
+        "pageCount": 13,
+        "headerIds": [
+          "2024-총선-13-0106"
+        ],
+        "headerCheck": "일치",
+        "programInHeader": true,
+        "contiguous": true
+      },
+      "meeting": [
+        {
+          "round": 13,
+          "pages": [
+            91,
+            99
+          ],
+          "headerIds": [
+            "2024-총선-13-0106"
+          ],
+          "agendaNumbers": [
+            106
+          ],
+          "containsOtherNumber": false,
+          "firstText": " ■제2024-총선-13-0106호<CBS-AM ‘김현정의뉴스쇼’>\n\n\n○백선기 위원장\n - 106호 안건에 관련해서 보고 말씀해 주십시오.\n\n\n○이성우 지상파방송팀장\n - 의결번호 106호 CBS-AM <김현정의 뉴스쇼> 2월 2일 방송분입니다. 시",
+          "lastText": "잠깐만요. 이거는 객관성도 위배되는 게 분명한데요.\n\n\n○이성우 지상파방송팀장\n - 예, 그거는 제외한 것은 아니고.\n\n\n○백선기 위원장\n - 그것은 포함하고.\n\n\n○권재홍 부위원장\n - 아, 포함되고, 예.\n\n\n○백선기 위원장\n - 다 포함하면 됩니다. 민원인이 전부 「공직선거법」을 다 알 수 있는 건 아니니까요.\n\n\n"
+        },
+        {
+          "round": 16,
+          "pages": [
+            4,
+            32
+          ],
+          "headerIds": [
+            "2024-총선-13-0106"
+          ],
+          "agendaNumbers": [
+            106
+          ],
+          "containsOtherNumber": false,
+          "firstText": "  ■제2024-총선-13-0106호<CBS-AM ‘김현정의뉴스쇼’>\n\n\n○백선기 위원장\n - 오늘 저희가 의결할 건은 총 4건이고 아까 보고 말씀 들으셨지만 모두가 다 의견진술에 해당\n 되는 겁니다. 4건인데 다 각자 중요한 것. 그래서 저희가 지난",
+          "lastText": " 두 분, ‘문제없음’ 한\n  분. 그래서 ‘경고’로 결정됐습니다. 한 10분간 좀 정회하겠습니다.\n\n\n                                               【15시 49분 정회】\n                                               【15시 58분 속개】\n\n\n"
+        }
+      ],
+      "pageHits": [],
+      "vote": {
+        "page": "381~393",
+        "recordedCount": 10,
+        "values": {
+          "백선기": "경고",
+          "권재홍": "경고",
+          "최철호": "경고",
+          "손형기": "경고",
+          "박애성": "경고",
+          "김문환": "징계",
+          "임정열": "행정지도",
+          "이미나": "행정지도",
+          "최창근": "미참여",
+          "심재흔": "문제없음"
+        }
+      },
+      "court": {
+        "baseline": "2024구합72544",
+        "linked": "2024구합72544",
+        "reason": "심의대상 및 규정 적용 오류",
+        "location": "판결문 12~13쪽",
+        "urls": [
+          "https://milkway1024.tistory.com/3467",
+          "https://www.scourt.go.kr/portal/dcboard/DcNewsViewAction.work?gubun=44&seqnum=27413",
+          "https://www.kmcc.go.kr/download.do?fileSeq=59184#page=1"
+        ],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2023-21-0149",
+      "program": "김어준의 뉴스공장",
+      "decisionDate": "2023-10-16",
+      "initialSanction": "관계자 징계",
+      "decision": null,
+      "meeting": [],
+      "pageHits": [
+        {
+          "file": "(231016) 제21차(정기) 의결서.pdf",
+          "page": 3
+        },
+        {
+          "file": "(231016) 제21차(정기) 발언내용(공개).pdf",
+          "page": 49
+        },
+        {
+          "file": "(231016) 제21차(정기) 발언내용(공개).pdf",
+          "page": 50
+        }
+      ],
+      "vote": {
+        "source": "(231016) 제21차(정기) 발언내용(공개).pdf",
+        "page": "50",
+        "recordedCount": 7,
+        "values": {
+          "김우석": "관계자 징계",
+          "윤성옥": "문제없음",
+          "옥시찬": "미참여",
+          "김유진": "미참여",
+          "류희림": "관계자 징계",
+          "황성욱": "관계자 징계",
+          "허연회": "관계자 징계"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-08-0035",
+      "program": "김어준의 뉴스공장",
+      "decisionDate": "2024-04-15",
+      "initialSanction": "관계자 징계",
+      "decision": null,
+      "meeting": [],
+      "pageHits": [
+        {
+          "file": "(240415) 제8차(정기) 발언내용(공개).pdf",
+          "page": 9
+        },
+        {
+          "file": "(240415) 제8차(정기) 의결서.pdf",
+          "page": 3
+        },
+        {
+          "file": "(240415) 제8차(정기) 발언내용(공개).pdf",
+          "page": 9
+        },
+        {
+          "file": "(240415) 제8차(정기) 발언내용(공개).pdf",
+          "page": 10
+        },
+        {
+          "file": "(240415) 제8차(정기) 발언내용(공개).pdf",
+          "page": 11
+        },
+        {
+          "file": "(240415) 제8차(정기) 발언내용(공개).pdf",
+          "page": 12
+        }
+      ],
+      "vote": {
+        "source": "(240415) 제8차(정기) 발언내용(공개).pdf · 전체회의 직접 발언 일부 확인",
+        "page": "9~12",
+        "recordedCount": 8,
+        "values": {
+          "김우석": "관계자 징계",
+          "허연회": "관계자 징계",
+          "황성욱": "관계자 징계",
+          "김유진": "문제없음",
+          "이정옥": "미참여",
+          "문재완": "주의",
+          "윤성옥": "문제없음",
+          "류희림": "관계자 징계"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-08-0036",
+      "program": "신장식의 신장개업",
+      "decisionDate": "2024-04-15",
+      "initialSanction": "관계자 징계",
+      "decision": null,
+      "meeting": [],
+      "pageHits": [
+        {
+          "file": "(240415) 제8차(정기) 발언내용(공개).pdf",
+          "page": 9
+        },
+        {
+          "file": "(240415) 제8차(정기) 발언내용(공개).pdf",
+          "page": 10
+        },
+        {
+          "file": "(240415) 제8차(정기) 발언내용(공개).pdf",
+          "page": 11
+        },
+        {
+          "file": "(240415) 제8차(정기) 발언내용(공개).pdf",
+          "page": 12
+        }
+      ],
+      "vote": {
+        "source": "(240415) 제8차(정기) 발언내용(공개).pdf · 전체회의 직접 발언 일부 확인",
+        "page": "9~12",
+        "recordedCount": 8,
+        "values": {
+          "김우석": "관계자 징계",
+          "허연회": "관계자 징계",
+          "황성욱": "관계자 징계",
+          "김유진": "문제없음",
+          "이정옥": "미참여",
+          "류희림": "관계자 징계",
+          "문재완": "주의",
+          "윤성옥": "문제없음"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-총선-13-0103",
+      "program": "MBC 뉴스데스크",
+      "decisionDate": "2024-04-18",
+      "initialSanction": "관계자 징계",
+      "decision": {
+        "sourceNo": "2024-총선-13-0103",
+        "pages": [
+          338,
+          354
+        ],
+        "pageCount": 17,
+        "headerIds": [
+          "2024-총선-13-0103"
+        ],
+        "headerCheck": "일치",
+        "programInHeader": true,
+        "contiguous": true
+      },
+      "meeting": [
+        {
+          "round": 15,
+          "pages": [
+            86,
+            105
+          ],
+          "headerIds": [
+            "2024-총선-13-0103"
+          ],
+          "agendaNumbers": [
+            103
+          ],
+          "containsOtherNumber": false,
+          "firstText": " ■제2024-총선-13-0103호<MBC-TV ‘MBC 뉴스데스크’>\n\n\n○백선기 위원장\n - 위원님들 전부 들어오셨기 때문에 속개하도록 하겠습니다. 103호 안건에 대해서 보고 말\n 씀해 주십시오.\n\n\n○이성우 지상파방송팀장\n - 의결번호 103호",
+          "lastText": "홍 부위원장\n - ‘관계자 징계’입니다.\n\n\n○백선기 위원장\n - ‘관계자 징계’. 심 위원님은?\n\n\n○심재흔 위원\n - ‘문제없음’입니다.\n\n\n○백선기 위원장\n\n\n\n                   제15차 회의발언내용 ­ 104\f - ‘문제없음’으로 가죠? 본 안건은 5:2:1로 ‘관계자 징계’로 결정하였습니다.\n\n\n"
+        }
+      ],
+      "pageHits": [],
+      "vote": {
+        "page": "338~354",
+        "recordedCount": 10,
+        "values": {
+          "백선기": "징계",
+          "권재홍": "징계",
+          "최철호": "징계",
+          "손형기": "징계",
+          "박애성": "경고",
+          "김문환": "징계",
+          "임정열": "경고",
+          "이미나": "미참여",
+          "최창근": "미참여",
+          "심재흔": "문제없음"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-총선-14-0115",
+      "program": "스트레이트",
+      "decisionDate": "2024-04-29",
+      "initialSanction": "관계자 징계",
+      "decision": {
+        "sourceNo": "2024-총선-14-0115",
+        "pages": [
+          407,
+          418
+        ],
+        "pageCount": 12,
+        "headerIds": [
+          "2024-총선-14-0115"
+        ],
+        "headerCheck": "일치",
+        "programInHeader": true,
+        "contiguous": true
+      },
+      "meeting": [
+        {
+          "round": 14,
+          "pages": [
+            79,
+            94
+          ],
+          "headerIds": [
+            "2024-총선-14-0115"
+          ],
+          "agendaNumbers": [
+            115
+          ],
+          "containsOtherNumber": false,
+          "firstText": " ■제2024-총선-14-0115호<MBC-TV ‘스트레이트’>\n\n\n○백선기 위원장\n - 회의 다시 진행하도록 하겠습니다. 115호 안건에 대해서 보고 말씀해 주십시오.\n\n\n○이성우 지상파방송팀장\n - 의결번호 115호 MBC-TV의 <스트레이트> 2",
+          "lastText": "제일까, 아니면 알 권리의 공익성의 차원의 문제일까. 판\n\n 단하기 대단히 어려워서 왜 이 프로그램 제작진들은 이렇게 해서 이거를 방송으로 편성해서\n 내보냈을까 하는 의견을 듣고 싶습니다. 저도 ‘법정제제'입니다. 그래서 현재 이 안건은 6대 1\n 대 1대 1로 ‘법정제재'로 가기 위한 ‘의견진술'로 결정하겠습니다.\n\n\n"
+        },
+        {
+          "round": 17,
+          "pages": [
+            4,
+            38
+          ],
+          "headerIds": [
+            "2024-총선-14-0115"
+          ],
+          "agendaNumbers": [
+            115
+          ],
+          "containsOtherNumber": false,
+          "firstText": " ■제2024-총선-14-0115호<MBC-TV ‘스트레이트’>\n\n\n○백선기 위원장\n - 오늘은 아까 모두에서 말씀드린 대로 저희들 제17차 선거방송심의위원회가 시작한 이후로 아\n 마 공식적으로 다루는 안건에 남아 있는 의결 건이 한 건입니다. 오늘 ",
+          "lastText": "있습니까? 그러면 이상으로 제22대 국회의원선거 제17차 선거방송심의위원\n 회 회의를 모두 마치도록 하겠습니다. 그동안 수고하셨습니다.\n\n\n                                               【11시 41분 폐회】\n\n\n\n\n\n                     제17차 회의발언내용 ­ 38"
+        }
+      ],
+      "pageHits": [],
+      "vote": {
+        "page": "407~418",
+        "recordedCount": 10,
+        "values": {
+          "백선기": "징계",
+          "권재홍": "미참여",
+          "최철호": "징계",
+          "손형기": "징계",
+          "박애성": "징계",
+          "김문환": "징계",
+          "임정열": "행정지도",
+          "이미나": "보류",
+          "최창근": "미참여",
+          "심재흔": "문제없음"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2023-22-0168",
+      "program": "최경영의 최강시사",
+      "decisionDate": "2023-10-30",
+      "initialSanction": "경고",
+      "decision": null,
+      "meeting": [],
+      "pageHits": [
+        {
+          "file": "(231030) 제22차(정기) 의결서.pdf",
+          "page": 3
+        },
+        {
+          "file": "(231030) 제22차(정기) 발언내용(공개).pdf",
+          "page": 16
+        },
+        {
+          "file": "(231030) 제22차(정기) 발언내용(공개).pdf",
+          "page": 17
+        },
+        {
+          "file": "(231030) 제22차(정기) 발언내용(공개).pdf",
+          "page": 18
+        },
+        {
+          "file": "(231030) 제22차(정기) 발언내용(공개).pdf",
+          "page": 19
+        }
+      ],
+      "vote": {
+        "source": "전체회의 지상파방송 부문 의결서(제2023-22차).pdf",
+        "page": "38~38",
+        "recordedCount": 7,
+        "values": {
+          "김우석": "경고",
+          "윤성옥": "문제없음",
+          "류희림": "경고",
+          "황성욱": "경고",
+          "허연회": "경고",
+          "옥시찬": "미참여",
+          "김유진": "미참여"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2023-25-0194",
+      "program": "김어준의 뉴스공장",
+      "decisionDate": "2023-12-04",
+      "initialSanction": "경고",
+      "decision": {
+        "sourceNo": "2023-25-0194",
+        "pages": [
+          7,
+          9
+        ],
+        "pageCount": 3,
+        "headerIds": [],
+        "headerCheck": "표제 없음(발췌)",
+        "programInHeader": false,
+        "contiguous": true
+      },
+      "meeting": [],
+      "pageHits": [
+        {
+          "file": "(231204) 제25차(정기) 의결서.pdf",
+          "page": 2
+        }
+      ],
+      "vote": {
+        "source": "전체회의 지상파방송 부문 의결서(제2023-25차).pdf",
+        "page": "7~9",
+        "recordedCount": 7,
+        "values": {
+          "류희림": "경고",
+          "황성욱": "경고",
+          "허연회": "경고",
+          "김우석": "경고",
+          "옥시찬": "문제없음",
+          "윤성옥": "문제없음",
+          "김유진": "문제없음"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-총선-04-0033",
+      "program": "뉴스킹 박지훈입니다",
+      "decisionDate": "2024-02-15",
+      "initialSanction": "경고",
+      "decision": {
+        "sourceNo": "2024-총선-04-0033",
+        "pages": [
+          91,
+          104
+        ],
+        "pageCount": 14,
+        "headerIds": [
+          "2024-총선-04-0033"
+        ],
+        "headerCheck": "일치",
+        "programInHeader": true,
+        "contiguous": true
+      },
+      "meeting": [
+        {
+          "round": 4,
+          "pages": [
+            80,
+            83
+          ],
+          "headerIds": [
+            "2024-총선-04-0033"
+          ],
+          "agendaNumbers": [
+            33
+          ],
+          "containsOtherNumber": false,
+          "firstText": " ■제2024-총선-04-0033호<YTN-FM ‘뉴스킹박지훈입니다’>\n\n\n○ 백선기 위원장\n  - 33호 안건 보고해 주시기 바랍니다.\n\n\n○ 이성우 지상파방송팀장\n  - 의결번호 33호 YTN-FM의 ‘뉴스킹 박지훈입니다’ 1월 2일, 3일, 4일",
+          "lastText": "음 의견 표현에 있어서\n 의 자유로움이 지나치도록 한쪽으로 편향돼 있다는 말씀을 드립니다. 그래서 이 부분에 관\n 련해서는 제작진의 견해를 저도 듣고 싶습니다. 그다음에 법정제재로 결정할지 행정지도 결\n 정할지는 그다음에 결정하도록 하겠습니다. 그래서 이것은 법정제재는 통과가 됐는데 일단\n 의견진술을 받도록 하겠습니다.\n"
+        },
+        {
+          "round": 6,
+          "pages": [
+            93,
+            116
+          ],
+          "headerIds": [
+            "2024-총선-04-0033"
+          ],
+          "agendaNumbers": [
+            33
+          ],
+          "containsOtherNumber": false,
+          "firstText": " ■제2024-총선-04-0033호<YTN-FM ‘뉴스킹박지훈입니다’>\n\n\n○ 백선기 위원장\n  - 다시 속개하도록 하겠습니다. 33호 안건에 대해서 보고하십시오.\n\n\n○ 이성우 지상파방송팀장\n  - 의결번호 33호 YTN-FM의 ‘뉴스킹 박지훈입니다",
+          "lastText": "  - 예.\n\n\n○ 이미나 위원\n  - 저는 ‘주의’로 하겠습니다.\n\n\n\n                   제6차 회의발언내용 ­ 114\f○ 백선기 위원장\n  - 저는 ‘경고’로 하겠습니다. 그래서 이 부분 33호 안건은 법정제재 가운데 ‘경고’ 5, 그다음에\n  ‘주의’ 3. 5대3으로 이건 ‘경고’로 결정되었습니다.\n"
+        }
+      ],
+      "pageHits": [],
+      "vote": {
+        "page": "91~104",
+        "recordedCount": 10,
+        "values": {
+          "백선기": "경고",
+          "권재홍": "경고",
+          "최철호": "경고",
+          "손형기": "경고",
+          "박애성": "주의",
+          "김문환": "미참여",
+          "임정열": "행정지도",
+          "이미나": "주의",
+          "최창근": "경고",
+          "심재흔": "주의"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-06-0025",
+      "program": "더뉴스 1부",
+      "decisionDate": "2024-03-11",
+      "initialSanction": "관계자 징계",
+      "decision": null,
+      "meeting": [],
+      "pageHits": [
+        {
+          "file": "(240311) 제6차(정기) 의결서.pdf",
+          "page": 3
+        },
+        {
+          "file": "(240311) 제6차(정기) 발언내용(공개).pdf",
+          "page": 18
+        },
+        {
+          "file": "(240311) 제6차(정기) 발언내용(공개).pdf",
+          "page": 19
+        }
+      ],
+      "vote": {
+        "source": "(240311) 제6차(정기) 발언내용(공개).pdf",
+        "page": "19",
+        "recordedCount": 7,
+        "values": {
+          "문재완": "경고",
+          "허연회": "관계자 징계",
+          "김우석": "관계자 징계",
+          "김유진": "문제없음",
+          "류희림": "관계자 징계",
+          "이정옥": "관계자 징계",
+          "황성욱": "경고"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-07-0028",
+      "program": "MBC 뉴스데스크",
+      "decisionDate": "2024-03-25",
+      "initialSanction": "경고",
+      "decision": {
+        "sourceNo": "2024-07-0028",
+        "pages": [
+          20,
+          23
+        ],
+        "pageCount": 4,
+        "headerIds": [],
+        "headerCheck": "표제 없음(발췌)",
+        "programInHeader": false,
+        "contiguous": true
+      },
+      "meeting": [],
+      "pageHits": [
+        {
+          "file": "(240325) 제7차(정기) 발언내용(공개).pdf",
+          "page": 3
+        },
+        {
+          "file": "(240325) 제7차(정기) 의결서.pdf",
+          "page": 2
+        }
+      ],
+      "vote": {
+        "source": "전체회의 지상파방송 부문 의결서(제2024-07차)_1.pdf",
+        "page": "20~23",
+        "recordedCount": 8,
+        "values": {
+          "류희림": "경고",
+          "황성욱": "경고",
+          "허연회": "경고",
+          "김우석": "경고",
+          "이정옥": "경고",
+          "문재완": "주의",
+          "윤성옥": "문제없음",
+          "김유진": "문제없음"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-07-0029",
+      "program": "MBC 뉴스데스크",
+      "decisionDate": "2024-03-25",
+      "initialSanction": "경고",
+      "decision": {
+        "sourceNo": "2024-07-0029",
+        "pages": [
+          35,
+          38
+        ],
+        "pageCount": 4,
+        "headerIds": [],
+        "headerCheck": "표제 없음(발췌)",
+        "programInHeader": false,
+        "contiguous": true
+      },
+      "meeting": [],
+      "pageHits": [],
+      "vote": {
+        "source": "전체회의 지상파방송 부문 의결서(제2024-07차)_1.pdf",
+        "page": "35~38",
+        "recordedCount": 8,
+        "values": {
+          "류희림": "경고",
+          "황성욱": "경고",
+          "허연회": "경고",
+          "김우석": "경고",
+          "이정옥": "경고",
+          "문재완": "주의",
+          "윤성옥": "문제없음",
+          "김유진": "문제없음"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-총선-10-0081",
+      "program": "뉴스 TOP10",
+      "decisionDate": "2024-04-11",
+      "initialSanction": "경고",
+      "decision": {
+        "sourceNo": "2024-총선-10-0081",
+        "pages": [
+          246,
+          253
+        ],
+        "pageCount": 8,
+        "headerIds": [
+          "2024-총선-10-0081"
+        ],
+        "headerCheck": "일치",
+        "programInHeader": true,
+        "contiguous": true
+      },
+      "meeting": [
+        {
+          "round": 14,
+          "pages": [
+            41,
+            62
+          ],
+          "headerIds": [
+            "2024-총선-10-0081"
+          ],
+          "agendaNumbers": [
+            81
+          ],
+          "containsOtherNumber": false,
+          "firstText": " ■제2024-총선-10-0081호<채널A-TV ‘뉴스TOP10’>\n\n\n○백선기 위원장\n - 81호 안건에 관련해서 보고 말씀해 주십시오.\n\n\n○유지현 종편보도채널팀 차장\n - 의결번호 제81호 채널A <뉴스 TOP10> 2월 7일 방송분입니다. <‘",
+          "lastText": "○백선기 위원장\n - 그러면 ‘경고’가 여섯 분. 오케이. 이거 자꾸 헷갈립니다, 이거. ‘법정제재’ 가운데 ‘경고’ 여섯\n  분, ‘주의’ 한 분, ‘관계자 징계’ 한 분으로 결정됐습니다. ‘법정제재’ 가운데 ‘경고’로 결정됐습\n  니다.\n\n\n 다. 의결보류에관한건(지상파방송부문)(제2024-총선-10-0077호)\n\n\n"
+        }
+      ],
+      "pageHits": [],
+      "vote": {
+        "page": "246~253",
+        "recordedCount": 10,
+        "values": {
+          "백선기": "경고",
+          "권재홍": "경고",
+          "최철호": "경고",
+          "손형기": "경고",
+          "박애성": "경고",
+          "김문환": "주의",
+          "임정열": "징계",
+          "이미나": "미참여",
+          "최창근": "미참여",
+          "심재흔": "경고"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-총선-12-0098",
+      "program": "김혜영의 뉴스공감",
+      "decisionDate": "2024-04-11",
+      "initialSanction": "경고",
+      "decision": {
+        "sourceNo": "2024-총선-12-0098",
+        "pages": [
+          239,
+          245
+        ],
+        "pageCount": 7,
+        "headerIds": [
+          "2024-총선-12-0098"
+        ],
+        "headerCheck": "일치",
+        "programInHeader": true,
+        "contiguous": true
+      },
+      "meeting": [
+        {
+          "round": 14,
+          "pages": [
+            33,
+            41
+          ],
+          "headerIds": [
+            "2024-총선-12-0098"
+          ],
+          "agendaNumbers": [
+            98
+          ],
+          "containsOtherNumber": false,
+          "firstText": " ■제2024-총선-12-0098호<cpbc(가톨릭평화방송)-FM ‘김혜영의뉴스공감’>\n\n\n○백선기 위원장\n - 98호 안건에 관련해서 이야기해 주십시오. 보고 말씀해 주십시오.\n\n\n○이성우 지상파방송팀장\n - 의결번호 98호 가톨릭평화방송-FM의 <",
+          "lastText": "분입니다. 이 사안은 6:3으로 ‘법정제재' 가운데 ‘경고’로\n 결정됐습니다. 한 10분간 쉬겠습니다.\n\n\n                                               【16시 35분 정회】\n                                               【16시 43분 속개】\n"
+        }
+      ],
+      "pageHits": [],
+      "vote": {
+        "page": "239~245",
+        "recordedCount": 10,
+        "values": {
+          "백선기": "경고",
+          "권재홍": "경고",
+          "최철호": "경고",
+          "손형기": "경고",
+          "박애성": "경고",
+          "김문환": "경고",
+          "임정열": "주의",
+          "이미나": "주의",
+          "최창근": "미참여",
+          "심재흔": "주의"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-총선-12-0091",
+      "program": "MBC 뉴스데스크",
+      "decisionDate": "2024-04-18",
+      "initialSanction": "경고",
+      "decision": {
+        "sourceNo": "2024-총선-12-0091",
+        "pages": [
+          254,
+          288
+        ],
+        "pageCount": 35,
+        "headerIds": [
+          "2024-총선-12-0091"
+        ],
+        "headerCheck": "일치",
+        "programInHeader": true,
+        "contiguous": true
+      },
+      "meeting": [
+        {
+          "round": 15,
+          "pages": [
+            3,
+            28
+          ],
+          "headerIds": [
+            "2024-총선-12-0091"
+          ],
+          "agendaNumbers": [
+            91
+          ],
+          "containsOtherNumber": false,
+          "firstText": " ■제2024-총선-12-0091호<MBC-TV ‘MBC 뉴스데스크’>\n\n\n○백선기 위원장\n - 오늘 회의 안건을 진행하도록 하겠습니다. 오늘은 저희가 여태까지 해왔던 것과 좀 다르\n 게 기본적으로 진술자 견해를 듣는 것이 6가지 안건입니다. 그래서 ",
+          "lastText": "- 그러면 ‘경고’로 낮추겠습니다.\n\n\n○백선기 위원장\n\n\n\n                    제15차 회의발언내용 ­ 27\f - 그럼 본 안건은 ‘법정제재’ 가운데 ‘경고’ 다섯 분, ‘주의’ 한 분, ‘행정지도’ 한 분, ‘문제\n  없음’ 한 분. 5:1:1:1로 본 안건은 ‘경고’로 결정되었음을 말씀드립니다.\n\n\n"
+        }
+      ],
+      "pageHits": [],
+      "vote": {
+        "page": "254~288",
+        "recordedCount": 10,
+        "values": {
+          "백선기": "경고",
+          "권재홍": "경고",
+          "최철호": "경고",
+          "손형기": "경고",
+          "박애성": "행정지도",
+          "김문환": "경고",
+          "임정열": "행정지도",
+          "이미나": "미참여",
+          "최창근": "미참여",
+          "심재흔": "문제없음"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-총선-12-0093",
+      "program": "신장식의 뉴스하이킥",
+      "decisionDate": "2024-04-18",
+      "initialSanction": "경고",
+      "decision": {
+        "sourceNo": "2024-총선-12-0093",
+        "pages": [
+          289,
+          309
+        ],
+        "pageCount": 21,
+        "headerIds": [
+          "2024-총선-12-0093"
+        ],
+        "headerCheck": "일치",
+        "programInHeader": true,
+        "contiguous": true
+      },
+      "meeting": [
+        {
+          "round": 15,
+          "pages": [
+            28,
+            48
+          ],
+          "headerIds": [
+            "2024-총선-12-0093"
+          ],
+          "agendaNumbers": [
+            93
+          ],
+          "containsOtherNumber": false,
+          "firstText": " ■제2024-총선-12-0093호<MBC-AM ‘신장식의뉴스하이킥’>\n\n\n○백선기 위원장\n - 조금 쉴까요 아니면 계속 진행할까요? 이렇게 하나하나씩 하면 좀. 자, 두 번째 안건은\n  갑시다. 그러면 93호 안건에 관련해서 보고 말씀해 주십시오.\n",
+          "lastText": "합니까? 본 안건은 ‘법정제재’ 가운데 ‘경고’로 5:3으로 ‘경고’가 결정됐습니다. 10분\n 간 휴식합니다.\n\n\n                                            【16시 35분 정회】\n                                            【16시 45분 속개】\n\n\n"
+        }
+      ],
+      "pageHits": [],
+      "vote": {
+        "page": "289~309",
+        "recordedCount": 10,
+        "values": {
+          "백선기": "경고",
+          "권재홍": "경고",
+          "최철호": "경고",
+          "손형기": "경고",
+          "박애성": "행정지도",
+          "김문환": "경고",
+          "임정열": "행정지도",
+          "이미나": "미참여",
+          "최창근": "미참여",
+          "심재흔": "행정지도"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-총선-13-0104",
+      "program": "권순표의 뉴스하이킥",
+      "decisionDate": "2024-04-18",
+      "initialSanction": "경고",
+      "decision": {
+        "sourceNo": "2024-총선-13-0104",
+        "pages": [
+          355,
+          380
+        ],
+        "pageCount": 26,
+        "headerIds": [
+          "2024-총선-13-0104"
+        ],
+        "headerCheck": "일치",
+        "programInHeader": true,
+        "contiguous": true
+      },
+      "meeting": [
+        {
+          "round": 13,
+          "pages": [
+            73,
+            91
+          ],
+          "headerIds": [
+            "2024-총선-13-0104",
+            "2024-총선-13-0105"
+          ],
+          "agendaNumbers": [
+            104,
+            105
+          ],
+          "containsOtherNumber": true,
+          "firstText": " ■제2024-총선-13-0104호<MBC-AM(표준FM) ‘권순표의뉴스하이킥’>\n\n\n○백선기 위원장\n - 다음 104호 안건에 관련해서 보고 말씀해 주십시오.\n\n\n○이성우 지상파방송팀장\n - 의결번호 104호 MBC-AM(표준FM)의 <권순표의 뉴스",
+          "lastText": "할 사람 있어요? 이미나 위원님.\n\n\n○이미나 위원\n - 저는 ‘행정지도’, ‘의견제시’ 하겠습니다.\n\n\n○백선기 위원장\n - ‘의견제시’ 하겠습니까? 본 105호 안건은 ‘행정지도’로 가는데 ‘권고’ 의견이 일곱 분, ‘의견제\n  시’가 한 분, ‘문제없음’이 한 분. 그래서 7:1:1로 ‘권고’로 결정되었습니다.\n\n\n"
+        },
+        {
+          "round": 15,
+          "pages": [
+            105,
+            122
+          ],
+          "headerIds": [
+            "2024-총선-13-0104"
+          ],
+          "agendaNumbers": [
+            104
+          ],
+          "containsOtherNumber": false,
+          "firstText": " ■제2024-총선-13-0104호<MBC-AM ‘권순표의뉴스하이킥’>\n\n\n○백선기 위원장\n - 104호 안건에 관련해서 보고 말씀해 주십시오.\n\n\n○이성우 지상파방송팀장\n - 의결번호 104호 MBC-AM의 ‘권순표의 뉴스하이킥’ 3월 11일, 12",
+          "lastText": "7. 폐회\n\n\n○백선기 위원장\n - 이상으로 제22대 국회의원선거 제15차 선거방송심의위원회 회의를 모두 마치도록 하겠\n  습니다. 수고하셨습니다.\n\n\n                                            【20시 39분 폐회】\n\n\n                   제15차 회의발언내용 ­ 122"
+        }
+      ],
+      "pageHits": [],
+      "vote": {
+        "page": "355~380",
+        "recordedCount": 10,
+        "values": {
+          "백선기": "경고",
+          "권재홍": "경고",
+          "최철호": "경고",
+          "손형기": "경고",
+          "박애성": "경고",
+          "김문환": "경고",
+          "임정열": "주의",
+          "이미나": "미참여",
+          "최창근": "미참여",
+          "심재흔": "문제없음"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2023-19-0116",
+      "program": "주진우 라이브",
+      "decisionDate": "2023-09-11",
+      "initialSanction": "주의",
+      "decision": null,
+      "meeting": [],
+      "pageHits": [
+        {
+          "file": "(230911) 제19차(정기) 발언내용(공개).pdf",
+          "page": 2
+        },
+        {
+          "file": "(230911) 제19차(정기) 의결서.pdf",
+          "page": 2
+        },
+        {
+          "file": "(230911) 제19차(정기) 발언내용(공개).pdf",
+          "page": 8
+        },
+        {
+          "file": "(230911) 제19차(정기) 발언내용(공개).pdf",
+          "page": 9
+        },
+        {
+          "file": "(230911) 제19차(정기) 발언내용(공개).pdf",
+          "page": 10
+        }
+      ],
+      "vote": {
+        "source": "전체회의 지상파방송 부문 의결서(제2023-19차).pdf",
+        "page": "4~5",
+        "recordedCount": 7,
+        "values": {
+          "허연회": "주의",
+          "류희림": "주의",
+          "윤성옥": "의견제시",
+          "황성욱": "주의",
+          "김우석": "주의",
+          "옥시찬": "권고",
+          "김유진": "의견제시"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2023-19-0117",
+      "program": "김어준의 뉴스공장",
+      "decisionDate": "2023-09-11",
+      "initialSanction": "주의",
+      "decision": null,
+      "meeting": [],
+      "pageHits": [
+        {
+          "file": "(230911) 제19차(정기) 발언내용(공개).pdf",
+          "page": 8
+        },
+        {
+          "file": "(230911) 제19차(정기) 발언내용(공개).pdf",
+          "page": 9
+        },
+        {
+          "file": "(230911) 제19차(정기) 발언내용(공개).pdf",
+          "page": 10
+        }
+      ],
+      "vote": {
+        "source": "전체회의 지상파방송 부문 의결서(제2023-19차).pdf",
+        "page": "9~10",
+        "recordedCount": 7,
+        "values": {
+          "허연회": "주의",
+          "류희림": "주의",
+          "윤성옥": "의견제시",
+          "황성욱": "주의",
+          "김우석": "주의",
+          "옥시찬": "의견제시",
+          "김유진": "의견제시"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2023-19-0120",
+      "program": "김어준의 뉴스공장",
+      "decisionDate": "2023-09-11",
+      "initialSanction": "주의",
+      "decision": null,
+      "meeting": [],
+      "pageHits": [
+        {
+          "file": "(230911) 제19차(정기) 의결서.pdf",
+          "page": 2
+        },
+        {
+          "file": "(230911) 제19차(정기) 발언내용(공개).pdf",
+          "page": 14
+        },
+        {
+          "file": "(230911) 제19차(정기) 발언내용(공개).pdf",
+          "page": 15
+        }
+      ],
+      "vote": {
+        "source": "(230911) 제19차(정기) 발언내용(공개).pdf",
+        "page": "14~15",
+        "recordedCount": 3,
+        "values": {
+          "김우석": "주의",
+          "류희림": "주의",
+          "윤성옥": "문제없음"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2023-19-0121",
+      "program": "김종배의 시선집중",
+      "decisionDate": "2023-09-11",
+      "initialSanction": "주의",
+      "decision": null,
+      "meeting": [],
+      "pageHits": [
+        {
+          "file": "(230911) 제19차(정기) 의결서.pdf",
+          "page": 2
+        },
+        {
+          "file": "(230911) 제19차(정기) 발언내용(공개).pdf",
+          "page": 15
+        },
+        {
+          "file": "(230911) 제19차(정기) 발언내용(공개).pdf",
+          "page": 16
+        },
+        {
+          "file": "(230911) 제19차(정기) 발언내용(공개).pdf",
+          "page": 17
+        }
+      ],
+      "vote": {
+        "source": "(230911) 제19차(정기) 발언내용(공개).pdf",
+        "page": "16~17",
+        "recordedCount": 3,
+        "values": {
+          "김우석": "주의",
+          "류희림": "주의",
+          "윤성옥": "문제없음"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2023-20-0134",
+      "program": "MBC 뉴스데스크",
+      "decisionDate": "2023-09-25",
+      "initialSanction": "주의",
+      "decision": null,
+      "meeting": [],
+      "pageHits": [
+        {
+          "file": "(230925) 제20차(정기) 발언내용(공개).pdf",
+          "page": 16
+        },
+        {
+          "file": "(230925) 제20차(정기) 발언내용(공개).pdf",
+          "page": 17
+        },
+        {
+          "file": "(230925) 제20차(정기) 발언내용(공개).pdf",
+          "page": 18
+        },
+        {
+          "file": "(230925) 제20차(정기) 발언내용(공개).pdf",
+          "page": 19
+        }
+      ],
+      "vote": {
+        "source": "(230925) 제20차(정기) 발언내용(공개).pdf",
+        "page": "17~19",
+        "recordedCount": 7,
+        "values": {
+          "옥시찬": "문제없음",
+          "김우석": "주의",
+          "윤성옥": "문제없음",
+          "류희림": "주의",
+          "황성욱": "주의",
+          "허연회": "주의",
+          "김유진": "문제없음"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2023-21-0143",
+      "program": "김어준의 뉴스공장",
+      "decisionDate": "2023-10-16",
+      "initialSanction": "주의",
+      "decision": null,
+      "meeting": [],
+      "pageHits": [
+        {
+          "file": "(231016) 제21차(정기) 의결서.pdf",
+          "page": 2
+        },
+        {
+          "file": "(231016) 제21차(정기) 발언내용(공개).pdf",
+          "page": 38
+        }
+      ],
+      "vote": {
+        "source": "(231016) 제21차(정기) 발언내용(공개).pdf · 전체회의 직접 발언 일부 확인",
+        "page": "38~38",
+        "recordedCount": 7,
+        "values": {
+          "김우석": "주의",
+          "옥시찬": "권고",
+          "윤성옥": "문제없음",
+          "류희림": "주의",
+          "황성욱": "주의",
+          "허연회": "주의",
+          "김유진": "권고"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2023-21-0144",
+      "program": "김어준의 뉴스공장",
+      "decisionDate": "2023-10-16",
+      "initialSanction": "주의",
+      "decision": null,
+      "meeting": [],
+      "pageHits": [
+        {
+          "file": "(231016) 제21차(정기) 발언내용(공개).pdf",
+          "page": 38
+        },
+        {
+          "file": "(231016) 제21차(정기) 발언내용(공개).pdf",
+          "page": 39
+        }
+      ],
+      "vote": {
+        "source": "(231016) 제21차(정기) 발언내용(공개).pdf · 전체회의 직접 발언 일부 확인",
+        "page": "38~39",
+        "recordedCount": 7,
+        "values": {
+          "김우석": "주의",
+          "옥시찬": "문제없음",
+          "윤성옥": "문제없음",
+          "류희림": "주의",
+          "황성욱": "주의",
+          "허연회": "주의",
+          "김유진": "권고"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2023-21-0145",
+      "program": "김어준의 뉴스공장",
+      "decisionDate": "2023-10-16",
+      "initialSanction": "주의",
+      "decision": null,
+      "meeting": [],
+      "pageHits": [
+        {
+          "file": "(231016) 제21차(정기) 발언내용(공개).pdf",
+          "page": 39
+        }
+      ],
+      "vote": {
+        "source": "(231016) 제21차(정기) 발언내용(공개).pdf · 전체회의 직접 발언 일부 확인",
+        "page": "39~39",
+        "recordedCount": 7,
+        "values": {
+          "김우석": "주의",
+          "옥시찬": "권고",
+          "윤성옥": "문제없음",
+          "류희림": "주의",
+          "황성욱": "주의",
+          "허연회": "주의",
+          "김유진": "권고"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2023-21-0146",
+      "program": "김어준의 뉴스공장",
+      "decisionDate": "2023-10-16",
+      "initialSanction": "주의",
+      "decision": null,
+      "meeting": [],
+      "pageHits": [
+        {
+          "file": "(231016) 제21차(정기) 발언내용(공개).pdf",
+          "page": 39
+        },
+        {
+          "file": "(231016) 제21차(정기) 발언내용(공개).pdf",
+          "page": 40
+        }
+      ],
+      "vote": {
+        "source": "(231016) 제21차(정기) 발언내용(공개).pdf · 전체회의 직접 발언 일부 확인",
+        "page": "39~40",
+        "recordedCount": 7,
+        "values": {
+          "김우석": "주의",
+          "옥시찬": "문제없음",
+          "윤성옥": "문제없음",
+          "류희림": "주의",
+          "황성욱": "주의",
+          "허연회": "주의",
+          "김유진": "의견제시"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2023-21-0150",
+      "program": "신장식의 신장개업",
+      "decisionDate": "2023-10-16",
+      "initialSanction": "주의",
+      "decision": null,
+      "meeting": [],
+      "pageHits": [
+        {
+          "file": "(231016) 제21차(정기) 의결서.pdf",
+          "page": 3
+        },
+        {
+          "file": "(231016) 제21차(정기) 발언내용(공개).pdf",
+          "page": 50
+        },
+        {
+          "file": "(231016) 제21차(정기) 발언내용(공개).pdf",
+          "page": 51
+        }
+      ],
+      "vote": {
+        "source": "(231016) 제21차(정기) 발언내용(공개).pdf",
+        "page": "51",
+        "recordedCount": 7,
+        "values": {
+          "김우석": "주의",
+          "윤성옥": "문제없음",
+          "옥시찬": "미참여",
+          "김유진": "미참여",
+          "류희림": "주의",
+          "황성욱": "주의",
+          "허연회": "주의"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2023-21-0152",
+      "program": "이동형의 뉴스! 정면승부",
+      "decisionDate": "2023-10-16",
+      "initialSanction": "주의",
+      "decision": null,
+      "meeting": [],
+      "pageHits": [
+        {
+          "file": "(231016) 제21차(정기) 의결서.pdf",
+          "page": 3
+        },
+        {
+          "file": "(231016) 제21차(정기) 발언내용(공개).pdf",
+          "page": 52
+        },
+        {
+          "file": "(231016) 제21차(정기) 발언내용(공개).pdf",
+          "page": 53
+        },
+        {
+          "file": "(231016) 제21차(정기) 발언내용(공개).pdf",
+          "page": 54
+        }
+      ],
+      "vote": {
+        "source": "(231016) 제21차(정기) 발언내용(공개).pdf",
+        "page": "53~54",
+        "recordedCount": 7,
+        "values": {
+          "김우석": "주의",
+          "윤성옥": "문제없음",
+          "옥시찬": "미참여",
+          "김유진": "미참여",
+          "류희림": "주의",
+          "황성욱": "주의",
+          "허연회": "주의"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2023-21-0154",
+      "program": "김어준의 뉴스공장",
+      "decisionDate": "2023-10-16",
+      "initialSanction": "주의",
+      "decision": null,
+      "meeting": [],
+      "pageHits": [
+        {
+          "file": "(231016) 제21차(정기) 발언내용(공개).pdf",
+          "page": 37
+        },
+        {
+          "file": "(231016) 제21차(정기) 의결서.pdf",
+          "page": 2
+        },
+        {
+          "file": "(231016) 제21차(정기) 발언내용(공개).pdf",
+          "page": 40
+        }
+      ],
+      "vote": {
+        "source": "(231016) 제21차(정기) 발언내용(공개).pdf · 전체회의 직접 발언 일부 확인",
+        "page": "40~40",
+        "recordedCount": 7,
+        "values": {
+          "김우석": "주의",
+          "옥시찬": "문제없음",
+          "윤성옥": "문제없음",
+          "류희림": "주의",
+          "황성욱": "주의",
+          "허연회": "주의",
+          "김유진": "권고"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2023-21-0155",
+      "program": "김어준의 뉴스공장",
+      "decisionDate": "2023-10-16",
+      "initialSanction": "주의",
+      "decision": null,
+      "meeting": [],
+      "pageHits": [
+        {
+          "file": "(231016) 제21차(정기) 발언내용(공개).pdf",
+          "page": 40
+        },
+        {
+          "file": "(231016) 제21차(정기) 발언내용(공개).pdf",
+          "page": 41
+        }
+      ],
+      "vote": {
+        "source": "(231016) 제21차(정기) 발언내용(공개).pdf · 전체회의 직접 발언 일부 확인",
+        "page": "40~41",
+        "recordedCount": 7,
+        "values": {
+          "김우석": "주의",
+          "옥시찬": "문제없음",
+          "윤성옥": "문제없음",
+          "류희림": "주의",
+          "황성욱": "주의",
+          "허연회": "주의",
+          "김유진": "의견제시"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2023-22-0169",
+      "program": "신장식의 신장개업",
+      "decisionDate": "2023-10-30",
+      "initialSanction": "주의",
+      "decision": null,
+      "meeting": [],
+      "pageHits": [
+        {
+          "file": "(231030) 제22차(정기) 의결서.pdf",
+          "page": 3
+        },
+        {
+          "file": "(231030) 제22차(정기) 발언내용(공개).pdf",
+          "page": 16
+        },
+        {
+          "file": "(231030) 제22차(정기) 발언내용(공개).pdf",
+          "page": 17
+        },
+        {
+          "file": "(231030) 제22차(정기) 발언내용(공개).pdf",
+          "page": 18
+        },
+        {
+          "file": "(231030) 제22차(정기) 발언내용(공개).pdf",
+          "page": 19
+        }
+      ],
+      "vote": {
+        "source": "(231030) 제22차(정기) 발언내용(공개).pdf · 전체회의 직접 발언 일부 확인",
+        "page": "16~19",
+        "recordedCount": 7,
+        "values": {
+          "김우석": "주의",
+          "윤성옥": "문제없음",
+          "옥시찬": "미참여",
+          "김유진": "미참여",
+          "류희림": "주의",
+          "황성욱": "주의",
+          "허연회": "주의"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2023-23-0184",
+      "program": "이동형의 뉴스! 정면승부",
+      "decisionDate": "2023-11-13",
+      "initialSanction": "주의",
+      "decision": null,
+      "meeting": [],
+      "pageHits": [
+        {
+          "file": "(231113) 제23차(정기) 의결서.pdf",
+          "page": 3
+        },
+        {
+          "file": "(231113) 제23차(정기) 발언내용(공개).pdf",
+          "page": 30
+        },
+        {
+          "file": "(231113) 제23차(정기) 발언내용(공개).pdf",
+          "page": 31
+        },
+        {
+          "file": "(231113) 제23차(정기) 발언내용(공개).pdf",
+          "page": 32
+        }
+      ],
+      "vote": {
+        "source": "(231113) 제23차(정기) 발언내용(공개).pdf · 전체회의 직접 발언 일부 확인",
+        "page": "30~32",
+        "recordedCount": 7,
+        "values": {
+          "김우석": "주의",
+          "윤성옥": "문제없음",
+          "옥시찬": "미참여",
+          "김유진": "미참여",
+          "류희림": "주의",
+          "황성욱": "주의",
+          "허연회": "주의"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2023-23-0185",
+      "program": "2시 뉴스외전",
+      "decisionDate": "2023-11-13",
+      "initialSanction": "주의",
+      "decision": null,
+      "meeting": [],
+      "pageHits": [
+        {
+          "file": "(231113) 제23차(정기) 발언내용(공개).pdf",
+          "page": 32
+        },
+        {
+          "file": "(231113) 제23차(정기) 발언내용(공개).pdf",
+          "page": 33
+        },
+        {
+          "file": "(231113) 제23차(정기) 발언내용(공개).pdf",
+          "page": 34
+        }
+      ],
+      "vote": {
+        "source": "전체회의 지상파방송 부문 의결서(제2023-23차).pdf",
+        "page": "59~61",
+        "recordedCount": 7,
+        "values": {
+          "김우석": "주의",
+          "윤성옥": "문제없음",
+          "류희림": "주의",
+          "황성욱": "주의",
+          "허연회": "주의",
+          "옥시찬": "문제없음",
+          "김유진": "의견제시"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-03-0010",
+      "program": "주진우 라이브",
+      "decisionDate": "2024-01-22",
+      "initialSanction": "주의",
+      "decision": null,
+      "meeting": [],
+      "pageHits": [
+        {
+          "file": "(240122) 제3차(정기) 발언내용(공개).pdf",
+          "page": 5
+        },
+        {
+          "file": "(240122) 제3차(정기) 의결서.pdf",
+          "page": 3
+        },
+        {
+          "file": "(240122) 제3차(정기) 발언내용(공개).pdf",
+          "page": 5
+        },
+        {
+          "file": "(240122) 제3차(정기) 발언내용(공개).pdf",
+          "page": 6
+        },
+        {
+          "file": "(240122) 제3차(정기) 발언내용(공개).pdf",
+          "page": 7
+        }
+      ],
+      "vote": {
+        "source": "전체회의 지상파방송 부문 의결서(제2024-03차).pdf",
+        "page": "9~10",
+        "recordedCount": 7,
+        "values": {
+          "김우석": "주의",
+          "이정옥": "주의",
+          "류희림": "주의",
+          "황성욱": "주의",
+          "허연회": "주의",
+          "문재완": "주의",
+          "윤성옥": "미참여"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-05-0018",
+      "program": "신장식의 뉴스하이킥",
+      "decisionDate": "2024-02-26",
+      "initialSanction": "주의",
+      "decision": null,
+      "meeting": [],
+      "pageHits": [
+        {
+          "file": "(240226) 제5차(정기) 발언내용(공개).pdf",
+          "page": 6
+        },
+        {
+          "file": "(240226) 제5차(정기) 의결서.pdf",
+          "page": 3
+        },
+        {
+          "file": "(240226) 제5차(정기) 발언내용(공개).pdf",
+          "page": 7
+        }
+      ],
+      "vote": {
+        "source": "전체회의 지상파방송 부문 의결서(제2024-05차).pdf",
+        "page": "4~5",
+        "recordedCount": 7,
+        "values": {
+          "허연회": "주의",
+          "류희림": "주의",
+          "황성욱": "주의",
+          "김우석": "주의",
+          "이정옥": "주의",
+          "문재완": "주의",
+          "윤성옥": "미참여"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-06-0023",
+      "program": "OBS 뉴스 O",
+      "decisionDate": "2024-03-11",
+      "initialSanction": "주의",
+      "decision": null,
+      "meeting": [],
+      "pageHits": [
+        {
+          "file": "(240311) 제6차(정기) 의결서.pdf",
+          "page": 3
+        },
+        {
+          "file": "(240311) 제6차(정기) 발언내용(공개).pdf",
+          "page": 10
+        },
+        {
+          "file": "(240311) 제6차(정기) 발언내용(공개).pdf",
+          "page": 17
+        },
+        {
+          "file": "(240311) 제6차(정기) 발언내용(공개).pdf",
+          "page": 18
+        }
+      ],
+      "vote": {
+        "source": "전체회의 지상파방송 부문 의결서(제2024-06차).pdf",
+        "page": "4~8",
+        "recordedCount": 8,
+        "values": {
+          "김우석": "주의",
+          "허연회": "주의",
+          "문재완": "권고",
+          "류희림": "주의",
+          "황성욱": "주의",
+          "이정옥": "주의",
+          "김유진": "문제없음",
+          "윤성옥": "문제없음"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-06-0024",
+      "program": "JTBC 뉴스룸",
+      "decisionDate": "2024-03-11",
+      "initialSanction": "주의",
+      "decision": null,
+      "meeting": [],
+      "pageHits": [
+        {
+          "file": "(240311) 제6차(정기) 의결서.pdf",
+          "page": 3
+        },
+        {
+          "file": "(240311) 제6차(정기) 발언내용(공개).pdf",
+          "page": 18
+        },
+        {
+          "file": "(240311) 제6차(정기) 발언내용(공개).pdf",
+          "page": 19
+        }
+      ],
+      "vote": {
+        "source": "(240311) 제6차(정기) 발언내용(공개).pdf",
+        "page": "19",
+        "recordedCount": 7,
+        "values": {
+          "문재완": "권고",
+          "허연회": "주의",
+          "김우석": "주의",
+          "김유진": "문제없음",
+          "류희림": "주의",
+          "이정옥": "주의",
+          "황성욱": "권고"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-07-0030",
+      "program": "주진우 라이브",
+      "decisionDate": "2024-03-25",
+      "initialSanction": "주의",
+      "decision": {
+        "sourceNo": "2024-07-0030",
+        "pages": [
+          5,
+          6
+        ],
+        "pageCount": 2,
+        "headerIds": [],
+        "headerCheck": "표제 없음(발췌)",
+        "programInHeader": false,
+        "contiguous": true
+      },
+      "meeting": [],
+      "pageHits": [
+        {
+          "file": "(240325) 제7차(정기) 의결서.pdf",
+          "page": 2
+        }
+      ],
+      "vote": {
+        "source": "전체회의 지상파방송 부문 의결서(제2024-07차)_2.pdf",
+        "page": "5~6",
+        "recordedCount": 8,
+        "values": {
+          "류희림": "주의",
+          "황성욱": "주의",
+          "허연회": "주의",
+          "김우석": "주의",
+          "이정옥": "주의",
+          "윤성옥": "주의",
+          "문재완": "권고",
+          "김유진": "의결보류"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-총선-12-0094",
+      "program": "김종배의 시선집중",
+      "decisionDate": "2024-04-18",
+      "initialSanction": "주의",
+      "decision": {
+        "sourceNo": "2024-총선-12-0094",
+        "pages": [
+          310,
+          324
+        ],
+        "pageCount": 15,
+        "headerIds": [
+          "2024-총선-12-0094"
+        ],
+        "headerCheck": "일치",
+        "programInHeader": true,
+        "contiguous": true
+      },
+      "meeting": [
+        {
+          "round": 15,
+          "pages": [
+            48,
+            70
+          ],
+          "headerIds": [
+            "2024-총선-12-0094"
+          ],
+          "agendaNumbers": [
+            94
+          ],
+          "containsOtherNumber": false,
+          "firstText": " ■제2024-총선-12-0094호<MBC-AM ‘김종배의시선집중’>\n\n\n○백선기 위원장\n - 위원님들 충분히 쉬셨습니까? 다시 속개하도록 하겠습니다. 다음 안건은 94호 안건입니\n  다. 보고 말씀해 주십시오.\n\n\n○이성우 지상파방송팀장\n - 의결번",
+          "lastText": "음’ 그대로 유지하겠습니다.\n\n\n○백선기 위원장\n\n\n\n                    제15차 회의발언내용 ­ 69\f - ‘문제없음’ 그대로. 저는 ‘주의’로 하겠습니다. 그래서 본 안건은 ‘법정제재’ 가운데 ‘주의’\n  5인, 경고 1인, 행정지도 1인, 문제없음 1인, 5:1:1:1로 ‘주의’로 결정됐습니다.\n\n\n"
+        }
+      ],
+      "pageHits": [],
+      "vote": {
+        "page": "310~324",
+        "recordedCount": 10,
+        "values": {
+          "백선기": "주의",
+          "권재홍": "주의",
+          "최철호": "주의",
+          "손형기": "주의",
+          "박애성": "주의",
+          "김문환": "경고",
+          "임정열": "행정지도",
+          "이미나": "미참여",
+          "최창근": "미참여",
+          "심재흔": "문제없음"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-총선-13-0114",
+      "program": "뉴스A",
+      "decisionDate": "2024-04-25",
+      "initialSanction": "주의",
+      "decision": {
+        "sourceNo": "2024-총선-13-0114",
+        "pages": [
+          400,
+          406
+        ],
+        "pageCount": 7,
+        "headerIds": [
+          "2024-총선-13-0114"
+        ],
+        "headerCheck": "일치",
+        "programInHeader": true,
+        "contiguous": true
+      },
+      "meeting": [
+        {
+          "round": 13,
+          "pages": [
+            57,
+            64
+          ],
+          "headerIds": [
+            "2024-총선-13-0114"
+          ],
+          "agendaNumbers": [
+            114
+          ],
+          "containsOtherNumber": false,
+          "firstText": " ■제2024-총선-13-0114호<채널A ‘뉴스A’>\n\n\n○백선기 위원장\n - 114호 안건 보고해 주십시오.\n\n\n○강연구 종편보도채널팀장\n - 의결사항 나 시정요구청구 심의에 관한 건 보고드리겠습니다. 의결번호 제114호 채널A <뉴스\n  A> 4",
+          "lastText": " 결정하기가 어렵습니다. 저 역시 ‘의결보류’로 하겠습니다. 그래서 현재 이\n  114호는 8:1로 ‘의결보류’로 결정했습니다.\n\n\n○심재흔 위원\n - 참고로 물어보는데 다시 보기는 그대로 있습니까, 아직? 계속 떠 있어요?\n\n\n○강연구 종편보도채널팀장\n - 예, 영상은 수정되지 않고 이제 밑에 스크립트만 수정된 거로.\n"
+        },
+        {
+          "round": 14,
+          "pages": [
+            65,
+            79
+          ],
+          "headerIds": [
+            "2024-총선-13-0114"
+          ],
+          "agendaNumbers": [
+            114
+          ],
+          "containsOtherNumber": false,
+          "firstText": " ■제2024-총선-13-0114호<채널A ‘뉴스A’>\n\n\n○백선기 위원장\n - 다음 114호 안건에 대해서 보고 말씀해 주십시오.\n\n\n○유지현 종편보도채널팀 차장\n - 의결번호 제114호 시정요구 청구 심의에 관한 건입니다. 채널A <뉴스A> 4월 ",
+          "lastText": "               【18시 18분 정회】\n                                               【18시 27분 속개】\n\n\n\n                     제14차 회의발언내용 ­ 78\f 마. 선거방송심의에관한건(지상파방송부문)(제2024-총선-14-0115호∼0117호)\n\n\n"
+        },
+        {
+          "round": 16,
+          "pages": [
+            55,
+            84
+          ],
+          "headerIds": [
+            "2024-총선-13-0114"
+          ],
+          "agendaNumbers": [
+            114
+          ],
+          "containsOtherNumber": false,
+          "firstText": " ■제2024-총선-13-0114호<채널A ‘뉴스A’>\n\n\n\n\n                     제16차 회의발언내용 ­ 55\f○백선기 위원장\n - 다시 회의를 시작하겠습니다. 114호 안건에 대해서 보고 말씀해 주십시오.\n\n\n○강연구 종편보도채널",
+          "lastText": "니다.\n\n7. 폐회\n\n\n○백선기 위원장\n - 이상으로 제22대 국회의원선거 제16차 선거방송심의위원회 회의를 모두 마치도록 하겠습니다.\n\n\n                                               【18시 46분 폐회】\n\n\n\n\n\n                     제16차 회의발언내용 ­ 84"
+        }
+      ],
+      "pageHits": [],
+      "vote": {
+        "page": "400~406",
+        "recordedCount": 10,
+        "values": {
+          "백선기": "주의",
+          "권재홍": "주의",
+          "최철호": "행정지도",
+          "손형기": "주의",
+          "박애성": "경고",
+          "김문환": "행정지도",
+          "임정열": "주의",
+          "이미나": "주의",
+          "최창근": "미참여",
+          "심재흔": "징계"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-총선-14-0116",
+      "program": "MBC 뉴스데스크 대전",
+      "decisionDate": "2024-04-25",
+      "initialSanction": "주의",
+      "decision": {
+        "sourceNo": "2024-총선-14-0116",
+        "pages": [
+          394,
+          399
+        ],
+        "pageCount": 6,
+        "headerIds": [
+          "2024-총선-14-0116"
+        ],
+        "headerCheck": "일치",
+        "programInHeader": true,
+        "contiguous": true
+      },
+      "meeting": [
+        {
+          "round": 14,
+          "pages": [
+            94,
+            97
+          ],
+          "headerIds": [
+            "2024-총선-14-0116"
+          ],
+          "agendaNumbers": [
+            116
+          ],
+          "containsOtherNumber": false,
+          "firstText": " ■제2024-총선-14-0116호<대전MBC-TV ‘MBC 뉴스데스크대전’>\n\n\n○백선기 위원장\n - 116호 안건에 대해서 보고하십시오.\n\n\n\n\n\n                     제14차 회의발언내용 ­ 94\f○이성우 지상파방송팀장\n - 의결",
+          "lastText": "는 문제가 제작진이나 이런 분들이 좀 소홀하게 하지 않았나. 그래서 그 사안의 중대\n 성보다는 기본적인 선거방송에서의 기본적인 ABC가 이 부분은 좀 갖춰지지 않지 않았는가\n 해서 저도 의견진술을 좀 들어봤으면 하는 생각입니다. 그래서 본 안건은 8 대 1로 ‘법정제재'\n 로 가기 위한 ‘의견진술'로 결정되었습니다.\n\n\n"
+        },
+        {
+          "round": 16,
+          "pages": [
+            32,
+            40
+          ],
+          "headerIds": [
+            "2024-총선-14-0116"
+          ],
+          "agendaNumbers": [
+            116
+          ],
+          "containsOtherNumber": false,
+          "firstText": " ■제2024-총선-14-0116호<대전MBC-TV ‘MBC 뉴스데스크대전’>\n\n\n○백선기 위원장\n - 예, 다시 회의를 시작하겠습니다. 팀장님 116호 안건에 대해서 보고 말씀해 주십시오.\n\n\n○이성우 지상파방송팀장\n - 의결번호 116호 대전 MB",
+          "lastText": " 분, ‘문제없음’ 한 분, 한 분 ‘경고’, 세 분.\n\n\n○권재홍 부위원장\n - 위원장님 안 하셨어요.\n\n\n○백선기 위원장\n - 예. 제가 지금 합니다. 그래서 저도 ‘주의’로 갑니다. ‘법정제재’ 가운데 ‘주의’. 그래서 6:1:1:1입\n  니다. 그래서 이 116호 안건은 ‘법정제재’ 가운데 ‘주의’로 갑니다.\n\n\n"
+        }
+      ],
+      "pageHits": [],
+      "vote": {
+        "page": "394~399",
+        "recordedCount": 10,
+        "values": {
+          "백선기": "주의",
+          "권재홍": "주의",
+          "최철호": "주의",
+          "손형기": "주의",
+          "박애성": "주의",
+          "김문환": "경고",
+          "임정열": "행정지도",
+          "이미나": "주의",
+          "최창근": "미참여",
+          "심재흔": "문제없음"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-09-0038",
+      "program": "신장식의 뉴스하이킥",
+      "decisionDate": "2024-04-29",
+      "initialSanction": "주의",
+      "decision": null,
+      "meeting": [],
+      "pageHits": [
+        {
+          "file": "(240429) 제9차(정기) 발언내용(공개).pdf",
+          "page": 15
+        },
+        {
+          "file": "(240429) 제9차(정기) 의결서.pdf",
+          "page": 3
+        },
+        {
+          "file": "(240429) 제9차(정기) 발언내용(공개).pdf",
+          "page": 15
+        },
+        {
+          "file": "(240429) 제9차(정기) 발언내용(공개).pdf",
+          "page": 16
+        },
+        {
+          "file": "(240429) 제9차(정기) 발언내용(공개).pdf",
+          "page": 17
+        },
+        {
+          "file": "(240429) 제9차(정기) 발언내용(공개).pdf",
+          "page": 18
+        }
+      ],
+      "vote": {
+        "source": "(240429) 제9차(정기) 발언내용(공개).pdf · 전체회의 직접 발언 일부 확인",
+        "page": "15~18",
+        "recordedCount": 8,
+        "values": {
+          "김우석": "주의",
+          "허연회": "주의",
+          "윤성옥": "문제없음",
+          "김유진": "문제없음",
+          "류희림": "주의",
+          "황성욱": "주의",
+          "이정옥": "주의",
+          "문재완": "주의"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-09-0039",
+      "program": "MBC 뉴스데스크",
+      "decisionDate": "2024-04-29",
+      "initialSanction": "주의",
+      "decision": null,
+      "meeting": [],
+      "pageHits": [
+        {
+          "file": "(240429) 제9차(정기) 발언내용(공개).pdf",
+          "page": 18
+        },
+        {
+          "file": "(240429) 제9차(정기) 발언내용(공개).pdf",
+          "page": 19
+        }
+      ],
+      "vote": {
+        "source": "(240429) 제9차(정기) 발언내용(공개).pdf · 전체회의 직접 발언 일부 확인",
+        "page": "18~19",
+        "recordedCount": 3,
+        "values": {
+          "김우석": "주의",
+          "허연회": "주의",
+          "김유진": "문제없음"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-09-0040",
+      "program": "신장식의 뉴스하이킥",
+      "decisionDate": "2024-04-29",
+      "initialSanction": "주의",
+      "decision": null,
+      "meeting": [],
+      "pageHits": [
+        {
+          "file": "(240429) 제9차(정기) 발언내용(공개).pdf",
+          "page": 19
+        },
+        {
+          "file": "(240429) 제9차(정기) 발언내용(공개).pdf",
+          "page": 20
+        },
+        {
+          "file": "(240429) 제9차(정기) 발언내용(공개).pdf",
+          "page": 21
+        }
+      ],
+      "vote": {
+        "source": "(240429) 제9차(정기) 발언내용(공개).pdf · 전체회의 직접 발언 일부 확인",
+        "page": "19~21",
+        "recordedCount": 8,
+        "values": {
+          "김우석": "주의",
+          "허연회": "주의",
+          "김유진": "문제없음",
+          "류희림": "주의",
+          "황성욱": "주의",
+          "이정옥": "주의",
+          "문재완": "의견제시",
+          "윤성옥": "의견제시"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-09-0041",
+      "program": "MBC 뉴스데스크",
+      "decisionDate": "2024-04-29",
+      "initialSanction": "주의",
+      "decision": null,
+      "meeting": [],
+      "pageHits": [
+        {
+          "file": "(240429) 제9차(정기) 발언내용(공개).pdf",
+          "page": 22
+        },
+        {
+          "file": "(240429) 제9차(정기) 발언내용(공개).pdf",
+          "page": 23
+        },
+        {
+          "file": "(240429) 제9차(정기) 발언내용(공개).pdf",
+          "page": 24
+        },
+        {
+          "file": "(240429) 제9차(정기) 발언내용(공개).pdf",
+          "page": 25
+        }
+      ],
+      "vote": {
+        "source": "(240429) 제9차(정기) 발언내용(공개).pdf · 전체회의 직접 발언 일부 확인",
+        "page": "22~25",
+        "recordedCount": 3,
+        "values": {
+          "김우석": "주의",
+          "허연회": "주의",
+          "김유진": "문제없음"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-09-0042",
+      "program": "이브닝 뉴스, 뉴스나이트",
+      "decisionDate": "2024-04-29",
+      "initialSanction": "경고",
+      "decision": null,
+      "meeting": [],
+      "pageHits": [
+        {
+          "file": "(240429) 제9차(정기) 발언내용(공개).pdf",
+          "page": 25
+        },
+        {
+          "file": "(240429) 제9차(정기) 의결서.pdf",
+          "page": 3
+        },
+        {
+          "file": "(240429) 제9차(정기) 발언내용(공개).pdf",
+          "page": 26
+        },
+        {
+          "file": "(240429) 제9차(정기) 발언내용(공개).pdf",
+          "page": 27
+        },
+        {
+          "file": "(240429) 제9차(정기) 발언내용(공개).pdf",
+          "page": 28
+        }
+      ],
+      "vote": {
+        "source": "(240429) 제9차(정기) 발언내용(공개).pdf",
+        "page": "26~28",
+        "recordedCount": 6,
+        "values": {
+          "황성욱": "경고",
+          "허연회": "주의",
+          "김우석": "경고",
+          "윤성옥": "문제없음",
+          "김유진": "문제없음",
+          "류희림": "경고"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-10-0049",
+      "program": "김종배의 시선집중",
+      "decisionDate": "2024-05-13",
+      "initialSanction": "주의",
+      "decision": null,
+      "meeting": [],
+      "pageHits": [
+        {
+          "file": "(240513) 제10차(정기) 발언내용(공개).pdf",
+          "page": 24
+        },
+        {
+          "file": "(240513) 제10차(정기) 발언내용(공개).pdf",
+          "page": 25
+        }
+      ],
+      "vote": {
+        "source": "(240513) 제10차(정기) 발언내용(공개).pdf · 전체회의 직접 발언 일부 확인",
+        "page": "24~25",
+        "recordedCount": 8,
+        "values": {
+          "김우석": "주의",
+          "허연회": "주의",
+          "김유진": "문제없음",
+          "류희림": "주의",
+          "황성욱": "주의",
+          "이정옥": "주의",
+          "윤성옥": "문제없음",
+          "문재완": "의결보류"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-10-0051",
+      "program": "뉴스N이슈 2부",
+      "decisionDate": "2024-05-13",
+      "initialSanction": "주의",
+      "decision": null,
+      "meeting": [],
+      "pageHits": [
+        {
+          "file": "(240513) 제10차(정기) 의결서.pdf",
+          "page": 3
+        },
+        {
+          "file": "(240513) 제10차(정기) 발언내용(공개).pdf",
+          "page": 27
+        },
+        {
+          "file": "(240513) 제10차(정기) 발언내용(공개).pdf",
+          "page": 28
+        },
+        {
+          "file": "(240513) 제10차(정기) 발언내용(공개).pdf",
+          "page": 29
+        }
+      ],
+      "vote": {
+        "source": "(240513) 제10차(정기) 발언내용(공개).pdf",
+        "page": "28~29",
+        "recordedCount": 3,
+        "values": {
+          "김우석": "주의",
+          "허연회": "주의",
+          "김유진": "문제없음"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-10-0052",
+      "program": "뉴스Q",
+      "decisionDate": "2024-05-13",
+      "initialSanction": "주의",
+      "decision": null,
+      "meeting": [],
+      "pageHits": [
+        {
+          "file": "(240513) 제10차(정기) 발언내용(공개).pdf",
+          "page": 27
+        },
+        {
+          "file": "(240513) 제10차(정기) 발언내용(공개).pdf",
+          "page": 28
+        },
+        {
+          "file": "(240513) 제10차(정기) 발언내용(공개).pdf",
+          "page": 29
+        }
+      ],
+      "vote": {
+        "source": "(240513) 제10차(정기) 발언내용(공개).pdf",
+        "page": "28~29",
+        "recordedCount": 3,
+        "values": {
+          "김우석": "주의",
+          "허연회": "주의",
+          "김유진": "문제없음"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-14-0065",
+      "program": "MBC 뉴스데스크",
+      "decisionDate": "2024-07-08",
+      "initialSanction": "주의",
+      "decision": {
+        "sourceNo": "2024-14-0065",
+        "pages": [
+          9,
+          11
+        ],
+        "pageCount": 3,
+        "headerIds": [],
+        "headerCheck": "표제 없음(발췌)",
+        "programInHeader": false,
+        "contiguous": true
+      },
+      "meeting": [],
+      "pageHits": [],
+      "vote": {
+        "source": "전체회의 지상파방송 부문 의결서(제2024-14차).pdf",
+        "page": "9~11",
+        "recordedCount": 8,
+        "values": {
+          "류희림": "주의",
+          "황성욱": "주의",
+          "허연회": "주의",
+          "김우석": "주의",
+          "이정옥": "주의",
+          "문재완": "권고",
+          "윤성옥": "권고",
+          "김유진": "의결보류"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-15-0069",
+      "program": "최경영의 최강시사",
+      "decisionDate": "2024-07-15",
+      "initialSanction": "주의",
+      "decision": {
+        "sourceNo": "2024-15-0069",
+        "pages": [
+          14,
+          16
+        ],
+        "pageCount": 3,
+        "headerIds": [],
+        "headerCheck": "표제 없음(발췌)",
+        "programInHeader": false,
+        "contiguous": true
+      },
+      "meeting": [],
+      "pageHits": [],
+      "vote": {
+        "source": "전체회의 지상파방송 부문 의결서(제2024-15차).pdf",
+        "page": "14~16",
+        "recordedCount": 8,
+        "values": {
+          "류희림": "주의",
+          "황성욱": "주의",
+          "허연회": "주의",
+          "김우석": "주의",
+          "이정옥": "주의",
+          "문재완": "권고",
+          "윤성옥": "권고",
+          "김유진": "의결보류"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-25-0123",
+      "program": "주진우 라이브",
+      "decisionDate": "2024-09-23",
+      "initialSanction": "주의",
+      "decision": null,
+      "meeting": [
+        {
+          "round": 25,
+          "pages": [
+            4,
+            14
+          ],
+          "headerIds": [],
+          "agendaNumbers": [
+            123,
+            124
+          ],
+          "containsOtherNumber": true,
+          "firstText": "PDF 4쪽\n제25차 회의발언내용 ­ 4\n- 관련해서 위원님들 말씀을 참고해서, 새로운 특별위원회를 만들려면 규칙 개정이 \n필요한 부분이 있죠?\n○박정호 방송심의기획팀장\n- 예, 그렇습니다.\n○류희림 위원장\n- 이제 우리가 전체 예산이 확정되어 있지만",
+          "lastText": "관한 규정\n제14조(객관성) 및 제21조(인권 보호)제3항을 위반 소\n지가 있다고 보심에 따라 ‘의견진술’ 절차를 진행하고자 합니다. 의견진술자로 채\n널A 천상철 보도본부 부본부장과 이용환 편집2부 선임기자가 출석 대기 중입니다.\n이상입니다.\n○류희림 위원장\n- 예, 의견진술자 입장하도록 해주십시오.\n(의견진술자 입장)\n"
+        }
+      ],
+      "pageHits": [],
+      "vote": {
+        "source": "(240923) 제25차(임시) 발언내용(공개).pdf",
+        "page": "4~14",
+        "initialDecisionNo": null,
+        "recordedCount": 3,
+        "values": {
+          "류희림": "주의",
+          "김정수": "주의",
+          "강경필": "주의"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-31-0230",
+      "program": "MBC 뉴스데스크",
+      "decisionDate": "2024-11-11",
+      "initialSanction": "주의",
+      "decision": null,
+      "meeting": [
+        {
+          "round": 31,
+          "pages": [
+            13,
+            23
+          ],
+          "headerIds": [],
+          "agendaNumbers": [
+            230
+          ],
+          "containsOtherNumber": false,
+          "firstText": "PDF 13쪽\n제31차 회의발언내용 ­ 13\n에 최재영 씨가 포함되지는 않는 것이 분명한 것 같습니다. 그래서 이게 수심위를 \n어떻게 철저하게 운영했느냐 이런 걸 떠나서, 권순표 진행자가 “수심위에는 자의\n적으로 안 부르고 이래도 되는 건가요?”, ‘",
+          "lastText": " 감사원 감사를 비난하\n는 문장으로 가득 채웠습니다. 특히, 권력기관을 총동원한 MBC 장악 시도로까지 \n해석을 하는 등 객관적인 감사원 감사결과를 이렇게 왜곡해서 보도한 측면이 있다\n고 생각합니다. 저도 다른 위원님과 마찬가지로 ‘주의’ 의견을 내겠습니다. 이 안건\n은 위원님 전원 의견일치로 ‘주의’로 의결하겠습니다.\n"
+        }
+      ],
+      "pageHits": [],
+      "vote": {
+        "source": "(241111) 제31차(정기) 발언내용(공개).pdf",
+        "page": "13~23",
+        "initialDecisionNo": null,
+        "recordedCount": 3,
+        "values": {
+          "류희림": "주의",
+          "김정수": "주의",
+          "강경필": "주의"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-32-0251",
+      "program": "KBS 뉴스 9",
+      "decisionDate": "2024-11-18",
+      "initialSanction": "주의",
+      "decision": null,
+      "meeting": [
+        {
+          "round": 32,
+          "pages": [
+            4,
+            12
+          ],
+          "headerIds": [],
+          "agendaNumbers": [
+            251,
+            252,
+            253,
+            254
+          ],
+          "containsOtherNumber": true,
+          "firstText": "PDF 4쪽\n제32차 회의발언내용 ­ 4\n○류희림 위원장\n- 없으시면 이 건은 원안대로 접수하겠습니다.\n7. 의결사항\n가. 방송심의(의견진술청취)에관한건–KBS-1TV ‘KBS 뉴스9’ 등5건(2024-32-0251∼0255)\n○류희림 위원장\n- <의",
+          "lastText": "는 발언을 했다는 내용, 9월 1일 방송에서 시청제한 연령이 만 15세인 \n프로그램에서 출연자의 일상을 공개하며 음주 장면을 반복적으로 노출하고, ‘잔 가\n득 채운 행복’ 등 음주를 미화하는 자막도 반복적으로 방송하였다는 내용, 10월 13\n일 방송에서, 출연자가 종일 술을 마시는 것을 미화하는 내용을 방송했다는 내용,\n"
+        }
+      ],
+      "pageHits": [],
+      "vote": {
+        "source": "(241118) 제32차(임시) 발언내용(공개).pdf",
+        "page": "4~12",
+        "initialDecisionNo": null,
+        "recordedCount": 3,
+        "values": {
+          "류희림": "주의",
+          "김정수": "주의",
+          "강경필": "주의"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-32-0252",
+      "program": "KBS 뉴스 7 경남",
+      "decisionDate": "2024-11-18",
+      "initialSanction": "주의",
+      "decision": null,
+      "meeting": [
+        {
+          "round": 32,
+          "pages": [
+            4,
+            12
+          ],
+          "headerIds": [],
+          "agendaNumbers": [
+            251,
+            252,
+            253,
+            254
+          ],
+          "containsOtherNumber": true,
+          "firstText": "PDF 4쪽\n제32차 회의발언내용 ­ 4\n○류희림 위원장\n- 없으시면 이 건은 원안대로 접수하겠습니다.\n7. 의결사항\n가. 방송심의(의견진술청취)에관한건–KBS-1TV ‘KBS 뉴스9’ 등5건(2024-32-0251∼0255)\n○류희림 위원장\n- <의",
+          "lastText": "는 발언을 했다는 내용, 9월 1일 방송에서 시청제한 연령이 만 15세인 \n프로그램에서 출연자의 일상을 공개하며 음주 장면을 반복적으로 노출하고, ‘잔 가\n득 채운 행복’ 등 음주를 미화하는 자막도 반복적으로 방송하였다는 내용, 10월 13\n일 방송에서, 출연자가 종일 술을 마시는 것을 미화하는 내용을 방송했다는 내용,\n"
+        }
+      ],
+      "pageHits": [],
+      "vote": {
+        "source": "(241118) 제32차(임시) 발언내용(공개).pdf",
+        "page": "4~12",
+        "initialDecisionNo": null,
+        "recordedCount": 3,
+        "values": {
+          "류희림": "주의",
+          "김정수": "주의",
+          "강경필": "주의"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-32-0253",
+      "program": "KBS 뉴스 7 경남",
+      "decisionDate": "2024-11-18",
+      "initialSanction": "주의",
+      "decision": null,
+      "meeting": [
+        {
+          "round": 32,
+          "pages": [
+            4,
+            12
+          ],
+          "headerIds": [],
+          "agendaNumbers": [
+            251,
+            252,
+            253,
+            254
+          ],
+          "containsOtherNumber": true,
+          "firstText": "PDF 4쪽\n제32차 회의발언내용 ­ 4\n○류희림 위원장\n- 없으시면 이 건은 원안대로 접수하겠습니다.\n7. 의결사항\n가. 방송심의(의견진술청취)에관한건–KBS-1TV ‘KBS 뉴스9’ 등5건(2024-32-0251∼0255)\n○류희림 위원장\n- <의",
+          "lastText": "는 발언을 했다는 내용, 9월 1일 방송에서 시청제한 연령이 만 15세인 \n프로그램에서 출연자의 일상을 공개하며 음주 장면을 반복적으로 노출하고, ‘잔 가\n득 채운 행복’ 등 음주를 미화하는 자막도 반복적으로 방송하였다는 내용, 10월 13\n일 방송에서, 출연자가 종일 술을 마시는 것을 미화하는 내용을 방송했다는 내용,\n"
+        }
+      ],
+      "pageHits": [],
+      "vote": {
+        "source": "(241118) 제32차(임시) 발언내용(공개).pdf",
+        "page": "4~12",
+        "initialDecisionNo": null,
+        "recordedCount": 3,
+        "values": {
+          "류희림": "주의",
+          "김정수": "주의",
+          "강경필": "주의"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-34-0325",
+      "program": "신장식의 뉴스하이킥",
+      "decisionDate": "2024-12-02",
+      "initialSanction": "주의",
+      "decision": null,
+      "meeting": [
+        {
+          "round": 34,
+          "pages": [
+            22,
+            30
+          ],
+          "headerIds": [],
+          "agendaNumbers": [
+            325,
+            326
+          ],
+          "containsOtherNumber": true,
+          "firstText": "PDF 22쪽\n제34차 회의발언내용 ­ 22\n- 지금까지 한 거는 전부 우리가 7월 21일 이전이었고, 이제부터 지금 7월 21일 이후 \n게 오고 있는 거죠?\n○이성우 지상파방송팀장\n- 예, 그렇습니다.\n○류희림 위원장\n- 알겠습니다. 참고하셔서 위원",
+          "lastText": "26호 CBS-AM의 ‘정다운의 뉴스톡 530’ 2023년 8월 3일 방송입니다.\n‘국군의 날 시가행진’에 대한 한국국방연구원의 여론조사 결과를 소개하면서, 조사\n기관, 조사일시 및 전체질문지 확인처를 고지하지 않았다는 취지의 민원이 제기된 \n것에 대해 방송 내용을 확인하고 논의하신 결과, 해당 방송이 방송심의에 관한 \n"
+        }
+      ],
+      "pageHits": [],
+      "vote": {
+        "source": "(241202) 제34차(정기) 발언내용(공개).pdf",
+        "page": "22~30",
+        "initialDecisionNo": null,
+        "recordedCount": 3,
+        "values": {
+          "류희림": "주의",
+          "김정수": "주의",
+          "강경필": "주의"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-35-0352",
+      "program": "김현정의 뉴스쇼",
+      "decisionDate": "2024-12-09",
+      "initialSanction": "주의",
+      "decision": null,
+      "meeting": [
+        {
+          "round": 35,
+          "pages": [
+            13,
+            20
+          ],
+          "headerIds": [],
+          "agendaNumbers": [
+            352,
+            353
+          ],
+          "containsOtherNumber": true,
+          "firstText": "PDF 13쪽\n제35차 회의발언내용 ­ 13\n에는 그런 어떤 실체적인 진실을 보도한다는 측면에서라도, 대법원 판결이 그럼에\n도 불구하고, 남로당 쪽의 무장 폭동이었다는 사실은 알려줄 필요가 있다 라는 판\n단을 합니다. 이것도 행정지도 ‘권고’ 의견을 ",
+          "lastText": "술자 입장하도록 해 주십시오.\n(의견진술자 입장)\n○류희림 위원장\n- 예. 오시느라 수고하셨습니다. 소속과 직책, 성명을 말씀해 주십시오.\n○윤영현 보도본부 국제부장\n- SBS 국제부장 윤영현입니다.\n○류희림 위원장\n- 예. 서면 의견진술서의 자세한 내용 잘 봤습니다마는, 꼭 하실 말씀 있으면 간단히 \n하셔도 좋습니다.\n"
+        }
+      ],
+      "pageHits": [],
+      "vote": {
+        "source": "(241209) 제35차(정기) 발언내용(공개).pdf",
+        "page": "13~20",
+        "initialDecisionNo": null,
+        "recordedCount": 3,
+        "values": {
+          "류희림": "주의",
+          "김정수": "주의",
+          "강경필": "주의"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-36-0384",
+      "program": "MBC 뉴스데스크",
+      "decisionDate": "2024-12-16",
+      "initialSanction": "주의",
+      "decision": null,
+      "meeting": [
+        {
+          "round": 36,
+          "pages": [
+            33,
+            41
+          ],
+          "headerIds": [],
+          "agendaNumbers": [
+            384,
+            385,
+            386,
+            387,
+            388,
+            389
+          ],
+          "containsOtherNumber": true,
+          "firstText": "PDF 33쪽\n제36차 회의발언내용 ­ 33\n었다는 부분을 인정을 하셨습니다. 그리고 재발 방지 약속도 하셨고, 그 부분을 높\n이 평가합니다. 또 방송 이후에 홈페이지나 유튜브 다시보기 삭제 조치를 했다는 \n것도 긍정적으로 평가합니다. 그래서 이번에 ",
+          "lastText": " \n이전과 똑같이 하는 게 좋을 것 같은데 어떻습니까?\n○김정수 위원\n- 예, 동의합니다.\n○강경필 위원\n- 예, 동의합니다.\n○류희림 위원장\n- 예. 두 분 위원님들이 동의하셨기 때문에 여론조사 고지 필수 항목 누락된 384호\n부터 389호까지는 법정제재인 ‘주의’로 의결하겠습니다.\n○강경필 위원\n- 예, 동의합니다.\n"
+        }
+      ],
+      "pageHits": [],
+      "vote": {
+        "source": "(241216) 제36차(임시) 발언내용(공개).pdf",
+        "page": "33~41",
+        "initialDecisionNo": null,
+        "recordedCount": 3,
+        "values": {
+          "류희림": "주의",
+          "김정수": "주의",
+          "강경필": "주의"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-36-0385",
+      "program": "MBC 뉴스투데이 2부",
+      "decisionDate": "2024-12-16",
+      "initialSanction": "주의",
+      "decision": null,
+      "meeting": [
+        {
+          "round": 36,
+          "pages": [
+            33,
+            41
+          ],
+          "headerIds": [],
+          "agendaNumbers": [
+            384,
+            385,
+            386,
+            387,
+            388,
+            389
+          ],
+          "containsOtherNumber": true,
+          "firstText": "PDF 33쪽\n제36차 회의발언내용 ­ 33\n었다는 부분을 인정을 하셨습니다. 그리고 재발 방지 약속도 하셨고, 그 부분을 높\n이 평가합니다. 또 방송 이후에 홈페이지나 유튜브 다시보기 삭제 조치를 했다는 \n것도 긍정적으로 평가합니다. 그래서 이번에 ",
+          "lastText": " \n이전과 똑같이 하는 게 좋을 것 같은데 어떻습니까?\n○김정수 위원\n- 예, 동의합니다.\n○강경필 위원\n- 예, 동의합니다.\n○류희림 위원장\n- 예. 두 분 위원님들이 동의하셨기 때문에 여론조사 고지 필수 항목 누락된 384호\n부터 389호까지는 법정제재인 ‘주의’로 의결하겠습니다.\n○강경필 위원\n- 예, 동의합니다.\n"
+        }
+      ],
+      "pageHits": [],
+      "vote": {
+        "source": "(241216) 제36차(임시) 발언내용(공개).pdf",
+        "page": "33~41",
+        "initialDecisionNo": null,
+        "recordedCount": 3,
+        "values": {
+          "류희림": "주의",
+          "김정수": "주의",
+          "강경필": "주의"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-36-0386",
+      "program": "주진우 라이브",
+      "decisionDate": "2024-12-16",
+      "initialSanction": "주의",
+      "decision": null,
+      "meeting": [
+        {
+          "round": 36,
+          "pages": [
+            33,
+            41
+          ],
+          "headerIds": [],
+          "agendaNumbers": [
+            384,
+            385,
+            386,
+            387,
+            388,
+            389
+          ],
+          "containsOtherNumber": true,
+          "firstText": "PDF 33쪽\n제36차 회의발언내용 ­ 33\n었다는 부분을 인정을 하셨습니다. 그리고 재발 방지 약속도 하셨고, 그 부분을 높\n이 평가합니다. 또 방송 이후에 홈페이지나 유튜브 다시보기 삭제 조치를 했다는 \n것도 긍정적으로 평가합니다. 그래서 이번에 ",
+          "lastText": " \n이전과 똑같이 하는 게 좋을 것 같은데 어떻습니까?\n○김정수 위원\n- 예, 동의합니다.\n○강경필 위원\n- 예, 동의합니다.\n○류희림 위원장\n- 예. 두 분 위원님들이 동의하셨기 때문에 여론조사 고지 필수 항목 누락된 384호\n부터 389호까지는 법정제재인 ‘주의’로 의결하겠습니다.\n○강경필 위원\n- 예, 동의합니다.\n"
+        }
+      ],
+      "pageHits": [],
+      "vote": {
+        "source": "(241216) 제36차(임시) 발언내용(공개).pdf",
+        "page": "33~41",
+        "initialDecisionNo": null,
+        "recordedCount": 3,
+        "values": {
+          "류희림": "주의",
+          "김정수": "주의",
+          "강경필": "주의"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-36-0387",
+      "program": "김종배의 시선집중",
+      "decisionDate": "2024-12-16",
+      "initialSanction": "주의",
+      "decision": null,
+      "meeting": [
+        {
+          "round": 36,
+          "pages": [
+            33,
+            41
+          ],
+          "headerIds": [],
+          "agendaNumbers": [
+            384,
+            385,
+            386,
+            387,
+            388,
+            389
+          ],
+          "containsOtherNumber": true,
+          "firstText": "PDF 33쪽\n제36차 회의발언내용 ­ 33\n었다는 부분을 인정을 하셨습니다. 그리고 재발 방지 약속도 하셨고, 그 부분을 높\n이 평가합니다. 또 방송 이후에 홈페이지나 유튜브 다시보기 삭제 조치를 했다는 \n것도 긍정적으로 평가합니다. 그래서 이번에 ",
+          "lastText": " \n이전과 똑같이 하는 게 좋을 것 같은데 어떻습니까?\n○김정수 위원\n- 예, 동의합니다.\n○강경필 위원\n- 예, 동의합니다.\n○류희림 위원장\n- 예. 두 분 위원님들이 동의하셨기 때문에 여론조사 고지 필수 항목 누락된 384호\n부터 389호까지는 법정제재인 ‘주의’로 의결하겠습니다.\n○강경필 위원\n- 예, 동의합니다.\n"
+        }
+      ],
+      "pageHits": [],
+      "vote": {
+        "source": "(241216) 제36차(임시) 발언내용(공개).pdf",
+        "page": "33~41",
+        "initialDecisionNo": null,
+        "recordedCount": 3,
+        "values": {
+          "류희림": "주의",
+          "김정수": "주의",
+          "강경필": "주의"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-36-0388",
+      "program": "박재홍의 한판승부",
+      "decisionDate": "2024-12-16",
+      "initialSanction": "주의",
+      "decision": null,
+      "meeting": [
+        {
+          "round": 36,
+          "pages": [
+            33,
+            41
+          ],
+          "headerIds": [],
+          "agendaNumbers": [
+            384,
+            385,
+            386,
+            387,
+            388,
+            389
+          ],
+          "containsOtherNumber": true,
+          "firstText": "PDF 33쪽\n제36차 회의발언내용 ­ 33\n었다는 부분을 인정을 하셨습니다. 그리고 재발 방지 약속도 하셨고, 그 부분을 높\n이 평가합니다. 또 방송 이후에 홈페이지나 유튜브 다시보기 삭제 조치를 했다는 \n것도 긍정적으로 평가합니다. 그래서 이번에 ",
+          "lastText": " \n이전과 똑같이 하는 게 좋을 것 같은데 어떻습니까?\n○김정수 위원\n- 예, 동의합니다.\n○강경필 위원\n- 예, 동의합니다.\n○류희림 위원장\n- 예. 두 분 위원님들이 동의하셨기 때문에 여론조사 고지 필수 항목 누락된 384호\n부터 389호까지는 법정제재인 ‘주의’로 의결하겠습니다.\n○강경필 위원\n- 예, 동의합니다.\n"
+        }
+      ],
+      "pageHits": [],
+      "vote": {
+        "source": "(241216) 제36차(임시) 발언내용(공개).pdf",
+        "page": "33~41",
+        "initialDecisionNo": null,
+        "recordedCount": 3,
+        "values": {
+          "류희림": "주의",
+          "김정수": "주의",
+          "강경필": "주의"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    },
+    {
+      "id": "2024-36-0389",
+      "program": "뉴스킹 박지훈입니다",
+      "decisionDate": "2024-12-16",
+      "initialSanction": "주의",
+      "decision": null,
+      "meeting": [
+        {
+          "round": 36,
+          "pages": [
+            33,
+            41
+          ],
+          "headerIds": [],
+          "agendaNumbers": [
+            384,
+            385,
+            386,
+            387,
+            388,
+            389
+          ],
+          "containsOtherNumber": true,
+          "firstText": "PDF 33쪽\n제36차 회의발언내용 ­ 33\n었다는 부분을 인정을 하셨습니다. 그리고 재발 방지 약속도 하셨고, 그 부분을 높\n이 평가합니다. 또 방송 이후에 홈페이지나 유튜브 다시보기 삭제 조치를 했다는 \n것도 긍정적으로 평가합니다. 그래서 이번에 ",
+          "lastText": " \n이전과 똑같이 하는 게 좋을 것 같은데 어떻습니까?\n○김정수 위원\n- 예, 동의합니다.\n○강경필 위원\n- 예, 동의합니다.\n○류희림 위원장\n- 예. 두 분 위원님들이 동의하셨기 때문에 여론조사 고지 필수 항목 누락된 384호\n부터 389호까지는 법정제재인 ‘주의’로 의결하겠습니다.\n○강경필 위원\n- 예, 동의합니다.\n"
+        }
+      ],
+      "pageHits": [],
+      "vote": {
+        "source": "(241216) 제36차(임시) 발언내용(공개).pdf",
+        "page": "33~41",
+        "initialDecisionNo": null,
+        "recordedCount": 3,
+        "values": {
+          "류희림": "주의",
+          "김정수": "주의",
+          "강경필": "주의"
+        }
+      },
+      "court": {
+        "baseline": null,
+        "linked": null,
+        "reason": null,
+        "location": null,
+        "urls": [],
+        "match": true
+      },
+      "status": "기존 추출 자료 구조 점검; 원문 별도 대조 필요"
+    }
+  ]
+}
