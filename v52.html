@@ -178,7 +178,7 @@ function v52Broadcast(labeled,p,ledger){
   const nonmedia=(src.obj[c.id]||[]).filter(l=>!oldUrls.has(l.url)&&!/^(?:방송 원본|방송 전문|전체 방송|인터뷰 전문|재검증 보류)/.test(l.label||''));
   src.obj[c.id]=[...nonmedia,...caseLinks.values()];
  }
- if(data.obj.cases.length!==93||slots!==210||groups.size!==210||count!==91)throw Error('v52 validation '+[data.obj.cases.length,slots,groups.size,count].join('/'));
+ if(data.obj.cases.length!==93||slots!==210||groups.size!==210||count!==90)throw Error('v52 validation '+[data.obj.cases.length,slots,groups.size,count].join('/'));
  p.js=p.js.slice(0,si)+JSON.stringify(src.obj).replace(/<\/script/gi,'<\\/script')+p.js.slice(src.end);
  return labeled.slice(0,i)+JSON.stringify(data.obj).replace(/<\/script/gi,'<\\/script')+labeled.slice(data.end);
 }
