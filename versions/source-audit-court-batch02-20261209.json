@@ -1,0 +1,151 @@
+{
+  "scope": "판결문 원문 텍스트에서 사건번호, 주문, 방송일, 의결일과 제재 수위 문자열 확인. 날짜 미검출은 비실명·약식 날짜 표기 가능하므로 불일치 단정 금지.",
+  "rows": [
+    {
+      "filename": "서울행정법원-2024구합56245 (MBC PD수첩 뉴스타파 녹취 인용).pdf",
+      "number": "2024구합56245",
+      "id": "2023-23-0183",
+      "caseNumberInHead": true,
+      "order": "1. 피고가 2024. 1. 9. 원고에게 한 과징금 부과처분(방송심의 B)을 취소한다.\r\n2. 소송비용은 피고가 부담한다.",
+      "expectedBroadcastDates": [
+        "2022-03-08"
+      ],
+      "matchingBroadcastDates": [
+        "2022-03-08"
+      ],
+      "decisionDate": "2023-11-13",
+      "decisionDateInText": true,
+      "expectedSanction": "과징금",
+      "sanctionInText": true,
+      "baselineReason": "방통위 의결 절차 위법",
+      "length": 14905,
+      "reasonPassage": null
+    },
+    {
+      "filename": "서울행정법원-2024구합56276 (JTBC 뉴스룸 뉴스타파 녹취 인용).pdf",
+      "number": "2024구합56276",
+      "id": "2023-23-0188",
+      "caseNumberInHead": true,
+      "order": "1. 이 사건 소 중 고지방송명령의 취소를 구하는 부분을 각하한다.\r\n2. 피고가 2024. 1. 9. 원고에게 한 과징금 부과처분(방송심의 B)을 취소한다.\r\n3. 소송비용은 피고가 부담한다.",
+      "expectedBroadcastDates": [
+        "2022-03-07"
+      ],
+      "matchingBroadcastDates": [
+        "2022-03-07"
+      ],
+      "decisionDate": "2023-11-13",
+      "decisionDateInText": true,
+      "expectedSanction": "과징금",
+      "sanctionInText": true,
+      "baselineReason": "처분사유 불인정",
+      "length": 17941,
+      "reasonPassage": null
+    },
+    {
+      "filename": "서울행정법원-2024구합56283 (MBC 뉴스데스크 뉴스타파 녹취 인용).pdf",
+      "number": "2024구합56283",
+      "id": "2023-23-0182",
+      "caseNumberInHead": true,
+      "order": "1. 피고가 2024. 1. 9. 원고에 대하여 한 과징금 부과처분(방송심의 B)을 취소한다.\r\n2. 소송비용은 피고가 부담한다.",
+      "expectedBroadcastDates": [
+        "2022-03-07"
+      ],
+      "matchingBroadcastDates": [
+        "2022-03-07"
+      ],
+      "decisionDate": "2023-11-13",
+      "decisionDateInText": true,
+      "expectedSanction": "과징금",
+      "sanctionInText": true,
+      "baselineReason": "처분사유 불인정",
+      "length": 18768,
+      "reasonPassage": null
+    },
+    {
+      "filename": "서울행정법원-2024구합56870 (YTN 뉴스가 있는 저녁 김만배 녹취 대담).pdf",
+      "number": "2024구합56870",
+      "id": "2023-23-0189",
+      "caseNumberInHead": true,
+      "order": "1. 이 사건 소 중 고지방송명령에 관한 부분을 각하한다.\r\n2. 피고가 2024. 1. 9. 원고에 대하여 한 과징금 부과처분(방송심의 B)을 취소한다.\r\n3. 소송비용은 피고가 부담한다.",
+      "expectedBroadcastDates": [
+        "2022-03-07"
+      ],
+      "matchingBroadcastDates": [
+        "2022-03-07"
+      ],
+      "decisionDate": "2023-11-13",
+      "decisionDateInText": true,
+      "expectedSanction": "과징금",
+      "sanctionInText": true,
+      "baselineReason": "재량권 일탈 및 남용",
+      "length": 14419,
+      "reasonPassage": null
+    },
+    {
+      "filename": "서울행정법원-2024구합56887 (KBS 뉴스9 뉴스타파 녹취 인용).pdf",
+      "number": "2024구합56887",
+      "id": "2023-23-0181",
+      "caseNumberInHead": true,
+      "order": "1. 피고가 2024. 1. 9. 원고에게 한 제재조치처분을 취소한다.\r\n2. 소송비용은 피고가 부담한다.",
+      "expectedBroadcastDates": [
+        "2022-03-07"
+      ],
+      "matchingBroadcastDates": [
+        "2022-03-07"
+      ],
+      "decisionDate": "2023-11-13",
+      "decisionDateInText": true,
+      "expectedSanction": "과징금",
+      "sanctionInText": true,
+      "baselineReason": "처분사유 불인정",
+      "length": 7888,
+      "reasonPassage": null
+    },
+    {
+      "filename": "서울행정법원-2024구합62578 (MBC 뉴스하이킥 패널 구성·민원사주 논평).pdf",
+      "number": "2024구합62578",
+      "id": "2024-총선-03-0012",
+      "caseNumberInHead": true,
+      "order": "1. 피고가 2024. 2. 16. 원고에 대하여 한 제재조치 처분(선거방송심의 B)을 취소한다.\r\n2. 소송비용은 피고가 부담한다.",
+      "expectedBroadcastDates": [
+        "2023-12-20",
+        "2023-12-21",
+        "2023-12-22",
+        "2023-12-25",
+        "2023-12-26"
+      ],
+      "matchingBroadcastDates": [
+        "2023-12-20",
+        "2023-12-21",
+        "2023-12-26"
+      ],
+      "decisionDate": "2024-01-25",
+      "decisionDateInText": true,
+      "expectedSanction": "관계자 징계",
+      "sanctionInText": true,
+      "baselineReason": "심의대상 및 규정 적용 오류",
+      "length": 11982,
+      "reasonPassage": null
+    },
+    {
+      "filename": "서울행정법원-2024구합62615 (MBC 뉴스하이킥 이준석 신당·한동훈 연설).pdf",
+      "number": "2024구합62615",
+      "id": "2024-총선-03-0013",
+      "caseNumberInHead": true,
+      "order": "1. 피고가 2024. 2. 16. 원고에게 한 제재조치 처분(선거방송심의 제2024-＊호)을 취소한다.\r\n2. 소송비용은 피고가 부담한다.",
+      "expectedBroadcastDates": [
+        "2023-12-27"
+      ],
+      "matchingBroadcastDates": [
+        "2023-12-27"
+      ],
+      "decisionDate": "2024-01-25",
+      "decisionDateInText": true,
+      "expectedSanction": "관계자 징계",
+      "sanctionInText": true,
+      "baselineReason": "심의대상 및 규정 적용 오류",
+      "length": 17851,
+      "reasonPassage": null
+    }
+  ]
+}
