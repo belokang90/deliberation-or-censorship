@@ -1,0 +1,2680 @@
+{
+  "stats": {
+    "cases": 93,
+    "records": 210,
+    "oldLinks": 159,
+    "distinctOldURL": 124,
+    "oldConfirmed": 67,
+    "oldPending": 56,
+    "wrong": 1,
+    "duplicates": 35,
+    "newLinks": 9,
+    "newDates": 6,
+    "changedCases": 47,
+    "reviewedAt": "2026-12-09",
+    "scope": "URL/방송일/제목·코너·발언의 확인 가능한 근거 대조. 재생 검증과 전 발언 검증은 미완료. 미확보 행 전부 신규 검색한 것은 아님.",
+    "notes": "확정 자료 중 YouTube는 공식 채널 검색 메타데이터 대조이며 실제 재생 검증 아님. v45 및 v9 유지."
+  },
+  "audit": [
+    {
+      "id": "2023-23-0181",
+      "date": "2022-03-07",
+      "program": "코로나19 통합뉴스룸 KBS 뉴스 9",
+      "url": "https://www.youtube.com/watch?v=cL1uTYbEcrg",
+      "title": "김만배 녹취 보도 (안다영 기자) / KBS America 게시본",
+      "previous": "원본 영상 확보",
+      "review": "재검증 보류",
+      "reason": "기존 링크 및 의결서 기록 검토 대상. 직접 재생·전문 또는 해당 코너의 충분한 대조 근거를 확보하지 못함. 기존 판정은 보존하며 이번에는 확정하지 않음."
+    },
+    {
+      "id": "2023-23-0182",
+      "date": "2022-03-07",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2022/nwdesk/article/6348003_35744.html",
+      "title": "김만배 녹취 인용 첫 리포트",
+      "previous": "원본 영상 확보",
+      "review": "일치",
+      "reason": "MBC 뉴스데스크 2022-03-07 공식 보도 페이지; 의결서 13쪽 이하의 연속 4꼭지 주제·보도 순서 대조"
+    },
+    {
+      "id": "2023-23-0182",
+      "date": "2022-03-07",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2022/nwdesk/article/6348004_35744.html",
+      "title": "부산저축은행 수사와 대장동 자금",
+      "previous": "원본 영상 확보",
+      "review": "일치",
+      "reason": "MBC 뉴스데스크 2022-03-07 공식 보도 페이지; 의결서 13쪽 이하의 연속 4꼭지 주제·보도 순서 대조"
+    },
+    {
+      "id": "2023-23-0182",
+      "date": "2022-03-07",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2022/nwdesk/article/6348005_35744.html",
+      "title": "공익환수에 관한 김만배 발언",
+      "previous": "원본 영상 확보",
+      "review": "일치",
+      "reason": "MBC 뉴스데스크 2022-03-07 공식 보도 페이지; 의결서 13쪽 이하의 연속 4꼭지 주제·보도 순서 대조"
+    },
+    {
+      "id": "2023-23-0182",
+      "date": "2022-03-07",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2022/nwdesk/article/6348007_35744.html",
+      "title": "김만배 녹취록 공개에 대한 양당 반응 (김정인 기자)",
+      "previous": "원본 영상 확보",
+      "review": "일치",
+      "reason": "MBC 뉴스데스크 2022-03-07 공식 보도 페이지; 의결서 13쪽 이하의 연속 4꼭지 주제·보도 순서 대조"
+    },
+    {
+      "id": "2023-23-0182",
+      "date": "2022-03-07",
+      "program": "MBC 뉴스데스크",
+      "url": "https://www.youtube.com/watch?v=Z7qi5e3-gMY",
+      "title": "MBC 뉴스데스크 전체 다시보기",
+      "previous": "원본 영상 확보",
+      "review": "재검증 보류",
+      "reason": "기존 링크 및 의결서 기록 검토 대상. 직접 재생·전문 또는 해당 코너의 충분한 대조 근거를 확보하지 못함. 기존 판정은 보존하며 이번에는 확정하지 않음."
+    },
+    {
+      "id": "2023-23-0183",
+      "date": "2022-03-08",
+      "program": "PD수첩",
+      "url": "https://playvod.imbc.com/Vod/VodPlay?broadcastId=1000836100915100000",
+      "title": "PD수첩 1321회: 대선 D-1, 결정하셨습니까?",
+      "previous": "전체 회차 확보",
+      "review": "일치",
+      "reason": "의결서 27쪽의 프로그램·방송일·회차 제목과 MBC 공식 VOD 제목 일치; 재생은 연령 확인 제한"
+    },
+    {
+      "id": "2023-23-0187",
+      "date": "2022-02-21",
+      "program": "JTBC 뉴스룸",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2023-23-0187",
+      "date": "2022-02-28",
+      "program": "JTBC 뉴스룸",
+      "url": "https://www.youtube.com/watch?v=7MpizMr8PaA",
+      "title": "'윤핵관' 권성동의 몰락…\"정치 보복\" 주장에 \"사법 판단\" 일축 / JTBC 이가혁 라이브 - YouTube",
+      "previous": "미확보",
+      "review": "재검증 보류",
+      "reason": "기존 링크 및 의결서 기록 검토 대상. 직접 재생·전문 또는 해당 코너의 충분한 대조 근거를 확보하지 못함. 기존 판정은 보존하며 이번에는 확정하지 않음."
+    },
+    {
+      "id": "2023-23-0188",
+      "date": "2022-03-07",
+      "program": "JTBC 뉴스룸",
+      "url": "https://www.youtube.com/watch?v=bDMWm1N46Gc",
+      "title": "JTBC 뉴스룸 전체 다시보기: 부산저축은행 수사 무마 의혹 앵커 도입",
+      "previous": "전체 회차 확보",
+      "review": "재검증 보류",
+      "reason": "기존 링크 및 의결서 기록 검토 대상. 직접 재생·전문 또는 해당 코너의 충분한 대조 근거를 확보하지 못함. 기존 판정은 보존하며 이번에는 확정하지 않음."
+    },
+    {
+      "id": "2023-23-0189",
+      "date": "2022-03-07",
+      "program": "뉴스가 있는 저녁",
+      "url": "https://www.youtube.com/watch?v=SaRnjDDPWVw",
+      "title": "김만배 녹취 인용 리포트",
+      "previous": "원본 영상 확보",
+      "review": "재검증 보류",
+      "reason": "기존 링크 및 의결서 기록 검토 대상. 직접 재생·전문 또는 해당 코너의 충분한 대조 근거를 확보하지 못함. 기존 판정은 보존하며 이번에는 확정하지 않음."
+    },
+    {
+      "id": "2023-23-0189",
+      "date": "2022-03-07",
+      "program": "뉴스가 있는 저녁",
+      "url": "https://www.ytn.co.kr/_ln/0103_202203071939228956",
+      "title": "대선판 뒤흔든 김만배의 입",
+      "previous": "방송 전문 확보",
+      "review": "재검증 보류",
+      "reason": "기존 링크 및 의결서 기록 검토 대상. 직접 재생·전문 또는 해당 코너의 충분한 대조 근거를 확보하지 못함. 기존 판정은 보존하며 이번에는 확정하지 않음."
+    },
+    {
+      "id": "2023-23-0189",
+      "date": "2022-03-07",
+      "program": "뉴스가 있는 저녁",
+      "url": "https://www.youtube.com/watch?v=Sz_ieQBQP38",
+      "title": "김만배 녹취파일 파문…특검 추진과 녹취 허위 공방",
+      "previous": "원본 영상 확보",
+      "review": "재검증 보류",
+      "reason": "기존 링크 및 의결서 기록 검토 대상. 직접 재생·전문 또는 해당 코너의 충분한 대조 근거를 확보하지 못함. 기존 판정은 보존하며 이번에는 확정하지 않음."
+    },
+    {
+      "id": "2024-08-0034",
+      "date": "2022-09-22",
+      "program": "12 MBC 뉴스",
+      "url": "https://imnews.imbc.com/replay/2022/nw1200/article/6410197_35715.html",
+      "title": "윤 대통령 '발언' 논란‥민주 \"국격 떨어져\"",
+      "previous": "원본 영상 확보",
+      "review": "일치",
+      "reason": "공식 뉴스 페이지 방송일·프로그램과 제재 문서의 비속어 관련 보도 내용 대조"
+    },
+    {
+      "id": "2024-08-0034",
+      "date": "2022-09-22",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2022/nwdesk/article/6410356_35744.html",
+      "title": "\"국회에서 이XX들이 바이든 쪽팔려서‥\" 윤 대통령 막말 파문 국내외 확산",
+      "previous": "원본 영상 확보",
+      "review": "일치",
+      "reason": "공식 뉴스 페이지 방송일·프로그램과 제재 문서의 비속어 관련 보도 내용 대조"
+    },
+    {
+      "id": "2024-08-0034",
+      "date": "2022-09-23",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2022/nwdesk/article/6410729_35744.html",
+      "title": "'바이든' 아니라 '날리면'‥사과 없이 \"국익 자해\"",
+      "previous": "원본 영상 확보",
+      "review": "일치",
+      "reason": "공식 뉴스 페이지 방송일·프로그램과 제재 문서의 비속어 관련 보도 내용 대조"
+    },
+    {
+      "id": "2024-08-0034",
+      "date": "2022-09-23",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2022/nwdesk/article/6410733_35744.html",
+      "title": "'비속어' 해명이 오히려 논란 확산‥지지율 다시 20%대로",
+      "previous": "원본 영상 확보",
+      "review": "일치",
+      "reason": "공식 뉴스 페이지 방송일·프로그램과 제재 문서의 비속어 관련 보도 내용 대조"
+    },
+    {
+      "id": "2023-총선-02-0005",
+      "date": "2023-12-13",
+      "program": "신장식의 뉴스하이킥",
+      "url": "https://www.youtube.com/watch?v=lVOoCfG9x7U",
+      "title": "이언주 인터뷰 – 김기현 사퇴·장제원 불출마",
+      "previous": "미연결",
+      "review": "신규 일치",
+      "reason": "MBC 공식 채널 검색 결과의 날짜·고수를 만나다 이언주·주제와 의결서 1쪽 이하 일치"
+    },
+    {
+      "id": "2024-총선-03-0012",
+      "date": "2023-12-20",
+      "program": "신장식의 뉴스하이킥",
+      "url": "https://v.daum.net/v/2LOTnZJGji",
+      "title": "추미애 인터뷰 전문 – 윤석열 검찰총장 징계 취소 판결",
+      "previous": "미연결",
+      "review": "신규 일치",
+      "reason": "MBC라디오 작성 전문 2023-12-20, 의결서 15쪽 이하의 추미애 인터뷰와 일치"
+    },
+    {
+      "id": "2024-총선-03-0012",
+      "date": "2023-12-21",
+      "program": "신장식의 뉴스하이킥",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-총선-03-0012",
+      "date": "2023-12-22",
+      "program": "신장식의 뉴스하이킥",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-총선-03-0012",
+      "date": "2023-12-25",
+      "program": "신장식의 뉴스하이킥",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-총선-03-0012",
+      "date": "2023-12-26",
+      "program": "신장식의 뉴스하이킥",
+      "url": "https://www.youtube.com/watch?v=9Sk3pmOFJTw",
+      "title": "한동훈 비대위원장직?\"모든 길 처음엔 길 아니었다\" - 헬마우스&김민하, [신장식의 뉴스하이킥], MBC 231226 방송 - YouTube",
+      "previous": "원본 후보",
+      "review": "일치",
+      "reason": "MBC 공식 채널 검색 결과의 방송일·뉴스 신세계 출연자·한동훈 수락연설 대담과 의결서 15쪽 이하의 12.26 대담 일치; 재생 미검증"
+    },
+    {
+      "id": "2024-총선-03-0013",
+      "date": "2023-12-27",
+      "program": "신장식의 뉴스하이킥",
+      "url": "https://www.youtube.com/watch?v=AaIQWQ7cKyU",
+      "title": "이준석 탈당, 韓에 스포트라이트를 뺏겼다? 앞날은 모른다? - 헬마우스&장윤선 [신장식의 뉴스하이킥], MBC 231227 방송 - YouTube",
+      "previous": "원본 후보",
+      "review": "일치",
+      "reason": "MBC 공식 영상 검색 결과 12.27 뉴스 신세계 장윤선·이준석/한동훈 대담과 의결서 43쪽 이하 일치; 재생 미검증"
+    },
+    {
+      "id": "2024-총선-04-0026",
+      "date": "2024-01-05",
+      "program": "신장식의 뉴스하이킥",
+      "url": "https://www.youtube.com/watch?v=wh5HtuHWTJA",
+      "title": "尹, 제2부속실 받고 김건희 특검은 거부? 특별감찰관은? - 양지열&이상민, [신장식의 뉴스하이킥], MBC 240105 방송 - YouTube",
+      "previous": "원본 후보",
+      "review": "재검증 보류",
+      "reason": "기존 링크 및 의결서 기록 검토 대상. 직접 재생·전문 또는 해당 코너의 충분한 대조 근거를 확보하지 못함. 기존 판정은 보존하며 이번에는 확정하지 않음."
+    },
+    {
+      "id": "2024-총선-04-0026",
+      "date": "2024-01-05",
+      "program": "신장식의 뉴스하이킥",
+      "url": "https://www.youtube.com/watch?v=fubgsz06jkw",
+      "title": "뉴스하이킥 1월 5일 전체 방송",
+      "previous": "미연결",
+      "review": "신규 일치",
+      "reason": "MBC 공식 방송 검색 결과의 날짜·김동엽·장슬기·양지열 코너와 의결서 56쪽 이하 일치; 재생 미검증"
+    },
+    {
+      "id": "2024-총선-04-0026",
+      "date": "2024-01-05",
+      "program": "신장식의 뉴스하이킥",
+      "url": "https://clip.imbc.com/m/ClipPlay/M01_TI202401050125",
+      "title": "뉴스 신세계 – 북한 서해 포격 관련 김동엽 인터뷰",
+      "previous": "미연결",
+      "review": "신규 일치",
+      "reason": "iMBC 공식 클립 설명의 방송일·출연자·서해 포격 주제와 의결서 56쪽 이하 일치"
+    },
+    {
+      "id": "2024-총선-04-0028",
+      "date": "2024-01-09",
+      "program": "신장식의 뉴스하이킥",
+      "url": "https://v.daum.net/v/2E3FvzSgAD",
+      "title": "문익환 목사 30주기 – 송경용·문성근 인터뷰 전문",
+      "previous": "미연결",
+      "review": "신규 일치",
+      "reason": "MBC 작성 방송 전문에서 의결서의 출연자 및 제재 발언 대조"
+    },
+    {
+      "id": "2024-총선-05-0038",
+      "date": "2024-01-16",
+      "program": "박재홍의 한판승부",
+      "url": "https://www.cbs.co.kr/board/view/cbs_P000269_interview?current=150&no=2049",
+      "title": "1/16(화) 진중권 \"한동훈, 의원 감축안? 철지난 노래...고작 이건가?\"",
+      "previous": "방송 전문 확보",
+      "review": "일치",
+      "reason": "CBS 공식 전문과 의결서 117쪽 이하 1.16 진중권 한판 브리핑 의원 감축 논평 대조"
+    },
+    {
+      "id": "2024-총선-08-0059",
+      "date": "2024-01-22",
+      "program": "뉴스킹 박지훈입니다",
+      "url": "https://m.radio.ytn.co.kr/interview_view.php?id=93772&s_mcd=0214",
+      "title": "정동영 \"공관위 지지불태? OB퇴진은 본질 아냐..이낙연 신당? 중대 국면서 걸림돌\"",
+      "previous": "방송 전문 확보",
+      "review": "일치",
+      "reason": "YTN 공식 전문에서 1.22 정동영 인터뷰와 의결서 156쪽 이하의 해당 코너 대조"
+    },
+    {
+      "id": "2024-총선-07-0046",
+      "date": "2024-01-17",
+      "program": "박재홍의 한판승부",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-총선-09-0064",
+      "date": "2024-01-17",
+      "program": "신장식의 뉴스하이킥",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-총선-09-0063",
+      "date": "2024-01-31",
+      "program": "MBC 뉴스데스크 대전",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-총선-09-0063",
+      "date": "2024-02-01",
+      "program": "MBC 뉴스데스크 대전",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-총선-10-0073",
+      "date": "2024-01-29",
+      "program": "김종배의 시선집중",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-총선-10-0072",
+      "date": "2024-02-20",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2024/nwdesk/article/6572989_36515.html",
+      "title": "MBC만 최고수위 징계‥대부분 방송사 경징계",
+      "previous": "원본 영상 확보",
+      "review": "일치",
+      "reason": "선방위 의결서 218쪽 이하와 MBC 보도 일자·보도 제목 및 내용 대조; 6572991은 의결서 ‘비판 언론에 대한 심의 테러·법적 대응’ 보도"
+    },
+    {
+      "id": "2024-총선-10-0072",
+      "date": "2024-02-20",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2024/nwdesk/article/6572990_36515.html",
+      "title": "“정권 눈 밖에 난 언론 표적 심의”‥“정권의 재갈 물리기”",
+      "previous": "원본 영상 확보",
+      "review": "일치",
+      "reason": "선방위 의결서 218쪽 이하와 MBC 보도 일자·보도 제목 및 내용 대조; 6572991은 의결서 ‘비판 언론에 대한 심의 테러·법적 대응’ 보도"
+    },
+    {
+      "id": "2024-총선-10-0072",
+      "date": "2024-02-20",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2024/nwdesk/article/6572991_36515.html",
+      "title": "MBC “방심위, 역대 최악 언론검열기관 전락‥모든 법적 수단 대응”",
+      "previous": "공식 원문 후보·제재 대상 여부 미확인",
+      "review": "일치",
+      "reason": "선방위 의결서 218쪽 이하와 MBC 보도 일자·보도 제목 및 내용 대조; 6572991은 의결서 ‘비판 언론에 대한 심의 테러·법적 대응’ 보도"
+    },
+    {
+      "id": "2024-총선-10-0072",
+      "date": "2024-02-27",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2024/nwdesk/article/6575073_36515.html",
+      "title": "날씨] 내일도 공기질 깨끗해‥모레 오전 대부분 지방에 비",
+      "previous": "원본 영상 확보",
+      "review": "일치",
+      "reason": "선방위 의결서 218쪽 이하와 MBC 보도 일자·보도 제목 및 내용 대조; 6572991은 의결서 ‘비판 언론에 대한 심의 테러·법적 대응’ 보도"
+    },
+    {
+      "id": "2024-총선-10-0072",
+      "date": "2024-02-29",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2024/nwdesk/article/6575758_36515.html",
+      "title": "국민의힘 “파란색 1이 무언가 연상하기에 충분”‥방송통신심의위 제소",
+      "previous": "원본 영상 확보",
+      "review": "일치",
+      "reason": "선방위 의결서 218쪽 이하와 MBC 보도 일자·보도 제목 및 내용 대조; 6572991은 의결서 ‘비판 언론에 대한 심의 테러·법적 대응’ 보도"
+    },
+    {
+      "id": "2024-총선-10-0072",
+      "date": "2024-02-29",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2024/nwdesk/article/6575759_36515.html",
+      "title": "“미세먼지 1”‥왜?",
+      "previous": "원본 영상 확보",
+      "review": "일치",
+      "reason": "선방위 의결서 218쪽 이하와 MBC 보도 일자·보도 제목 및 내용 대조; 6572991은 의결서 ‘비판 언론에 대한 심의 테러·법적 대응’ 보도"
+    },
+    {
+      "id": "2024-총선-04-0027",
+      "date": "2024-01-08",
+      "program": "신장식의 뉴스하이킥",
+      "url": "https://www.youtube.com/watch?v=nu5xnV_FfMc",
+      "title": "뉴스하이킥 1월 8일 전체 방송",
+      "previous": "미연결",
+      "review": "신규 일치",
+      "reason": "MBC 공식 방송 검색 결과의 날짜·장성철 출연·제2부속실 논의와 의결서 해당 코너 일치; 재생 미검증"
+    },
+    {
+      "id": "2024-총선-05-0036",
+      "date": "2024-01-11",
+      "program": "신장식의 뉴스하이킥",
+      "url": "https://www.youtube.com/watch?v=ozlWQWquIhE",
+      "title": "뉴스하이킥 1월 11일 전체 방송",
+      "previous": "미연결",
+      "review": "신규 일치",
+      "reason": "MBC 공식 방송 검색 결과 날짜·이철규 공관위원 논의·이언주 출연이 의결서 해당 코너와 일치; 재생 미검증"
+    },
+    {
+      "id": "2024-05-0019",
+      "date": "2023-10-03",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2023/nwdesk/article/6530110_36199.html",
+      "title": "후쿠시마 오염수 2차 방류 준비",
+      "previous": "원본 영상 확보",
+      "review": "일치",
+      "reason": "2024-05차 의결서 6쪽 후쿠시마 오염수 2차 방류와 MBC 공식 보도 일치"
+    },
+    {
+      "id": "2024-05-0020",
+      "date": "2023-02-13",
+      "program": "신장식의 뉴스하이킥",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-총선-12-0095",
+      "date": "2024-01-31",
+      "program": "김현정의 뉴스쇼",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-총선-12-0095",
+      "date": "2024-02-01",
+      "program": "김현정의 뉴스쇼",
+      "url": "https://www.youtube.com/watch?v=QkneX37fVaE",
+      "title": "김현정의 뉴스쇼: 국민의힘 위성정당 논평",
+      "previous": "전체 회차 확보",
+      "review": "재검증 보류",
+      "reason": "기존 링크 및 의결서 기록 검토 대상. 직접 재생·전문 또는 해당 코너의 충분한 대조 근거를 확보하지 못함. 기존 판정은 보존하며 이번에는 확정하지 않음."
+    },
+    {
+      "id": "2023-21-0151",
+      "date": "2022-03-07",
+      "program": "김종배의 시선집중",
+      "url": "https://www.youtube.com/watch?v=BatCro9TmtE",
+      "title": "[시선집중] 송영길 \"윤석열=대장동 몸통, 실체 확인.. 이래서 김만배 누나가 尹 부친 자택 구입?\"",
+      "previous": "원본 영상 확보",
+      "review": "재검증 보류",
+      "reason": "기존 링크 및 의결서 기록 검토 대상. 직접 재생·전문 또는 해당 코너의 충분한 대조 근거를 확보하지 못함. 기존 판정은 보존하며 이번에는 확정하지 않음."
+    },
+    {
+      "id": "2023-21-0151",
+      "date": "2022-03-07",
+      "program": "김종배의 시선집중",
+      "url": "https://m.imbc.com/Imbbs/ImbbsView/1000674100000100000?bid=focus03&list_id=7306812&pos=radio",
+      "title": "인터뷰 전문보기 | 김종배의 시선집중 | 만나면 좋은 친구 MBC",
+      "previous": "보조 링크(본문 대조 미완료)",
+      "review": "재검증 보류",
+      "reason": "기존 링크 및 의결서 기록 검토 대상. 직접 재생·전문 또는 해당 코너의 충분한 대조 근거를 확보하지 못함. 기존 판정은 보존하며 이번에는 확정하지 않음."
+    },
+    {
+      "id": "2023-22-0166",
+      "date": "2022-11-10",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2022/nwdesk/article/6425751_35744.html",
+      "title": "전용기 탑승 거부 통보와 MBC 입장",
+      "previous": "원본 영상 확보",
+      "review": "일치",
+      "reason": "의결서에 특정된 MBC 전용기 탑승 배제 및 기자단 철회 요구 보도와 공식 페이지 일치"
+    },
+    {
+      "id": "2023-22-0166",
+      "date": "2022-11-10",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2022/nwdesk/article/6425753_35744.html",
+      "title": "출입기자단의 철회 요구",
+      "previous": "원본 영상 확보",
+      "review": "일치",
+      "reason": "의결서에 특정된 MBC 전용기 탑승 배제 및 기자단 철회 요구 보도와 공식 페이지 일치"
+    },
+    {
+      "id": "2023-22-0166",
+      "date": "2022-11-10",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2022/nwdesk/article/6425754_35744.html",
+      "title": "언론단체의 전용기 배제 비판",
+      "previous": "원본 영상 확보",
+      "review": "재검증 보류",
+      "reason": "기존 링크 및 의결서 기록 검토 대상. 직접 재생·전문 또는 해당 코너의 충분한 대조 근거를 확보하지 못함. 기존 판정은 보존하며 이번에는 확정하지 않음."
+    },
+    {
+      "id": "2023-22-0166",
+      "date": "2022-11-10",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2022/nwdesk/article/6425756_35744.html",
+      "title": "비속어 논란 이후의 정정보도 청구",
+      "previous": "원본 영상 확보",
+      "review": "재검증 보류",
+      "reason": "기존 링크 및 의결서 기록 검토 대상. 직접 재생·전문 또는 해당 코너의 충분한 대조 근거를 확보하지 못함. 기존 판정은 보존하며 이번에는 확정하지 않음."
+    },
+    {
+      "id": "2023-22-0166",
+      "date": "2022-11-10",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2022/nwdesk/article/6425758_35744.html",
+      "title": "취재 제한과 민항기 출발",
+      "previous": "원본 영상 확보",
+      "review": "재검증 보류",
+      "reason": "기존 링크 및 의결서 기록 검토 대상. 직접 재생·전문 또는 해당 코너의 충분한 대조 근거를 확보하지 못함. 기존 판정은 보존하며 이번에는 확정하지 않음."
+    },
+    {
+      "id": "2023-22-0166",
+      "date": "2022-11-16",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2022/nwdesk/article/6427636_35744.html",
+      "title": "순방에서 불거진 대통령실의 언론 인식 논란‥설명도 부족",
+      "previous": "원본 영상 확보",
+      "review": "재검증 보류",
+      "reason": "기존 링크 및 의결서 기록 검토 대상. 직접 재생·전문 또는 해당 코너의 충분한 대조 근거를 확보하지 못함. 기존 판정은 보존하며 이번에는 확정하지 않음."
+    },
+    {
+      "id": "2023-22-0166",
+      "date": "2022-11-16",
+      "program": "MBC 뉴스데스크",
+      "url": "https://www.youtube.com/watch?v=1DaXku49naA",
+      "title": "순방에서 불거진 대통령실의 언론 인식 논란",
+      "previous": "원본 후보",
+      "review": "재검증 보류",
+      "reason": "기존 링크 및 의결서 기록 검토 대상. 직접 재생·전문 또는 해당 코너의 충분한 대조 근거를 확보하지 못함. 기존 판정은 보존하며 이번에는 확정하지 않음."
+    },
+    {
+      "id": "2023-22-0166",
+      "date": "2022-11-18",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2022/nwdesk/article/6428428_35744.html",
+      "title": "\"가짜뉴스 악의적\" MBC 맹비난한 대통령 - MBC \"언론자유 위협\"",
+      "previous": "원본 영상 확보",
+      "review": "재검증 보류",
+      "reason": "기존 링크 및 의결서 기록 검토 대상. 직접 재생·전문 또는 해당 코너의 충분한 대조 근거를 확보하지 못함. 기존 판정은 보존하며 이번에는 확정하지 않음."
+    },
+    {
+      "id": "2023-22-0166",
+      "date": "2022-11-18",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2022/nwdesk/article/6428430_35744.html",
+      "title": "\"언론사 상대로 헌법수호?\"‥\"오히려 위헌적 조치\"",
+      "previous": "원본 영상 확보",
+      "review": "재검증 보류",
+      "reason": "기존 링크 및 의결서 기록 검토 대상. 직접 재생·전문 또는 해당 코너의 충분한 대조 근거를 확보하지 못함. 기존 판정은 보존하며 이번에는 확정하지 않음."
+    },
+    {
+      "id": "2023-22-0166",
+      "date": "2022-11-18",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2022/nwdesk/article/6428429_35744.html",
+      "title": "야권, 윤 대통령 강력 비판‥\"반헌법적 언론 탄압\"",
+      "previous": "원본 영상 확보",
+      "review": "재검증 보류",
+      "reason": "기존 링크 및 의결서 기록 검토 대상. 직접 재생·전문 또는 해당 코너의 충분한 대조 근거를 확보하지 못함. 기존 판정은 보존하며 이번에는 확정하지 않음."
+    },
+    {
+      "id": "2023-22-0166",
+      "date": "2022-11-18",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2022/nwdesk/article/6428431_35744.html",
+      "title": "대통령실·여당 MBC 압박 왜?‥보수매체도 우려",
+      "previous": "원본 영상 확보",
+      "review": "재검증 보류",
+      "reason": "기존 링크 및 의결서 기록 검토 대상. 직접 재생·전문 또는 해당 코너의 충분한 대조 근거를 확보하지 못함. 기존 판정은 보존하며 이번에는 확정하지 않음."
+    },
+    {
+      "id": "2023-22-0166",
+      "date": "2022-11-18",
+      "program": "MBC 뉴스데스크",
+      "url": "https://www.youtube.com/watch?v=S3YriDvRuWk",
+      "title": "MBC 전용기 배제 관련 대통령 발언과 MBC 입장",
+      "previous": "원본 후보",
+      "review": "재검증 보류",
+      "reason": "기존 링크 및 의결서 기록 검토 대상. 직접 재생·전문 또는 해당 코너의 충분한 대조 근거를 확보하지 못함. 기존 판정은 보존하며 이번에는 확정하지 않음."
+    },
+    {
+      "id": "2023-22-0166",
+      "date": "2022-11-21",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2022/nwdesk/article/6429116_35744.html",
+      "title": "불편한 질문 \"예의 없다\" - 도어스테핑 중단 배경은?",
+      "previous": "원본 영상 확보",
+      "review": "재검증 보류",
+      "reason": "기존 링크 및 의결서 기록 검토 대상. 직접 재생·전문 또는 해당 코너의 충분한 대조 근거를 확보하지 못함. 기존 판정은 보존하며 이번에는 확정하지 않음."
+    },
+    {
+      "id": "2023-22-0166",
+      "date": "2022-11-21",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2022/nwdesk/article/6429115_35744.html",
+      "title": "출근길 약식회견 중단, MBC 징계 검토 - 점점 커지는 비속어 파문",
+      "previous": "원본 영상 확보",
+      "review": "재검증 보류",
+      "reason": "기존 링크 및 의결서 기록 검토 대상. 직접 재생·전문 또는 해당 코너의 충분한 대조 근거를 확보하지 못함. 기존 판정은 보존하며 이번에는 확정하지 않음."
+    },
+    {
+      "id": "2023-22-0166",
+      "date": "2022-11-21",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2022/nwdesk/article/6429117_35744.html",
+      "title": "\"MBC가 초래한 문제\" vs \"좀스러운 불통\"",
+      "previous": "원본 영상 확보",
+      "review": "재검증 보류",
+      "reason": "기존 링크 및 의결서 기록 검토 대상. 직접 재생·전문 또는 해당 코너의 충분한 대조 근거를 확보하지 못함. 기존 판정은 보존하며 이번에는 확정하지 않음."
+    },
+    {
+      "id": "2023-22-0166",
+      "date": "2022-11-21",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2022/nwdesk/article/6429120_35744.html",
+      "title": "\"언론 길들이려는 의도\"‥스스로 부정한 \"소통 활성화\"",
+      "previous": "원본 영상 확보",
+      "review": "재검증 보류",
+      "reason": "기존 링크 및 의결서 기록 검토 대상. 직접 재생·전문 또는 해당 코너의 충분한 대조 근거를 확보하지 못함. 기존 판정은 보존하며 이번에는 확정하지 않음."
+    },
+    {
+      "id": "2023-22-0166",
+      "date": "2022-11-22",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2022/nwdesk/article/6429490_35744.html",
+      "title": "'대통령에 추가 질문' MBC 기자 신변 위협‥수사 착수",
+      "previous": "원본 영상 확보",
+      "review": "재검증 보류",
+      "reason": "기존 링크 및 의결서 기록 검토 대상. 직접 재생·전문 또는 해당 코너의 충분한 대조 근거를 확보하지 못함. 기존 판정은 보존하며 이번에는 확정하지 않음."
+    },
+    {
+      "id": "2023-22-0166",
+      "date": "2022-11-22",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2022/nwdesk/article/6429491_35744.html",
+      "title": "오늘도 이어진 도어스테핑 중단 논란, 여권 \"처음부터 반대\"",
+      "previous": "원본 영상 확보",
+      "review": "재검증 보류",
+      "reason": "기존 링크 및 의결서 기록 검토 대상. 직접 재생·전문 또는 해당 코너의 충분한 대조 근거를 확보하지 못함. 기존 판정은 보존하며 이번에는 확정하지 않음."
+    },
+    {
+      "id": "2023-22-0166",
+      "date": "2022-11-23",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2022/nwdesk/article/6429865_35744.html",
+      "title": "\"언론탄압 멈춰야\" 현업단체 비판‥국경없는기자회도 유감",
+      "previous": "원본 영상 확보",
+      "review": "재검증 보류",
+      "reason": "기존 링크 및 의결서 기록 검토 대상. 직접 재생·전문 또는 해당 코너의 충분한 대조 근거를 확보하지 못함. 기존 판정은 보존하며 이번에는 확정하지 않음."
+    },
+    {
+      "id": "2024-총선-08-0056",
+      "date": "2024-01-18",
+      "program": "MBC 뉴스데스크 울산",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-총선-08-0057",
+      "date": "2024-01-15",
+      "program": "김종배의 시선집중",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-총선-08-0057",
+      "date": "2024-01-17",
+      "program": "김종배의 시선집중",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-총선-08-0057",
+      "date": "2024-01-18",
+      "program": "김종배의 시선집중",
+      "url": "https://www.youtube.com/watch?v=awOhO_vU2ho",
+      "title": "[시선집중] 논문 표절 논란 조성경 과기부 1차관, 이권 사업 개입 의혹도 추가로 제기돼 - 최태호 한국대학교수협의회 대표(중부대 교수), MBC 240118 방송 - YouTube",
+      "previous": "원본 후보",
+      "review": "재검증 보류",
+      "reason": "기존 링크 및 의결서 기록 검토 대상. 직접 재생·전문 또는 해당 코너의 충분한 대조 근거를 확보하지 못함. 기존 판정은 보존하며 이번에는 확정하지 않음."
+    },
+    {
+      "id": "2024-총선-09-0067",
+      "date": "2024-01-30",
+      "program": "김혜영의 뉴스공감",
+      "url": "https://news.catholic.or.kr/WZ_NP/section/view.asp?cseq=20&seq=196963&tbcode=SEC05",
+      "title": "뉴스공감: 이태원참사 특별법 거부권 (김준일)",
+      "previous": "방송 전문 확보",
+      "review": "재검증 보류",
+      "reason": "기존 링크 및 의결서 기록 검토 대상. 직접 재생·전문 또는 해당 코너의 충분한 대조 근거를 확보하지 못함. 기존 판정은 보존하며 이번에는 확정하지 않음."
+    },
+    {
+      "id": "2024-총선-09-0067",
+      "date": "2024-01-30",
+      "program": "김혜영의 뉴스공감",
+      "url": "https://www.youtube.com/watch?v=xupEcbWpjjc",
+      "title": "같은 방송 영상",
+      "previous": "원본 영상 확보",
+      "review": "재검증 보류",
+      "reason": "기존 링크 및 의결서 기록 검토 대상. 직접 재생·전문 또는 해당 코너의 충분한 대조 근거를 확보하지 못함. 기존 판정은 보존하며 이번에는 확정하지 않음."
+    },
+    {
+      "id": "2024-총선-13-0106",
+      "date": "2024-02-02",
+      "program": "김현정의 뉴스쇼",
+      "url": "https://www.youtube.com/watch?v=A_6UhVVf1dQ",
+      "title": "김현정의 뉴스쇼 전체 다시보기 (이언주 출연)",
+      "previous": "전체 회차 확보",
+      "review": "재검증 보류",
+      "reason": "기존 링크 및 의결서 기록 검토 대상. 직접 재생·전문 또는 해당 코너의 충분한 대조 근거를 확보하지 못함. 기존 판정은 보존하며 이번에는 확정하지 않음."
+    },
+    {
+      "id": "2023-21-0149",
+      "date": "2022-03-07",
+      "program": "김어준의 뉴스공장",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2023-21-0149",
+      "date": "2022-03-08",
+      "program": "김어준의 뉴스공장",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-08-0035",
+      "date": "2022-09-26",
+      "program": "김어준의 뉴스공장",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-08-0035",
+      "date": "2022-09-27",
+      "program": "김어준의 뉴스공장",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-08-0035",
+      "date": "2022-09-28",
+      "program": "김어준의 뉴스공장",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-08-0035",
+      "date": "2022-09-29",
+      "program": "김어준의 뉴스공장",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-08-0035",
+      "date": "2022-09-30",
+      "program": "김어준의 뉴스공장",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-08-0036",
+      "date": "2022-09-19",
+      "program": "신장식의 신장개업",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-08-0036",
+      "date": "2022-09-22",
+      "program": "신장식의 신장개업",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-08-0036",
+      "date": "2022-09-26",
+      "program": "신장식의 신장개업",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-총선-13-0103",
+      "date": "2024-02-05",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2024/nwdesk/article/6568813_36515.html",
+      "title": "[단독] 尹 장모 6개월 복역했는데‥정부, '3·1절 가석방' 추진",
+      "previous": "원본 영상 확보",
+      "review": "일치",
+      "reason": "선방위 의결서 338쪽 이하의 장모 가석방 보도 제목·주제 및 날짜 일치"
+    },
+    {
+      "id": "2024-총선-13-0103",
+      "date": "2024-02-06",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2024/nwdesk/article/6569174_36515.html",
+      "title": "\"장모 최 씨 교정성적 우수 'S2 등급'\"‥법무부 \"가석방 검토 안 해\"",
+      "previous": "원본 영상 확보",
+      "review": "일치",
+      "reason": "선방위 의결서 338쪽 이하의 장모 가석방 보도 제목·주제 및 날짜 일치"
+    },
+    {
+      "id": "2024-총선-13-0103",
+      "date": "2024-02-22",
+      "program": "MBC 뉴스데스크",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-총선-14-0115",
+      "date": "2024-02-25",
+      "program": "스트레이트",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2023-22-0168",
+      "date": "2022-03-07",
+      "program": "최경영의 최강시사",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2023-22-0168",
+      "date": "2022-03-08",
+      "program": "최경영의 최강시사",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2023-25-0194",
+      "date": "2022-12-22",
+      "program": "김어준의 뉴스공장",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2023-25-0194",
+      "date": "2022-12-23",
+      "program": "김어준의 뉴스공장",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-총선-04-0033",
+      "date": "2024-01-02",
+      "program": "뉴스킹 박지훈입니다",
+      "url": "https://radio.ytn.co.kr/program/?f=2&id=93406&s_hcd=01&s_mcd=0214",
+      "title": "[장성철의뉴스명당] 인터뷰전문보기",
+      "previous": "원본 후보",
+      "review": "재검증 보류",
+      "reason": "기존 링크 및 의결서 기록 검토 대상. 직접 재생·전문 또는 해당 코너의 충분한 대조 근거를 확보하지 못함. 기존 판정은 보존하며 이번에는 확정하지 않음."
+    },
+    {
+      "id": "2024-총선-04-0033",
+      "date": "2024-01-03",
+      "program": "뉴스킹 박지훈입니다",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-총선-04-0033",
+      "date": "2024-01-04",
+      "program": "뉴스킹 박지훈입니다",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-총선-04-0033",
+      "date": "2024-01-05",
+      "program": "뉴스킹 박지훈입니다",
+      "url": "https://m.radio.ytn.co.kr/interview_view.php?id=93487&s_mcd=0214",
+      "title": "YTN 라디오",
+      "previous": "원본 후보",
+      "review": "재검증 보류",
+      "reason": "기존 링크 및 의결서 기록 검토 대상. 직접 재생·전문 또는 해당 코너의 충분한 대조 근거를 확보하지 못함. 기존 판정은 보존하며 이번에는 확정하지 않음."
+    },
+    {
+      "id": "2024-총선-04-0033",
+      "date": "2024-01-05",
+      "program": "뉴스킹 박지훈입니다",
+      "url": "https://m.radio.ytn.co.kr/interview_view.php?id=93490&s_mcd=0214",
+      "title": "YTN 라디오",
+      "previous": "원본 후보",
+      "review": "재검증 보류",
+      "reason": "기존 링크 및 의결서 기록 검토 대상. 직접 재생·전문 또는 해당 코너의 충분한 대조 근거를 확보하지 못함. 기존 판정은 보존하며 이번에는 확정하지 않음."
+    },
+    {
+      "id": "2024-총선-04-0033",
+      "date": "2024-01-05",
+      "program": "뉴스킹 박지훈입니다",
+      "url": "https://radio.ytn.co.kr/program/?f=2&id=93487&page=&s_hcd=01&s_mcd=0214",
+      "title": "[장성철의뉴스명당] 인터뷰전문보기",
+      "previous": "원본 후보",
+      "review": "재검증 보류",
+      "reason": "기존 링크 및 의결서 기록 검토 대상. 직접 재생·전문 또는 해당 코너의 충분한 대조 근거를 확보하지 못함. 기존 판정은 보존하며 이번에는 확정하지 않음."
+    },
+    {
+      "id": "2024-총선-04-0033",
+      "date": "2024-01-10",
+      "program": "뉴스킹 박지훈입니다",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-06-0025",
+      "date": "2022-09-22",
+      "program": "더뉴스 1부",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-07-0028",
+      "date": "2022-09-26",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2022/nwdesk/article/6411439_35744.html",
+      "title": "\"사실과 다른 보도로 동맹 훼손\"‥말 뒤집는 대통령실",
+      "previous": "원본 영상 확보",
+      "review": "일치",
+      "reason": "2024-07차 의결서 1~23쪽 해당 날짜·특정 보도 제목/내용과 공식 MBC 페이지 대조"
+    },
+    {
+      "id": "2024-07-0028",
+      "date": "2022-09-26",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2022/nwdesk/article/6411444_35744.html",
+      "title": "국익 훼손이라면서‥왜 윤 대통령은 늦게 해명했나?",
+      "previous": "원본 영상 확보",
+      "review": "일치",
+      "reason": "2024-07차 의결서 1~23쪽 해당 날짜·특정 보도 제목/내용과 공식 MBC 페이지 대조"
+    },
+    {
+      "id": "2024-07-0028",
+      "date": "2022-09-26",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2022/nwdesk/article/6411443_35744.html",
+      "title": "\"정언유착·짜깁기·왜곡 없었다\"‥보도 전 이미 비속어 동영상 유포",
+      "previous": "원본 영상 확보",
+      "review": "일치",
+      "reason": "2024-07차 의결서 1~23쪽 해당 날짜·특정 보도 제목/내용과 공식 MBC 페이지 대조"
+    },
+    {
+      "id": "2024-07-0028",
+      "date": "2022-09-26",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2022/nwdesk/article/6411446_35744.html",
+      "title": "취재 경위, 순방기자단이 직접 밝힌다",
+      "previous": "원본 영상 확보",
+      "review": "일치",
+      "reason": "2024-07차 의결서 1~23쪽 해당 날짜·특정 보도 제목/내용과 공식 MBC 페이지 대조"
+    },
+    {
+      "id": "2024-07-0028",
+      "date": "2022-09-27",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2022/nwdesk/article/6411818_35744.html",
+      "title": "같은 비속어인데‥'이XX'는 본질 아니라는 대통령실",
+      "previous": "원본 영상 확보",
+      "review": "일치",
+      "reason": "2024-07차 의결서 1~23쪽 해당 날짜·특정 보도 제목/내용과 공식 MBC 페이지 대조"
+    },
+    {
+      "id": "2024-07-0028",
+      "date": "2022-09-27",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2022/nwdesk/article/6411821_35744.html",
+      "title": "MBC 취재가 문제? 남은 쟁점은?",
+      "previous": "원본 영상 확보",
+      "review": "일치",
+      "reason": "2024-07차 의결서 1~23쪽 해당 날짜·특정 보도 제목/내용과 공식 MBC 페이지 대조"
+    },
+    {
+      "id": "2024-07-0028",
+      "date": "2022-09-27",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2022/nwdesk/article/6411816_35744.html",
+      "title": "\"편파조작진상규명 TF 구성\"‥내일 MBC 항의 방문",
+      "previous": "원본 영상 확보",
+      "review": "일치",
+      "reason": "2024-07차 의결서 1~23쪽 해당 날짜·특정 보도 제목/내용과 공식 MBC 페이지 대조"
+    },
+    {
+      "id": "2024-07-0028",
+      "date": "2022-09-28",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2022/nwdesk/article/6412211_35744.html",
+      "title": "논란에서 해명까지 13시간‥왜? \"기억 안 난다\"",
+      "previous": "원본 영상 확보",
+      "review": "일치",
+      "reason": "2024-07차 의결서 1~23쪽 해당 날짜·특정 보도 제목/내용과 공식 MBC 페이지 대조"
+    },
+    {
+      "id": "2024-07-0028",
+      "date": "2022-09-28",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2022/nwdesk/article/6412212_35744.html",
+      "title": "대통령실이 때리자, MBC 기자 좌표 찍어 사이버테러 - \"언론자유 위협\"",
+      "previous": "원본 영상 확보",
+      "review": "일치",
+      "reason": "2024-07차 의결서 1~23쪽 해당 날짜·특정 보도 제목/내용과 공식 MBC 페이지 대조"
+    },
+    {
+      "id": "2024-07-0028",
+      "date": "2022-09-28",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2022/nwdesk/article/6412209_35744.html",
+      "title": "국민의힘 MBC 항의방문 \"조작방송 사과하라\"‥\"방송장악 기도\"",
+      "previous": "원본 영상 확보",
+      "review": "일치",
+      "reason": "2024-07차 의결서 1~23쪽 해당 날짜·특정 보도 제목/내용과 공식 MBC 페이지 대조"
+    },
+    {
+      "id": "2024-07-0028",
+      "date": "2022-09-28",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2022/nwdesk/article/6412208_35745.html",
+      "title": "국민의힘, \"MBC 사장·보도국장·디지털국장 고발\"",
+      "previous": "방송 전문 확보",
+      "review": "일치",
+      "reason": "직접 열람 제한이나 MBC 공식 검색 결과에서 2022-09-28 사장·국장 고발 보도 확인, 의결서 제목 일치"
+    },
+    {
+      "id": "2024-07-0028",
+      "date": "2022-09-28",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2022/nwdesk/article/6412213_35745.html",
+      "title": "\"MBC기자로부터 안 받았다\" 여권의 비속어 대처 부적절 75%",
+      "previous": "방송 전문 확보",
+      "review": "재검증 보류",
+      "reason": "기존 링크 및 의결서 기록 검토 대상. 직접 재생·전문 또는 해당 코너의 충분한 대조 근거를 확보하지 못함. 기존 판정은 보존하며 이번에는 확정하지 않음."
+    },
+    {
+      "id": "2024-07-0028",
+      "date": "2022-09-29",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2022/nwdesk/article/6412600_35744.html",
+      "title": "윤 대통령 대신 비서실장 나서 \"가짜뉴스\" 주장‥정말 그런가?",
+      "previous": "원본 영상 확보",
+      "review": "일치",
+      "reason": "2024-07차 의결서 1~23쪽 해당 날짜·특정 보도 제목/내용과 공식 MBC 페이지 대조"
+    },
+    {
+      "id": "2024-07-0028",
+      "date": "2022-09-29",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2022/nwdesk/article/6412608_35744.html",
+      "title": "영상 없는데 왜 잘랐냐?‥사실과 다른 국민의힘의 주장",
+      "previous": "원본 영상 확보",
+      "review": "일치",
+      "reason": "2024-07차 의결서 1~23쪽 해당 날짜·특정 보도 제목/내용과 공식 MBC 페이지 대조"
+    },
+    {
+      "id": "2024-07-0029",
+      "date": "2022-09-30",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2022/nwdesk/article/6412979_35744.html",
+      "title": "'날리면'→'확정 못해', 'XX는 야당'→'야당 아냐'‥말 바뀌는 대통령실",
+      "previous": "원본 영상 확보",
+      "review": "일치",
+      "reason": "2024-07차 의결서 24~38쪽 해당 날짜별 보도 제목·내용과 MBC 공식 기사 일치"
+    },
+    {
+      "id": "2024-07-0029",
+      "date": "2022-10-03",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2022/nwdesk/article/6413545_35744.html",
+      "title": "해외 매체, 언론단체 \"대통령이 언론 탄압\"",
+      "previous": "원본 영상 확보",
+      "review": "일치",
+      "reason": "2024-07차 의결서 24~38쪽 해당 날짜별 보도 제목·내용과 MBC 공식 기사 일치"
+    },
+    {
+      "id": "2024-07-0029",
+      "date": "2022-10-04",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2022/nwdesk/article/6413906_35744.html",
+      "title": "'대통령 비속어 논란' 자막 수사‥\"쟁점은 허위성과 고의성\"",
+      "previous": "원본 영상 확보",
+      "review": "일치",
+      "reason": "2024-07차 의결서 24~38쪽 해당 날짜별 보도 제목·내용과 MBC 공식 기사 일치"
+    },
+    {
+      "id": "2024-07-0029",
+      "date": "2022-10-05",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2022/nwdesk/article/6414280_35744.html",
+      "title": "주한 외신 지국장들 비판 릴레이‥\"우리가 다음일 수도\"",
+      "previous": "원본 후보",
+      "review": "일치",
+      "reason": "2024-07차 의결서 24~38쪽 해당 날짜별 보도 제목·내용과 MBC 공식 기사 일치"
+    },
+    {
+      "id": "2024-총선-10-0081",
+      "date": "2024-02-07",
+      "program": "뉴스 TOP10",
+      "url": "https://ichannela.com/program/clip/000000392447.do",
+      "title": "여야 인재영입…‘제2 김태희’ vs ‘박근혜 키즈’",
+      "previous": "원본 후보",
+      "review": "재검증 보류",
+      "reason": "기존 링크 및 의결서 기록 검토 대상. 직접 재생·전문 또는 해당 코너의 충분한 대조 근거를 확보하지 못함. 기존 판정은 보존하며 이번에는 확정하지 않음."
+    },
+    {
+      "id": "2024-총선-12-0098",
+      "date": "2024-02-07",
+      "program": "김혜영의 뉴스공감",
+      "url": "https://news.catholic.or.kr/WZ_NP/section/view.asp?cseq=20&seq=197209&tbcode=SEC05",
+      "title": "민심은 와이 | 장예찬, 한동훈 편 들어주려다 더 논란 키워…지지율 떨어질까? [김혜영의 뉴스공감]",
+      "previous": "미확보",
+      "review": "재검증 보류",
+      "reason": "기존 링크 및 의결서 기록 검토 대상. 직접 재생·전문 또는 해당 코너의 충분한 대조 근거를 확보하지 못함. 기존 판정은 보존하며 이번에는 확정하지 않음."
+    },
+    {
+      "id": "2024-총선-12-0091",
+      "date": "2024-01-29",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2024/nwdesk/article/6566816_36515.html",
+      "title": "임종석 대항마는 윤희숙…또 사천 논란",
+      "previous": "원본 영상 확보",
+      "review": "일치",
+      "reason": "선방위 의결서 254쪽 이하의 방송일·보도 제목·내용과 MBC 공식 보도 페이지 대조; 2월18일 보도도 전체 의결서에서 확인"
+    },
+    {
+      "id": "2024-총선-12-0091",
+      "date": "2024-01-29",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2024/nwdesk/article/6566821_36515.html",
+      "title": "거부권을 거부합니다‥유족들 또다시 오체투지 행진",
+      "previous": "원본 영상 확보",
+      "review": "일치",
+      "reason": "선방위 의결서 254쪽 이하의 방송일·보도 제목·내용과 MBC 공식 보도 페이지 대조; 2월18일 보도도 전체 의결서에서 확인"
+    },
+    {
+      "id": "2024-총선-12-0091",
+      "date": "2024-01-30",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2024/nwdesk/article/6567154_36515.html",
+      "title": "이태원 참사 특별법도 끝내 거부‥대신 피해자 지원금 확대하기로",
+      "previous": "원본 영상 확보",
+      "review": "일치",
+      "reason": "선방위 의결서 254쪽 이하의 방송일·보도 제목·내용과 MBC 공식 보도 페이지 대조; 2월18일 보도도 전체 의결서에서 확인"
+    },
+    {
+      "id": "2024-총선-12-0091",
+      "date": "2024-01-30",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2024/nwdesk/article/6567155_36515.html",
+      "title": "유족에 모욕‥독소조항 제거 재협상",
+      "previous": "원본 영상 확보",
+      "review": "일치",
+      "reason": "선방위 의결서 254쪽 이하의 방송일·보도 제목·내용과 MBC 공식 보도 페이지 대조; 2월18일 보도도 전체 의결서에서 확인"
+    },
+    {
+      "id": "2024-총선-12-0091",
+      "date": "2024-01-30",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2024/nwdesk/article/6567157_36515.html",
+      "title": "이태원 유가족 절규‥진상 규명이 곧 국민의 뜻",
+      "previous": "원본 영상 확보",
+      "review": "일치",
+      "reason": "선방위 의결서 254쪽 이하의 방송일·보도 제목·내용과 MBC 공식 보도 페이지 대조; 2월18일 보도도 전체 의결서에서 확인"
+    },
+    {
+      "id": "2024-총선-12-0091",
+      "date": "2024-01-30",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2024/nwdesk/article/6567159_36515.html",
+      "title": "사과는 진정성이라던 대통령‥인권에도 거부권",
+      "previous": "원본 영상 확보",
+      "review": "일치",
+      "reason": "선방위 의결서 254쪽 이하의 방송일·보도 제목·내용과 MBC 공식 보도 페이지 대조; 2월18일 보도도 전체 의결서에서 확인"
+    },
+    {
+      "id": "2024-총선-12-0091",
+      "date": "2024-01-30",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2024/nwdesk/article/6567160_36515.html",
+      "title": "[알고보니] 이태원특별법, 헌법 훼손·기본권 침해?",
+      "previous": "원본 영상 확보",
+      "review": "일치",
+      "reason": "선방위 의결서 254쪽 이하의 방송일·보도 제목·내용과 MBC 공식 보도 페이지 대조; 2월18일 보도도 전체 의결서에서 확인"
+    },
+    {
+      "id": "2024-총선-12-0091",
+      "date": "2024-01-30",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2024/nwdesk/article/6567164_36515.html",
+      "title": "방심위, 바이든·날리면 보도 무더기 징계 착수",
+      "previous": "원본 영상 확보",
+      "review": "일치",
+      "reason": "선방위 의결서 254쪽 이하의 방송일·보도 제목·내용과 MBC 공식 보도 페이지 대조; 2월18일 보도도 전체 의결서에서 확인"
+    },
+    {
+      "id": "2024-총선-12-0091",
+      "date": "2024-01-31",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2024/nwdesk/article/6567489_36515.html",
+      "title": "고발사주 실체 인정‥손준성 징역 1년",
+      "previous": "원본 영상 확보",
+      "review": "일치",
+      "reason": "선방위 의결서 254쪽 이하의 방송일·보도 제목·내용과 MBC 공식 보도 페이지 대조; 2월18일 보도도 전체 의결서에서 확인"
+    },
+    {
+      "id": "2024-총선-12-0091",
+      "date": "2024-01-31",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2024/nwdesk/article/6567490_36515.html",
+      "title": "정치권과 공모‥그런데 선거 개입은 무죄?",
+      "previous": "원본 영상 확보",
+      "review": "일치",
+      "reason": "선방위 의결서 254쪽 이하의 방송일·보도 제목·내용과 MBC 공식 보도 페이지 대조; 2월18일 보도도 전체 의결서에서 확인"
+    },
+    {
+      "id": "2024-총선-12-0091",
+      "date": "2024-01-31",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2024/nwdesk/article/6567492_36515.html",
+      "title": "고발사주 윗선은?",
+      "previous": "원본 영상 확보",
+      "review": "일치",
+      "reason": "선방위 의결서 254쪽 이하의 방송일·보도 제목·내용과 MBC 공식 보도 페이지 대조; 2월18일 보도도 전체 의결서에서 확인"
+    },
+    {
+      "id": "2024-총선-12-0091",
+      "date": "2024-01-31",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2024/nwdesk/article/6567506_36515.html",
+      "title": "정당 민주주의 신뢰 훼손‥민주당 돈봉투 윤관석 징역 2년",
+      "previous": "원본 영상 확보",
+      "review": "일치",
+      "reason": "선방위 의결서 254쪽 이하의 방송일·보도 제목·내용과 MBC 공식 보도 페이지 대조; 2월18일 보도도 전체 의결서에서 확인"
+    },
+    {
+      "id": "2024-총선-12-0091",
+      "date": "2024-02-01",
+      "program": "MBC 뉴스데스크",
+      "url": "https://www.youtube.com/watch?v=hFYs8g-M9Ho",
+      "title": "[풀영상] MBC 뉴스데스크 2024년 02월 01일",
+      "previous": "전체 회차 확보",
+      "review": "재검증 보류",
+      "reason": "기존 링크 및 의결서 기록 검토 대상. 직접 재생·전문 또는 해당 코너의 충분한 대조 근거를 확보하지 못함. 기존 판정은 보존하며 이번에는 확정하지 않음."
+    },
+    {
+      "id": "2024-총선-12-0091",
+      "date": "2024-02-07",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2024/nwdesk/article/6569577_36515.html",
+      "title": "사면 약속 미리 받고 공천 신청?‥국힘, 1차 서류 결과부터 파열음",
+      "previous": "원본 영상 확보",
+      "review": "일치",
+      "reason": "선방위 의결서 254쪽 이하의 방송일·보도 제목·내용과 MBC 공식 보도 페이지 대조; 2월18일 보도도 전체 의결서에서 확인"
+    },
+    {
+      "id": "2024-총선-12-0091",
+      "date": "2024-02-07",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2024/nwdesk/article/6569590_36515.html",
+      "title": "방통위, YTN 최대주주 변경 승인‥절차상 하자 반발",
+      "previous": "원본 영상 확보",
+      "review": "일치",
+      "reason": "선방위 의결서 254쪽 이하의 방송일·보도 제목·내용과 MBC 공식 보도 페이지 대조; 2월18일 보도도 전체 의결서에서 확인"
+    },
+    {
+      "id": "2024-총선-12-0091",
+      "date": "2024-02-18",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2024/nwdesk/article/6572289_36515.html",
+      "title": "국민의힘, 주진우·추경호 공천 확정‥민주, 이번 주 경선 발표",
+      "previous": "원본 후보",
+      "review": "일치",
+      "reason": "선방위 의결서 254쪽 이하의 방송일·보도 제목·내용과 MBC 공식 보도 페이지 대조; 2월18일 보도도 전체 의결서에서 확인"
+    },
+    {
+      "id": "2024-총선-12-0093",
+      "date": "2024-01-16",
+      "program": "신장식의 뉴스하이킥",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-총선-12-0093",
+      "date": "2024-01-23",
+      "program": "신장식의 뉴스하이킥",
+      "url": "https://www.youtube.com/watch?v=yln9z6VlUTA",
+      "title": "서천 화재 현장 찾은 尹, 韓은 만나고 상인은 안 만나 - 헬마우스&김민하, [신장식의 뉴스하이킥], MBC 240123 방송 - YouTube",
+      "previous": "원본 후보",
+      "review": "일치",
+      "reason": "MBC 공식 영상 검색 결과 1.23 뉴스 신세계 서천시장 방문·김민하 대담과 의결서 289쪽 이하 일치; 재생 미검증"
+    },
+    {
+      "id": "2024-총선-12-0093",
+      "date": "2024-01-26",
+      "program": "신장식의 뉴스하이킥",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-총선-13-0104",
+      "date": "2024-03-11",
+      "program": "권순표의 뉴스하이킥",
+      "url": "https://www.youtube.com/watch?v=81f7mXho6ls",
+      "title": "이종섭 호주 보내고.. 대통령실 \"온다 하잖아\" - 헬마우스 [뉴스하이킥], MBC 240311 방송 - YouTube",
+      "previous": "원본 후보",
+      "review": "재검증 보류",
+      "reason": "기존 링크 및 의결서 기록 검토 대상. 직접 재생·전문 또는 해당 코너의 충분한 대조 근거를 확보하지 못함. 기존 판정은 보존하며 이번에는 확정하지 않음."
+    },
+    {
+      "id": "2024-총선-13-0104",
+      "date": "2024-03-11",
+      "program": "권순표의 뉴스하이킥",
+      "url": "https://www.youtube.com/watch?v=dgpRBYfPshs",
+      "title": "뉴스하이킥 3월 11일 전체 방송",
+      "previous": "미연결",
+      "review": "신규 일치",
+      "reason": "MBC 공식 방송 검색 결과의 날짜·이종섭 임명 관련 코너와 의결서 355쪽 이하 일치; 재생 미검증"
+    },
+    {
+      "id": "2024-총선-13-0104",
+      "date": "2024-03-12",
+      "program": "권순표의 뉴스하이킥",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-총선-13-0104",
+      "date": "2024-03-13",
+      "program": "권순표의 뉴스하이킥",
+      "url": "https://www.youtube.com/watch?v=nJy2PQKDnYk",
+      "title": "이지은 인터뷰 – 경찰 출신 후보와 이태원 참사",
+      "previous": "미연결",
+      "review": "신규 일치",
+      "reason": "MBC 공식 채널 검색 결과의 날짜·이지은 출연·이태원 참사 주제와 의결서 3.13 이슈 인터뷰 일치; 재생 미검증"
+    },
+    {
+      "id": "2023-19-0116",
+      "date": "2022-10-18",
+      "program": "주진우 라이브",
+      "url": "https://www.youtube.com/watch?v=DcVJ-i-tq4I",
+      "title": "[주진우라이브] 풀영상 - 국민의힘, 한동훈 카드 전당대회에 OR 총선에? + \"박근혜 개혁 정부, 탄핵으로 무너졌다\"? 황교안 당 대표 출마의 이유는?ㅣ KBS 221018 방송 - YouTube",
+      "previous": "원본 후보",
+      "review": "재검증 보류",
+      "reason": "기존 링크 및 의결서 기록 검토 대상. 직접 재생·전문 또는 해당 코너의 충분한 대조 근거를 확보하지 못함. 기존 판정은 보존하며 이번에는 확정하지 않음."
+    },
+    {
+      "id": "2023-19-0117",
+      "date": "2022-10-06",
+      "program": "김어준의 뉴스공장",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2023-19-0120",
+      "date": "2022-10-28",
+      "program": "김어준의 뉴스공장",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2023-19-0121",
+      "date": "2022-10-25",
+      "program": "김종배의 시선집중",
+      "url": "https://www.youtube.com/watch?v=F-Ms9DZuVfg",
+      "title": "[시선집중] 최문순 \"김진태, 흑자 기업을 회생 신청.. 정치는 경제에 입 닫아야\" - 최문순 (전 강원도지사) , MBC 221025 방송 - YouTube",
+      "previous": "원본 후보",
+      "review": "재검증 보류",
+      "reason": "기존 링크 및 의결서 기록 검토 대상. 직접 재생·전문 또는 해당 코너의 충분한 대조 근거를 확보하지 못함. 기존 판정은 보존하며 이번에는 확정하지 않음."
+    },
+    {
+      "id": "2023-19-0121",
+      "date": "2022-10-25",
+      "program": "김종배의 시선집중",
+      "url": "https://www.youtube.com/watch?v=cigqTgZrIgQ",
+      "title": "[경제는 김.우.빈] 레고랜드 사태 총정리! 김진태는 유증기 안으로 담뱃불을 던졌다? 🚬+🔥=💥 (우석진 & 박선영) - YouTube",
+      "previous": "원본 후보",
+      "review": "재검증 보류",
+      "reason": "기존 링크 및 의결서 기록 검토 대상. 직접 재생·전문 또는 해당 코너의 충분한 대조 근거를 확보하지 못함. 기존 판정은 보존하며 이번에는 확정하지 않음."
+    },
+    {
+      "id": "2023-20-0134",
+      "date": "2022-12-19",
+      "program": "MBC 뉴스데스크",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2023-21-0143",
+      "date": "2022-11-29",
+      "program": "김어준의 뉴스공장",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2023-21-0143",
+      "date": "2022-11-30",
+      "program": "김어준의 뉴스공장",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2023-21-0143",
+      "date": "2022-12-01",
+      "program": "김어준의 뉴스공장",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2023-21-0143",
+      "date": "2022-12-02",
+      "program": "김어준의 뉴스공장",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2023-21-0144",
+      "date": "2022-12-07",
+      "program": "김어준의 뉴스공장",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2023-21-0144",
+      "date": "2022-12-12",
+      "program": "김어준의 뉴스공장",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2023-21-0145",
+      "date": "2022-12-08",
+      "program": "김어준의 뉴스공장",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2023-21-0145",
+      "date": "2022-12-09",
+      "program": "김어준의 뉴스공장",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2023-21-0146",
+      "date": "2022-12-05",
+      "program": "김어준의 뉴스공장",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2023-21-0150",
+      "date": "2022-03-07",
+      "program": "신장식의 신장개업",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2023-21-0152",
+      "date": "2022-03-07",
+      "program": "이동형의 뉴스! 정면승부",
+      "url": "https://m.radio.ytn.co.kr/interview_view.php?id=81630&s_mcd=0263",
+      "title": "YTN 라디오",
+      "previous": "원본 후보",
+      "review": "오연결",
+      "reason": "YTN 공식 전문은 이정미 인터뷰로, 제재 대상 오창석 출연 ‘이동형의 촉’ 코너와 다름"
+    },
+    {
+      "id": "2023-21-0154",
+      "date": "2022-11-29",
+      "program": "김어준의 뉴스공장",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2023-21-0154",
+      "date": "2022-11-30",
+      "program": "김어준의 뉴스공장",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2023-21-0154",
+      "date": "2022-12-01",
+      "program": "김어준의 뉴스공장",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2023-21-0154",
+      "date": "2022-12-02",
+      "program": "김어준의 뉴스공장",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2023-21-0155",
+      "date": "2022-12-05",
+      "program": "김어준의 뉴스공장",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2023-22-0169",
+      "date": "2022-02-22",
+      "program": "신장식의 신장개업",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2023-23-0184",
+      "date": "2022-02-22",
+      "program": "이동형의 뉴스! 정면승부",
+      "url": "https://radio.ytn.co.kr/program/daily_interview.php?page=1197",
+      "title": "YTN 라디오 :::::::",
+      "previous": "원본 후보",
+      "review": "재검증 보류",
+      "reason": "기존 링크 및 의결서 기록 검토 대상. 직접 재생·전문 또는 해당 코너의 충분한 대조 근거를 확보하지 못함. 기존 판정은 보존하며 이번에는 확정하지 않음."
+    },
+    {
+      "id": "2023-23-0184",
+      "date": "2022-02-22",
+      "program": "이동형의 뉴스! 정면승부",
+      "url": "https://m.radio.ytn.co.kr/program_view.php?page=211&s_mcd=0263",
+      "title": "YTN 라디오-(돌아온) 이동형의 뉴스 정면승부 다시듣기",
+      "previous": "원본 후보",
+      "review": "재검증 보류",
+      "reason": "기존 링크 및 의결서 기록 검토 대상. 직접 재생·전문 또는 해당 코너의 충분한 대조 근거를 확보하지 못함. 기존 판정은 보존하며 이번에는 확정하지 않음."
+    },
+    {
+      "id": "2023-23-0185",
+      "date": "2022-12-05",
+      "program": "2시 뉴스외전",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-03-0010",
+      "date": "2023-02-02",
+      "program": "주진우 라이브",
+      "url": "https://www.youtube.com/watch?v=_2jeqV-ziio",
+      "title": "[주진우라이브] \"대한민국이 무당 공화국, 점쟁이 공화국이 됐다!... 권력 서열이 바뀌어 윤석열은 '김건희 대통령'의 '영부남'\" -박지원 전 국정원장ㅣKBS 230202 방송 - YouTube",
+      "previous": "원본 후보",
+      "review": "재검증 보류",
+      "reason": "기존 링크 및 의결서 기록 검토 대상. 직접 재생·전문 또는 해당 코너의 충분한 대조 근거를 확보하지 못함. 기존 판정은 보존하며 이번에는 확정하지 않음."
+    },
+    {
+      "id": "2024-03-0010",
+      "date": "2023-02-02",
+      "program": "주진우 라이브",
+      "url": "https://www.youtube.com/watch?v=RBp5wTbZmwg",
+      "title": "[주진우라이브] \"관저에 천공 다녀갔다, 카니발 두 대... 구체적 진술 있어\" + 김건희 여사가 사실상 부통령? -김종대 전 의원, 임상훈 인문결연구소장ㅣKBS 230202 방송 - YouTube",
+      "previous": "원본 후보",
+      "review": "재검증 보류",
+      "reason": "기존 링크 및 의결서 기록 검토 대상. 직접 재생·전문 또는 해당 코너의 충분한 대조 근거를 확보하지 못함. 기존 판정은 보존하며 이번에는 확정하지 않음."
+    },
+    {
+      "id": "2024-05-0018",
+      "date": "2023-10-24",
+      "program": "신장식의 뉴스하이킥",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-06-0023",
+      "date": "2022-09-22",
+      "program": "OBS 뉴스 O",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-06-0024",
+      "date": "2022-09-22",
+      "program": "JTBC 뉴스룸",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-07-0030",
+      "date": "2023-03-01",
+      "program": "주진우 라이브",
+      "url": "https://www.youtube.com/watch?v=heNYirB1PNw",
+      "title": "[주진우라이브] \"장예찬, '독재자 박정희, 독재자의 딸 박근혜, 영남 꼴통' 표현 해명하라!\" -이준석 전 국민의힘 대표ㅣKBS 230301 방송 - YouTube",
+      "previous": "원본 후보",
+      "review": "재검증 보류",
+      "reason": "기존 링크 및 의결서 기록 검토 대상. 직접 재생·전문 또는 해당 코너의 충분한 대조 근거를 확보하지 못함. 기존 판정은 보존하며 이번에는 확정하지 않음."
+    },
+    {
+      "id": "2024-총선-12-0094",
+      "date": "2024-01-31",
+      "program": "김종배의 시선집중",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-총선-13-0114",
+      "date": "2024-04-02",
+      "program": "뉴스A",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-총선-14-0116",
+      "date": "2024-02-07",
+      "program": "MBC 뉴스데스크 대전",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-09-0038",
+      "date": "2023-10-31",
+      "program": "신장식의 뉴스하이킥",
+      "url": "https://www.youtube.com/watch?v=TlTuwz8w994",
+      "title": "봉지욱, '대장동 수사 무마 허위 보도 의혹'에 답하다 - 봉지욱, [신장식의 뉴스하이킥], MBC 231031 방송 - YouTube",
+      "previous": "원본 후보",
+      "review": "일치",
+      "reason": "MBC 공식 영상 검색 결과 2023-10-31 봉지욱 인터뷰 주제와 의결서 발췌 일치; 별도 제재 보도에서 해당 인터뷰 확인"
+    },
+    {
+      "id": "2024-09-0039",
+      "date": "2023-11-13",
+      "program": "MBC 뉴스데스크",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-09-0040",
+      "date": "2023-03-16",
+      "program": "신장식의 뉴스하이킥",
+      "url": "https://www.youtube.com/watch?v=nL4XyD_zDJQ",
+      "title": "\"일본의 외교적-전략적 승리\"라는 평가 나오는 '尹-기시다' 한일정상회담.. \"앞으로가 더 문제\"  - 장성철&헬마우스 [신장식의 뉴스하이킥], MBC 230316 방송 - YouTube",
+      "previous": "원본 후보",
+      "review": "재검증 보류",
+      "reason": "기존 링크 및 의결서 기록 검토 대상. 직접 재생·전문 또는 해당 코너의 충분한 대조 근거를 확보하지 못함. 기존 판정은 보존하며 이번에는 확정하지 않음."
+    },
+    {
+      "id": "2024-09-0040",
+      "date": "2023-03-16",
+      "program": "신장식의 뉴스하이킥",
+      "url": "https://www.youtube.com/watch?v=Ot4XqtTJ3Uw",
+      "title": "\"독도는 괜찮을까요?\" 한일정상회담 본 '석사' 오윤혜의 심각한 걱정 - YOUTUBE ONLY [신장식의 뉴스 하이킥], MBC 230316 방송 - YouTube",
+      "previous": "원본 후보",
+      "review": "재검증 보류",
+      "reason": "기존 링크 및 의결서 기록 검토 대상. 직접 재생·전문 또는 해당 코너의 충분한 대조 근거를 확보하지 못함. 기존 판정은 보존하며 이번에는 확정하지 않음."
+    },
+    {
+      "id": "2024-09-0040",
+      "date": "2023-03-17",
+      "program": "신장식의 뉴스하이킥",
+      "url": "https://www.youtube.com/watch?v=Ov5K-y2jiAs",
+      "title": "탁현민 \"尹 '욱일기 경례'보다 더 볼썽사나웠던 건..\" 그가 지적한 '의전팀 100% 실수'는? - 탁현민 [신장식의 뉴스하이킥], MBC 230317 방송 - YouTube",
+      "previous": "원본 후보",
+      "review": "재검증 보류",
+      "reason": "기존 링크 및 의결서 기록 검토 대상. 직접 재생·전문 또는 해당 코너의 충분한 대조 근거를 확보하지 못함. 기존 판정은 보존하며 이번에는 확정하지 않음."
+    },
+    {
+      "id": "2024-09-0041",
+      "date": "2024-01-12",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2024/nwdesk/article/6562003_36515.html",
+      "title": "법원 \"MBC 바이든 쪽팔려서 어떻게 하냐 정정보도해야\"",
+      "previous": "원본 영상 확보",
+      "review": "일치",
+      "reason": "의결서 발췌의 정정보도 판결 관련 두 보도 제목 및 MBC 공식 방송일 일치"
+    },
+    {
+      "id": "2024-09-0041",
+      "date": "2024-01-12",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2024/nwdesk/article/6562004_36515.html",
+      "title": "실제 발언 모르는데도 \"정정하라\"?‥\"이례적 판결\" 지적",
+      "previous": "원본 영상 확보",
+      "review": "일치",
+      "reason": "의결서 발췌의 정정보도 판결 관련 두 보도 제목 및 MBC 공식 방송일 일치"
+    },
+    {
+      "id": "2024-09-0042",
+      "date": "2024-01-12",
+      "program": "이브닝 뉴스",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-09-0042",
+      "date": "2024-01-12",
+      "program": "뉴스나이트",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-10-0049",
+      "date": "2024-01-16",
+      "program": "김종배의 시선집중",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-10-0051",
+      "date": "2024-02-16",
+      "program": "뉴스N이슈 2부",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-10-0052",
+      "date": "2023-11-23",
+      "program": "뉴스Q",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-10-0052",
+      "date": "2023-11-24",
+      "program": "뉴스Q",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-10-0052",
+      "date": "2024-02-20",
+      "program": "뉴스Q",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-14-0065",
+      "date": "2023-03-30",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2023/nwdesk/article/6469265_36199.html",
+      "title": "창사 이래 최대 위기 맞은 KT, '낙하산 방지' 정관까지 손보나",
+      "previous": "원본 영상 확보",
+      "review": "일치",
+      "reason": "2024-14차 의결서 6쪽의 KT 정관 보도와 공식 MBC 보도 일치"
+    },
+    {
+      "id": "2024-15-0069",
+      "date": "2023-04-04",
+      "program": "최경영의 최강시사",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-25-0123",
+      "date": "2023-05-15",
+      "program": "주진우 라이브",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-31-0230",
+      "date": "2024-09-11",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2024/nwdesk/article/6636013_36515.html",
+      "title": "감사원, 방문진 국민감사 결과 발표‥방문진 \"위법 감사 자인한 꼴\"",
+      "previous": "원본 영상 확보",
+      "review": "일치",
+      "reason": "의결서 발췌의 방문진 감사 결과 보도와 공식 MBC 보도 제목 및 날짜 일치"
+    },
+    {
+      "id": "2024-32-0251",
+      "date": "2023-06-07",
+      "program": "KBS 뉴스 9",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-32-0251",
+      "date": "2023-06-08",
+      "program": "KBS 뉴스 9",
+      "url": "https://www.youtube.com/watch?v=iDSI6Cqnrh8",
+      "title": "[풀영상] 뉴스9 : 김의철 KBS 사장 \"수신료 분리징수 철회하면 사퇴하겠다\" – 2023년 6월 8일(목) / KBS - YouTube",
+      "previous": "원본 후보",
+      "review": "재검증 보류",
+      "reason": "기존 링크 및 의결서 기록 검토 대상. 직접 재생·전문 또는 해당 코너의 충분한 대조 근거를 확보하지 못함. 기존 판정은 보존하며 이번에는 확정하지 않음."
+    },
+    {
+      "id": "2024-32-0251",
+      "date": "2023-06-13",
+      "program": "KBS 뉴스 9",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-32-0251",
+      "date": "2023-06-21",
+      "program": "KBS 뉴스 9",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-32-0251",
+      "date": "2023-06-23",
+      "program": "KBS 뉴스 9",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-32-0251",
+      "date": "2023-06-26",
+      "program": "KBS 뉴스 9",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-32-0251",
+      "date": "2023-07-03",
+      "program": "KBS 뉴스 9",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-32-0251",
+      "date": "2023-07-04",
+      "program": "KBS 뉴스 9",
+      "url": "https://www.youtube.com/watch?v=m3KDUu9xOEU",
+      "title": "[풀영상] 뉴스9 : 서울 등 중부 호우주의보…27개 하천출입 전면통제 - 2023년 7월 4일(화) / KBS - YouTube",
+      "previous": "원본 후보",
+      "review": "재검증 보류",
+      "reason": "기존 링크 및 의결서 기록 검토 대상. 직접 재생·전문 또는 해당 코너의 충분한 대조 근거를 확보하지 못함. 기존 판정은 보존하며 이번에는 확정하지 않음."
+    },
+    {
+      "id": "2024-32-0251",
+      "date": "2023-07-05",
+      "program": "KBS 뉴스 9",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-32-0251",
+      "date": "2023-07-06",
+      "program": "KBS 뉴스 9",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-32-0251",
+      "date": "2023-07-11",
+      "program": "KBS 뉴스 9",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-32-0251",
+      "date": "2023-07-12",
+      "program": "KBS 뉴스 9",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-32-0252",
+      "date": "2023-06-19",
+      "program": "KBS 뉴스 7 경남",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-32-0253",
+      "date": "2023-06-19",
+      "program": "KBS 뉴스 7 경남",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-34-0325",
+      "date": "2023-07-27",
+      "program": "신장식의 뉴스하이킥",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-34-0325",
+      "date": "2023-08-18",
+      "program": "신장식의 뉴스하이킥",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-34-0325",
+      "date": "2023-08-23",
+      "program": "신장식의 뉴스하이킥",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-34-0325",
+      "date": "2023-10-10",
+      "program": "신장식의 뉴스하이킥",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-34-0325",
+      "date": "2023-10-27",
+      "program": "신장식의 뉴스하이킥",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-34-0325",
+      "date": "2023-12-05",
+      "program": "신장식의 뉴스하이킥",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-35-0352",
+      "date": "2023-10-24",
+      "program": "김현정의 뉴스쇼",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-35-0352",
+      "date": "2023-11-29",
+      "program": "김현정의 뉴스쇼",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-36-0384",
+      "date": "2023-08-14",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2023/nwdesk/article/6514452_36199.html",
+      "title": "MBC, '가장 신뢰하는 언론매체' 1위",
+      "previous": "원본 영상 확보",
+      "review": "일치",
+      "reason": "의결서 발췌의 날짜별 신뢰도 조사·일회용품 정책·의사 증원·뉴스 선호도 보도와 공식 MBC 보도 대조"
+    },
+    {
+      "id": "2024-36-0384",
+      "date": "2023-09-22",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2023/nwdesk/article/6527661_36199.html",
+      "title": "가장 신뢰하는 언론매체 1위 'MBC'",
+      "previous": "원본 영상 확보",
+      "review": "일치",
+      "reason": "의결서 발췌의 날짜별 신뢰도 조사·일회용품 정책·의사 증원·뉴스 선호도 보도와 공식 MBC 보도 대조"
+    },
+    {
+      "id": "2024-36-0384",
+      "date": "2023-10-26",
+      "program": "MBC 뉴스데스크",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-36-0384",
+      "date": "2023-11-07",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2023/nwdesk/article/6541195_36199.html",
+      "title": "\"묵묵히 실천해온 시민들 혼란\"‥오락가락 일회용품 정책",
+      "previous": "원본 영상 확보",
+      "review": "일치",
+      "reason": "의결서 발췌의 날짜별 신뢰도 조사·일회용품 정책·의사 증원·뉴스 선호도 보도와 공식 MBC 보도 대조"
+    },
+    {
+      "id": "2024-36-0384",
+      "date": "2023-11-07",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2023/nwdesk/article/6541194_36199.html",
+      "title": "매장 내 종이컵 사용 다시 가능해진다‥플라스틱 빨대도 단속 계속 유예",
+      "previous": "원본 영상 확보",
+      "review": "재검증 보류",
+      "reason": "기존 링크 및 의결서 기록 검토 대상. 직접 재생·전문 또는 해당 코너의 충분한 대조 근거를 확보하지 못함. 기존 판정은 보존하며 이번에는 확정하지 않음."
+    },
+    {
+      "id": "2024-36-0384",
+      "date": "2023-12-17",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2023/nwdesk/article/6553962_36199.html",
+      "title": "의사들 '반대 총궐기' 나섰지만‥\"국민 89% 찬성\"",
+      "previous": "원본 영상 확보",
+      "review": "일치",
+      "reason": "의결서 발췌의 날짜별 신뢰도 조사·일회용품 정책·의사 증원·뉴스 선호도 보도와 공식 MBC 보도 대조"
+    },
+    {
+      "id": "2024-36-0384",
+      "date": "2023-12-25",
+      "program": "MBC 뉴스데스크",
+      "url": "https://imnews.imbc.com/replay/2023/nwdesk/article/6556402_36199.html",
+      "title": "MBC, 4분기 가장 즐겨보는 뉴스채널 1위‥2, 3위는 KBS, YTN",
+      "previous": "원본 영상 확보",
+      "review": "일치",
+      "reason": "의결서 발췌의 날짜별 신뢰도 조사·일회용품 정책·의사 증원·뉴스 선호도 보도와 공식 MBC 보도 대조"
+    },
+    {
+      "id": "2024-36-0385",
+      "date": "2023-08-11",
+      "program": "MBC 뉴스투데이 2부",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-36-0386",
+      "date": "2023-07-24",
+      "program": "주진우 라이브",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-36-0386",
+      "date": "2023-07-31",
+      "program": "주진우 라이브",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-36-0386",
+      "date": "2023-08-18",
+      "program": "주진우 라이브",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-36-0386",
+      "date": "2023-08-22",
+      "program": "주진우 라이브",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-36-0386",
+      "date": "2023-08-31",
+      "program": "주진우 라이브",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-36-0386",
+      "date": "2023-09-29",
+      "program": "주진우 라이브",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-36-0386",
+      "date": "2023-10-10",
+      "program": "주진우 라이브",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-36-0386",
+      "date": "2023-11-02",
+      "program": "주진우 라이브",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-36-0387",
+      "date": "2023-08-03",
+      "program": "김종배의 시선집중",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-36-0387",
+      "date": "2023-08-08",
+      "program": "김종배의 시선집중",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-36-0387",
+      "date": "2023-08-24",
+      "program": "김종배의 시선집중",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-36-0387",
+      "date": "2023-08-25",
+      "program": "김종배의 시선집중",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-36-0387",
+      "date": "2023-08-28",
+      "program": "김종배의 시선집중",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-36-0387",
+      "date": "2023-08-31",
+      "program": "김종배의 시선집중",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-36-0387",
+      "date": "2023-09-04",
+      "program": "김종배의 시선집중",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-36-0387",
+      "date": "2023-09-12",
+      "program": "김종배의 시선집중",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-36-0387",
+      "date": "2023-10-17",
+      "program": "김종배의 시선집중",
+      "url": "https://www.youtube.com/watch?v=Onk3__IunFc",
+      "title": "[시선집중] 강서보궐 결과·여론조사 자세히 보니.. 거센 민심! - 이상일 케이스탯컨설팅 소장, 이택수 리얼미터 대표, MBC 231017 방송 - YouTube",
+      "previous": "원본 후보",
+      "review": "재검증 보류",
+      "reason": "기존 링크 및 의결서 기록 검토 대상. 직접 재생·전문 또는 해당 코너의 충분한 대조 근거를 확보하지 못함. 기존 판정은 보존하며 이번에는 확정하지 않음."
+    },
+    {
+      "id": "2024-36-0387",
+      "date": "2023-10-31",
+      "program": "김종배의 시선집중",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-36-0387",
+      "date": "2023-11-03",
+      "program": "김종배의 시선집중",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-36-0387",
+      "date": "2023-11-15",
+      "program": "김종배의 시선집중",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-36-0387",
+      "date": "2023-11-17",
+      "program": "김종배의 시선집중",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-36-0387",
+      "date": "2023-11-20",
+      "program": "김종배의 시선집중",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-36-0387",
+      "date": "2023-12-01",
+      "program": "김종배의 시선집중",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-36-0387",
+      "date": "2023-12-11",
+      "program": "김종배의 시선집중",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-36-0388",
+      "date": "2023-08-30",
+      "program": "박재홍의 한판승부",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-36-0388",
+      "date": "2023-08-31",
+      "program": "박재홍의 한판승부",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-36-0388",
+      "date": "2023-09-01",
+      "program": "박재홍의 한판승부",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-36-0388",
+      "date": "2023-09-08",
+      "program": "박재홍의 한판승부",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-36-0388",
+      "date": "2023-11-14",
+      "program": "박재홍의 한판승부",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-36-0389",
+      "date": "2023-08-01",
+      "program": "뉴스킹 박지훈입니다",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-36-0389",
+      "date": "2023-08-21",
+      "program": "뉴스킹 박지훈입니다",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-36-0389",
+      "date": "2023-09-27",
+      "program": "뉴스킹 박지훈입니다",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-36-0389",
+      "date": "2023-10-05",
+      "program": "뉴스킹 박지훈입니다",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-36-0389",
+      "date": "2023-11-21",
+      "program": "뉴스킹 박지훈입니다",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-36-0389",
+      "date": "2023-11-22",
+      "program": "뉴스킹 박지훈입니다",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-36-0389",
+      "date": "2023-12-11",
+      "program": "뉴스킹 박지훈입니다",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-36-0389",
+      "date": "2023-12-14",
+      "program": "뉴스킹 박지훈입니다",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-36-0389",
+      "date": "2023-12-18",
+      "program": "뉴스킹 박지훈입니다",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    },
+    {
+      "id": "2024-36-0389",
+      "date": "2023-12-20",
+      "program": "뉴스킹 박지훈입니다",
+      "url": "",
+      "title": "",
+      "previous": "미확보",
+      "review": "미확보",
+      "reason": "기존 URL 없음; 신규 연결 근거 미확보"
+    }
+  ]
+}
