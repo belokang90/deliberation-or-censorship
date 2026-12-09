@@ -1,0 +1,820 @@
+{
+  "scope": "페이지 발췌 양 끝 140자 원문 텍스트 포함 여부 대조. 안건별 발언 경계 판정과 별도.",
+  "sources": [
+    {
+      "name": "(230911) 제19차(정기) 발언내용(공개).pdf",
+      "source": "(230911) 제19차(정기) 발언내용(공개) (방심위 전체회의 발언 기록).pdf",
+      "length": 34350
+    },
+    {
+      "name": "(230925) 제20차(정기) 발언내용(공개).pdf",
+      "source": "(230925) 제20차(정기) 발언내용(공개) (방심위 전체회의 발언 기록).pdf",
+      "length": 49767
+    },
+    {
+      "name": "(231016) 제21차(정기) 발언내용(공개).pdf",
+      "source": "(231016) 제21차(정기) 발언내용(공개) (방심위 전체회의 발언 기록).pdf",
+      "length": 64246
+    },
+    {
+      "name": "(231030) 제22차(정기) 발언내용(공개).pdf",
+      "source": "(231030) 제22차(정기) 발언내용(공개) (방심위 전체회의 발언 기록).pdf",
+      "length": 29967
+    },
+    {
+      "name": "(231113) 제23차(정기) 발언내용(공개).pdf",
+      "source": "(231113) 제23차(정기) 발언내용(공개) (방심위 전체회의 발언 기록).pdf",
+      "length": 61346
+    },
+    {
+      "name": "(240122) 제3차(정기) 발언내용(공개).pdf",
+      "source": "(240122) 제3차(정기) 발언내용(공개) (방심위 전체회의 발언 기록).pdf",
+      "length": 12637
+    }
+  ],
+  "rows": [
+    {
+      "id": "2023-19-0116",
+      "file": "(230911) 제19차(정기) 발언내용(공개).pdf",
+      "page": 2,
+      "firstAnchor": true,
+      "lastAnchor": true,
+      "otherNumbers": [],
+      "targetMention": false,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-19-0116",
+      "file": "(230911) 제19차(정기) 발언내용(공개).pdf",
+      "page": 8,
+      "firstAnchor": false,
+      "lastAnchor": false,
+      "otherNumbers": [
+        117
+      ],
+      "targetMention": true,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-19-0116",
+      "file": "(230911) 제19차(정기) 발언내용(공개).pdf",
+      "page": 9,
+      "firstAnchor": true,
+      "lastAnchor": true,
+      "otherNumbers": [
+        117
+      ],
+      "targetMention": false,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-19-0116",
+      "file": "(230911) 제19차(정기) 발언내용(공개).pdf",
+      "page": 10,
+      "firstAnchor": true,
+      "lastAnchor": true,
+      "otherNumbers": [
+        118
+      ],
+      "targetMention": false,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-19-0117",
+      "file": "(230911) 제19차(정기) 발언내용(공개).pdf",
+      "page": 8,
+      "firstAnchor": false,
+      "lastAnchor": false,
+      "otherNumbers": [
+        116
+      ],
+      "targetMention": true,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-19-0117",
+      "file": "(230911) 제19차(정기) 발언내용(공개).pdf",
+      "page": 9,
+      "firstAnchor": true,
+      "lastAnchor": false,
+      "otherNumbers": [],
+      "targetMention": true,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-19-0117",
+      "file": "(230911) 제19차(정기) 발언내용(공개).pdf",
+      "page": 10,
+      "firstAnchor": true,
+      "lastAnchor": true,
+      "otherNumbers": [
+        118
+      ],
+      "targetMention": false,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-19-0120",
+      "file": "(230911) 제19차(정기) 발언내용(공개).pdf",
+      "page": 14,
+      "firstAnchor": true,
+      "lastAnchor": false,
+      "otherNumbers": [],
+      "targetMention": true,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-19-0120",
+      "file": "(230911) 제19차(정기) 발언내용(공개).pdf",
+      "page": 15,
+      "firstAnchor": true,
+      "lastAnchor": true,
+      "otherNumbers": [
+        121
+      ],
+      "targetMention": false,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-19-0121",
+      "file": "(230911) 제19차(정기) 발언내용(공개).pdf",
+      "page": 15,
+      "firstAnchor": true,
+      "lastAnchor": false,
+      "otherNumbers": [],
+      "targetMention": true,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-19-0121",
+      "file": "(230911) 제19차(정기) 발언내용(공개).pdf",
+      "page": 16,
+      "firstAnchor": true,
+      "lastAnchor": true,
+      "otherNumbers": [],
+      "targetMention": false,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-19-0121",
+      "file": "(230911) 제19차(정기) 발언내용(공개).pdf",
+      "page": 17,
+      "firstAnchor": true,
+      "lastAnchor": true,
+      "otherNumbers": [
+        122,
+        123
+      ],
+      "targetMention": false,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-20-0134",
+      "file": "(230925) 제20차(정기) 발언내용(공개).pdf",
+      "page": 16,
+      "firstAnchor": true,
+      "lastAnchor": false,
+      "otherNumbers": [],
+      "targetMention": true,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-20-0134",
+      "file": "(230925) 제20차(정기) 발언내용(공개).pdf",
+      "page": 17,
+      "firstAnchor": true,
+      "lastAnchor": true,
+      "otherNumbers": [],
+      "targetMention": false,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-20-0134",
+      "file": "(230925) 제20차(정기) 발언내용(공개).pdf",
+      "page": 18,
+      "firstAnchor": true,
+      "lastAnchor": true,
+      "otherNumbers": [],
+      "targetMention": false,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-20-0134",
+      "file": "(230925) 제20차(정기) 발언내용(공개).pdf",
+      "page": 19,
+      "firstAnchor": true,
+      "lastAnchor": true,
+      "otherNumbers": [],
+      "targetMention": false,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-21-0151",
+      "file": "(231016) 제21차(정기) 발언내용(공개).pdf",
+      "page": 51,
+      "firstAnchor": true,
+      "lastAnchor": false,
+      "otherNumbers": [],
+      "targetMention": true,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-21-0151",
+      "file": "(231016) 제21차(정기) 발언내용(공개).pdf",
+      "page": 52,
+      "firstAnchor": true,
+      "lastAnchor": true,
+      "otherNumbers": [
+        152
+      ],
+      "targetMention": false,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-21-0149",
+      "file": "(231016) 제21차(정기) 발언내용(공개).pdf",
+      "page": 49,
+      "firstAnchor": true,
+      "lastAnchor": false,
+      "otherNumbers": [],
+      "targetMention": true,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-21-0149",
+      "file": "(231016) 제21차(정기) 발언내용(공개).pdf",
+      "page": 50,
+      "firstAnchor": true,
+      "lastAnchor": true,
+      "otherNumbers": [
+        150
+      ],
+      "targetMention": false,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-21-0143",
+      "file": "(231016) 제21차(정기) 발언내용(공개).pdf",
+      "page": 38,
+      "firstAnchor": true,
+      "lastAnchor": false,
+      "otherNumbers": [
+        144
+      ],
+      "targetMention": false,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-21-0144",
+      "file": "(231016) 제21차(정기) 발언내용(공개).pdf",
+      "page": 38,
+      "firstAnchor": true,
+      "lastAnchor": false,
+      "otherNumbers": [],
+      "targetMention": true,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-21-0144",
+      "file": "(231016) 제21차(정기) 발언내용(공개).pdf",
+      "page": 39,
+      "firstAnchor": true,
+      "lastAnchor": false,
+      "otherNumbers": [
+        145,
+        146
+      ],
+      "targetMention": false,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-21-0145",
+      "file": "(231016) 제21차(정기) 발언내용(공개).pdf",
+      "page": 39,
+      "firstAnchor": true,
+      "lastAnchor": false,
+      "otherNumbers": [
+        146
+      ],
+      "targetMention": true,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-21-0146",
+      "file": "(231016) 제21차(정기) 발언내용(공개).pdf",
+      "page": 39,
+      "firstAnchor": true,
+      "lastAnchor": false,
+      "otherNumbers": [
+        145
+      ],
+      "targetMention": true,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-21-0146",
+      "file": "(231016) 제21차(정기) 발언내용(공개).pdf",
+      "page": 40,
+      "firstAnchor": true,
+      "lastAnchor": false,
+      "otherNumbers": [
+        154,
+        155
+      ],
+      "targetMention": false,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-21-0150",
+      "file": "(231016) 제21차(정기) 발언내용(공개).pdf",
+      "page": 50,
+      "firstAnchor": true,
+      "lastAnchor": false,
+      "otherNumbers": [],
+      "targetMention": true,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-21-0150",
+      "file": "(231016) 제21차(정기) 발언내용(공개).pdf",
+      "page": 51,
+      "firstAnchor": true,
+      "lastAnchor": true,
+      "otherNumbers": [
+        151
+      ],
+      "targetMention": false,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-21-0152",
+      "file": "(231016) 제21차(정기) 발언내용(공개).pdf",
+      "page": 52,
+      "firstAnchor": false,
+      "lastAnchor": false,
+      "otherNumbers": [],
+      "targetMention": true,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-21-0152",
+      "file": "(231016) 제21차(정기) 발언내용(공개).pdf",
+      "page": 53,
+      "firstAnchor": true,
+      "lastAnchor": true,
+      "otherNumbers": [],
+      "targetMention": false,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-21-0152",
+      "file": "(231016) 제21차(정기) 발언내용(공개).pdf",
+      "page": 54,
+      "firstAnchor": true,
+      "lastAnchor": true,
+      "otherNumbers": [
+        153
+      ],
+      "targetMention": false,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-21-0154",
+      "file": "(231016) 제21차(정기) 발언내용(공개).pdf",
+      "page": 37,
+      "firstAnchor": true,
+      "lastAnchor": true,
+      "otherNumbers": [
+        143,
+        144,
+        145,
+        146,
+        155
+      ],
+      "targetMention": true,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-21-0154",
+      "file": "(231016) 제21차(정기) 발언내용(공개).pdf",
+      "page": 40,
+      "firstAnchor": true,
+      "lastAnchor": false,
+      "otherNumbers": [
+        155
+      ],
+      "targetMention": true,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-21-0155",
+      "file": "(231016) 제21차(정기) 발언내용(공개).pdf",
+      "page": 40,
+      "firstAnchor": true,
+      "lastAnchor": false,
+      "otherNumbers": [
+        154
+      ],
+      "targetMention": true,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-21-0155",
+      "file": "(231016) 제21차(정기) 발언내용(공개).pdf",
+      "page": 41,
+      "firstAnchor": true,
+      "lastAnchor": false,
+      "otherNumbers": [
+        147
+      ],
+      "targetMention": false,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-22-0166",
+      "file": "(231030) 제22차(정기) 발언내용(공개).pdf",
+      "page": 11,
+      "firstAnchor": true,
+      "lastAnchor": true,
+      "otherNumbers": [],
+      "targetMention": true,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-22-0168",
+      "file": "(231030) 제22차(정기) 발언내용(공개).pdf",
+      "page": 16,
+      "firstAnchor": true,
+      "lastAnchor": false,
+      "otherNumbers": [
+        169
+      ],
+      "targetMention": true,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-22-0168",
+      "file": "(231030) 제22차(정기) 발언내용(공개).pdf",
+      "page": 17,
+      "firstAnchor": true,
+      "lastAnchor": false,
+      "otherNumbers": [
+        169
+      ],
+      "targetMention": true,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-22-0168",
+      "file": "(231030) 제22차(정기) 발언내용(공개).pdf",
+      "page": 18,
+      "firstAnchor": true,
+      "lastAnchor": false,
+      "otherNumbers": [],
+      "targetMention": false,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-22-0168",
+      "file": "(231030) 제22차(정기) 발언내용(공개).pdf",
+      "page": 19,
+      "firstAnchor": true,
+      "lastAnchor": false,
+      "otherNumbers": [
+        169
+      ],
+      "targetMention": true,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-22-0169",
+      "file": "(231030) 제22차(정기) 발언내용(공개).pdf",
+      "page": 16,
+      "firstAnchor": true,
+      "lastAnchor": false,
+      "otherNumbers": [
+        168
+      ],
+      "targetMention": true,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-22-0169",
+      "file": "(231030) 제22차(정기) 발언내용(공개).pdf",
+      "page": 17,
+      "firstAnchor": true,
+      "lastAnchor": false,
+      "otherNumbers": [
+        168
+      ],
+      "targetMention": true,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-22-0169",
+      "file": "(231030) 제22차(정기) 발언내용(공개).pdf",
+      "page": 18,
+      "firstAnchor": true,
+      "lastAnchor": false,
+      "otherNumbers": [],
+      "targetMention": false,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-22-0169",
+      "file": "(231030) 제22차(정기) 발언내용(공개).pdf",
+      "page": 19,
+      "firstAnchor": true,
+      "lastAnchor": false,
+      "otherNumbers": [
+        168
+      ],
+      "targetMention": true,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-23-0181",
+      "file": "(231113) 제23차(정기) 발언내용(공개).pdf",
+      "page": 15,
+      "firstAnchor": true,
+      "lastAnchor": true,
+      "otherNumbers": [],
+      "targetMention": true,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-23-0181",
+      "file": "(231113) 제23차(정기) 발언내용(공개).pdf",
+      "page": 18,
+      "firstAnchor": true,
+      "lastAnchor": false,
+      "otherNumbers": [],
+      "targetMention": false,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-23-0181",
+      "file": "(231113) 제23차(정기) 발언내용(공개).pdf",
+      "page": 19,
+      "firstAnchor": true,
+      "lastAnchor": false,
+      "otherNumbers": [],
+      "targetMention": false,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-23-0181",
+      "file": "(231113) 제23차(정기) 발언내용(공개).pdf",
+      "page": 16,
+      "firstAnchor": true,
+      "lastAnchor": false,
+      "otherNumbers": [
+        182,
+        183
+      ],
+      "targetMention": true,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-23-0182",
+      "file": "(231113) 제23차(정기) 발언내용(공개).pdf",
+      "page": 19,
+      "firstAnchor": true,
+      "lastAnchor": false,
+      "otherNumbers": [],
+      "targetMention": false,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-23-0182",
+      "file": "(231113) 제23차(정기) 발언내용(공개).pdf",
+      "page": 20,
+      "firstAnchor": true,
+      "lastAnchor": false,
+      "otherNumbers": [],
+      "targetMention": false,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-23-0182",
+      "file": "(231113) 제23차(정기) 발언내용(공개).pdf",
+      "page": 21,
+      "firstAnchor": true,
+      "lastAnchor": false,
+      "otherNumbers": [],
+      "targetMention": false,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-23-0182",
+      "file": "(231113) 제23차(정기) 발언내용(공개).pdf",
+      "page": 16,
+      "firstAnchor": true,
+      "lastAnchor": false,
+      "otherNumbers": [
+        181,
+        183
+      ],
+      "targetMention": true,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-23-0183",
+      "file": "(231113) 제23차(정기) 발언내용(공개).pdf",
+      "page": 19,
+      "firstAnchor": true,
+      "lastAnchor": false,
+      "otherNumbers": [],
+      "targetMention": false,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-23-0183",
+      "file": "(231113) 제23차(정기) 발언내용(공개).pdf",
+      "page": 20,
+      "firstAnchor": true,
+      "lastAnchor": false,
+      "otherNumbers": [],
+      "targetMention": false,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-23-0183",
+      "file": "(231113) 제23차(정기) 발언내용(공개).pdf",
+      "page": 21,
+      "firstAnchor": true,
+      "lastAnchor": false,
+      "otherNumbers": [],
+      "targetMention": false,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-23-0183",
+      "file": "(231113) 제23차(정기) 발언내용(공개).pdf",
+      "page": 16,
+      "firstAnchor": true,
+      "lastAnchor": false,
+      "otherNumbers": [
+        181,
+        182
+      ],
+      "targetMention": true,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-23-0187",
+      "file": "(231113) 제23차(정기) 발언내용(공개).pdf",
+      "page": 22,
+      "firstAnchor": true,
+      "lastAnchor": true,
+      "otherNumbers": [],
+      "targetMention": true,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-23-0187",
+      "file": "(231113) 제23차(정기) 발언내용(공개).pdf",
+      "page": 23,
+      "firstAnchor": true,
+      "lastAnchor": false,
+      "otherNumbers": [
+        188,
+        189
+      ],
+      "targetMention": true,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-23-0188",
+      "file": "(231113) 제23차(정기) 발언내용(공개).pdf",
+      "page": 23,
+      "firstAnchor": true,
+      "lastAnchor": false,
+      "otherNumbers": [
+        187,
+        189
+      ],
+      "targetMention": true,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-23-0189",
+      "file": "(231113) 제23차(정기) 발언내용(공개).pdf",
+      "page": 23,
+      "firstAnchor": true,
+      "lastAnchor": false,
+      "otherNumbers": [
+        187,
+        188
+      ],
+      "targetMention": true,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-23-0184",
+      "file": "(231113) 제23차(정기) 발언내용(공개).pdf",
+      "page": 30,
+      "firstAnchor": false,
+      "lastAnchor": false,
+      "otherNumbers": [],
+      "targetMention": true,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-23-0184",
+      "file": "(231113) 제23차(정기) 발언내용(공개).pdf",
+      "page": 31,
+      "firstAnchor": true,
+      "lastAnchor": false,
+      "otherNumbers": [],
+      "targetMention": false,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-23-0184",
+      "file": "(231113) 제23차(정기) 발언내용(공개).pdf",
+      "page": 32,
+      "firstAnchor": true,
+      "lastAnchor": false,
+      "otherNumbers": [
+        185
+      ],
+      "targetMention": false,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-23-0185",
+      "file": "(231113) 제23차(정기) 발언내용(공개).pdf",
+      "page": 32,
+      "firstAnchor": true,
+      "lastAnchor": false,
+      "otherNumbers": [],
+      "targetMention": true,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-23-0185",
+      "file": "(231113) 제23차(정기) 발언내용(공개).pdf",
+      "page": 33,
+      "firstAnchor": true,
+      "lastAnchor": false,
+      "otherNumbers": [],
+      "targetMention": false,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2023-23-0185",
+      "file": "(231113) 제23차(정기) 발언내용(공개).pdf",
+      "page": 34,
+      "firstAnchor": true,
+      "lastAnchor": false,
+      "otherNumbers": [
+        186
+      ],
+      "targetMention": false,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2024-03-0010",
+      "file": "(240122) 제3차(정기) 발언내용(공개).pdf",
+      "page": 5,
+      "firstAnchor": true,
+      "lastAnchor": true,
+      "otherNumbers": [],
+      "targetMention": true,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2024-03-0010",
+      "file": "(240122) 제3차(정기) 발언내용(공개).pdf",
+      "page": 5,
+      "firstAnchor": true,
+      "lastAnchor": false,
+      "otherNumbers": [],
+      "targetMention": true,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2024-03-0010",
+      "file": "(240122) 제3차(정기) 발언내용(공개).pdf",
+      "page": 6,
+      "firstAnchor": true,
+      "lastAnchor": false,
+      "otherNumbers": [],
+      "targetMention": false,
+      "sourceContainsTarget": true
+    },
+    {
+      "id": "2024-03-0010",
+      "file": "(240122) 제3차(정기) 발언내용(공개).pdf",
+      "page": 7,
+      "firstAnchor": true,
+      "lastAnchor": false,
+      "otherNumbers": [
+        11
+      ],
+      "targetMention": false,
+      "sourceContainsTarget": true
+    }
+  ]
+}
