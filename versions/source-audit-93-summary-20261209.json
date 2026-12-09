@@ -1,0 +1,217 @@
+{
+  "date": "2026-12-09",
+  "scope": "93개 안건 원자료 연결 검증. 별도 검증 자료만 작성; 기존 HTML·엑셀·PPT·방송원본 연결 데이터 미수정.",
+  "status": "1차 대조 및 보완 자료 작성, 전체 검증 미완료",
+  "structure": {
+    "cases": 93,
+    "uniqueIds": 93,
+    "decisionPresent": 39,
+    "decisionHeaderMatch": 29,
+    "decisionHeaderMismatch": 1,
+    "decisionExcerptOnly": 9,
+    "decisionNo": 54,
+    "decisionNoncontiguous": 0,
+    "meetingPresent": 41,
+    "pageHitsPresent": 47,
+    "meetingOrHits": 81,
+    "otherNumbers": 19,
+    "voteRecorded": 93,
+    "courtNumber": 28,
+    "courtUnknown": 2,
+    "courtMismatch": 0
+  },
+  "original_comparison": {
+    "meeting_documents": 20,
+    "meeting_associations": 52,
+    "election_decisions": 30,
+    "exact_decision_header": 29,
+    "source_header_variant": 1,
+    "page_hit_associations": 116,
+    "both_anchors_match": 37,
+    "unresolved_anchors": 79
+  },
+  "corrections": {
+    "wrong_neighbor_agenda": [
+      "2023-23-0182",
+      "2023-23-0183",
+      "2024-총선-03-0013"
+    ],
+    "source_header_variant": {
+      "registry": "2024-총선-05-0038",
+      "source": "2024-05-0038"
+    },
+    "joint_groups": [
+      [
+        "2024-32-0251",
+        "2024-32-0252",
+        "2024-32-0253"
+      ],
+      [
+        "2024-36-0384",
+        "2024-36-0385",
+        "2024-36-0386",
+        "2024-36-0387",
+        "2024-36-0388",
+        "2024-36-0389"
+      ]
+    ],
+    "fine_stage_separate": true
+  },
+  "missing_meetings": {
+    "baseline": [
+      {
+        "id": "2024-총선-04-0028",
+        "program": "신장식의 뉴스하이킥",
+        "date": "2024-02-15"
+      },
+      {
+        "id": "2024-총선-08-0059",
+        "program": "뉴스킹 박지훈입니다",
+        "date": "2024-03-14"
+      },
+      {
+        "id": "2024-총선-09-0064",
+        "program": "신장식의 뉴스하이킥",
+        "date": "2024-03-21"
+      },
+      {
+        "id": "2024-총선-09-0063",
+        "program": "MBC 뉴스데스크 대전",
+        "date": "2024-03-28"
+      },
+      {
+        "id": "2024-총선-10-0073",
+        "program": "김종배의 시선집중",
+        "date": "2024-03-28"
+      },
+      {
+        "id": "2024-총선-04-0027",
+        "program": "신장식의 뉴스하이킥",
+        "date": "2024-02-15"
+      },
+      {
+        "id": "2024-총선-08-0056",
+        "program": "MBC 뉴스데스크 울산",
+        "date": "2024-03-14"
+      },
+      {
+        "id": "2024-총선-08-0057",
+        "program": "김종배의 시선집중",
+        "date": "2024-03-14"
+      },
+      {
+        "id": "2024-총선-09-0067",
+        "program": "김혜영의 뉴스공감",
+        "date": "2024-03-21"
+      },
+      {
+        "id": "2024-07-0029",
+        "program": "MBC 뉴스데스크",
+        "date": "2024-03-25"
+      },
+      {
+        "id": "2024-14-0065",
+        "program": "MBC 뉴스데스크",
+        "date": "2024-07-08"
+      },
+      {
+        "id": "2024-15-0069",
+        "program": "최경영의 최강시사",
+        "date": "2024-07-15"
+      }
+    ],
+    "recovered_candidates": [
+      "2024-총선-04-0027",
+      "2024-총선-04-0028",
+      "2024-07-0029",
+      "2024-14-0065",
+      "2024-15-0069"
+    ],
+    "remaining": [
+      {
+        "id": "2024-총선-08-0059",
+        "program": "뉴스킹 박지훈입니다",
+        "date": "2024-03-14"
+      },
+      {
+        "id": "2024-총선-09-0064",
+        "program": "신장식의 뉴스하이킥",
+        "date": "2024-03-21"
+      },
+      {
+        "id": "2024-총선-09-0063",
+        "program": "MBC 뉴스데스크 대전",
+        "date": "2024-03-28"
+      },
+      {
+        "id": "2024-총선-10-0073",
+        "program": "김종배의 시선집중",
+        "date": "2024-03-28"
+      },
+      {
+        "id": "2024-총선-08-0056",
+        "program": "MBC 뉴스데스크 울산",
+        "date": "2024-03-14"
+      },
+      {
+        "id": "2024-총선-08-0057",
+        "program": "김종배의 시선집중",
+        "date": "2024-03-14"
+      },
+      {
+        "id": "2024-총선-09-0067",
+        "program": "김혜영의 뉴스공감",
+        "date": "2024-03-21"
+      }
+    ],
+    "scope_note": "원문 구간 확보 기준이며 페이지/위원별 표결 대조 미완료"
+  },
+  "courts": {
+    "pdfs": 29,
+    "unique_sanction_ids": 28,
+    "case_number_and_cancellation_order_checked": 29,
+    "appeal_same_sanction": "2023-22-0166: 2024구합54829 / 2025누5802",
+    "partially_dismissed": [
+      "2024구합56276",
+      "2024구합56870",
+      "2024구합68354",
+      "2024구합70401",
+      "2024구합71459",
+      "2024구합72544"
+    ],
+    "unknown": [
+      {
+        "id": "2024-총선-05-0038",
+        "program": "박재홍의 한판승부"
+      },
+      {
+        "id": "2024-총선-09-0064",
+        "program": "신장식의 뉴스하이킥"
+      }
+    ]
+  },
+  "limitations": [
+    "PDF 추출 텍스트 기준. 물리적 PDF 페이지와 인쇄 쪽수 대조 미완료.",
+    "상세 의결서 54건의 추가 확보 및 기존 요약 의결서 별도 원문 대조 미완료.",
+    "위원별 발언 및 표결 전수 검증 미완료.",
+    "판결 이유 분류 및 확정 여부 전수 확인 미완료.",
+    "페이지 양 끝 불일치 79개는 추출 차이 가능성으로 오류 단정하지 않음."
+  ],
+  "files": [
+    "versions/source-audit-93-structure-20261209.json",
+    "versions/source-audit-93-original-batch01-20261209.json",
+    "versions/source-audit-93-original-batch02-20261209.json",
+    "versions/source-audit-93-original-batch03-20261209.json",
+    "versions/source-audit-93-original-batch04-20261209.json",
+    "versions/source-audit-pagehits-batch01-20261209.json",
+    "versions/source-audit-pagehits-batch02-20261209.json",
+    "versions/source-audit-court-batch01-20261209.json",
+    "versions/source-audit-court-batch02-20261209.json",
+    "versions/source-audit-court-batch03-20261209.json",
+    "versions/source-audit-court-batch04-20261209.json",
+    "versions/source-audit-court-batch05-20261209.json",
+    "versions/source-audit-meeting-corrections-20261209.json",
+    "versions/source-audit-joint-meeting-corrections-20261209.json",
+    "versions/source-audit-new-meeting-evidence-20261209.json"
+  ]
+}
