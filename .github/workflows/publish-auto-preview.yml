@@ -44,6 +44,10 @@ jobs:
           test -s v87-auto.html
           python -c "from pathlib import Path; from html.parser import HTMLParser; p=type('P',(HTMLParser,),{'handle_endtag':lambda self,tag:self.ends.append(tag) if tag=='script' else None})(); p.ends=[]; s=Path('v87-auto.html').read_text(); p.feed(s); assert len(p.ends)==1, p.ends; Path('/tmp/v87-auto.js').write_text(s.split('<script>',1)[1].rsplit('</script>',1)[0])"
           node --check /tmp/v87-auto.js
+          git show FETCH_HEAD:v88-auto.html > v88-auto.html
+          test -s v88-auto.html
+          python -c "from pathlib import Path; from html.parser import HTMLParser; p=type('P',(HTMLParser,),{'handle_endtag':lambda self,tag:self.ends.append(tag) if tag=='script' else None})(); p.ends=[]; s=Path('v88-auto.html').read_text(); p.feed(s); assert len(p.ends)==1, p.ends; Path('/tmp/v88-auto.js').write_text(s.split('<script>',1)[1].rsplit('</script>',1)[0])"
+          node --check /tmp/v88-auto.js
           # Validate the actual HTML script boundary, not only the extracted JavaScript.
           python -c "from pathlib import Path; from html.parser import HTMLParser; p=type('P',(HTMLParser,),{'handle_endtag':lambda self,tag:self.ends.append(tag) if tag=='script' else None})(); p.ends=[]; p.feed(Path('v86-auto.html').read_text()); assert len(p.ends)==1, p.ends"
           # Keep the presentation's v83 public link current, while retaining its original version.
