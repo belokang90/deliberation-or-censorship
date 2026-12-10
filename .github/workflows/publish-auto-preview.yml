@@ -25,6 +25,10 @@ jobs:
           git fetch --no-tags origin refs/heads/auto
           git show FETCH_HEAD:v79-auto.html > v79-auto.html
           git show FETCH_HEAD:v80-auto.html > v80-auto.html
+          git show FETCH_HEAD:v81-auto.html > v81-auto.html
+          git show FETCH_HEAD:originals/broadcast-images/2023-10-03-mbc-fukushima-captioned.webp > originals/broadcast-images/2023-10-03-mbc-fukushima-captioned.webp
+          test -s v81-auto.html
+          test "$(git hash-object originals/broadcast-images/2023-10-03-mbc-fukushima-captioned.webp)" = "4a60c0a49c8a5b46a698ed3872c362e8e9271649"
           test -s v80-auto.html
           test -s v79-auto.html
           test -s index.html
