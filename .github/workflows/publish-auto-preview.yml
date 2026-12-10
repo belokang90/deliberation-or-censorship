@@ -24,6 +24,8 @@ jobs:
         run: |
           git fetch --no-tags origin refs/heads/auto
           git show FETCH_HEAD:v79-auto.html > v79-auto.html
+          git show FETCH_HEAD:v80-auto.html > v80-auto.html
+          test -s v80-auto.html
           test -s v79-auto.html
           test -s index.html
           test -s versions/v9.html
