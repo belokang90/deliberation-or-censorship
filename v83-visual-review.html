@@ -8,6 +8,10 @@
 const routes=[['home','메인','v10-home'],['experience','심의 체험','v10-experience'],['results','체험 결과','v10-experience'],['records','본편 목차','v10-records'],['sanctions','01 법정제재 현황','v10-sanctions'],['network','02 위원 관계망','v16-network-view'],['complaints','03 민원사주 의혹','v10-complaints'],['courts','04 법원 판결','v10-courts'],['costs','05 소송비용','v10-costs'],['rights','06 위하효과','v10-rights'],['archive','법정제재 목록','v16-archive-view'],['sources','기록보관소','v10-sources'],['methodology','분석 방법','v10-methodology'],['next','후속 취재','v10-next'],['lab','취재 분석실','v10-lab']];
 const norm=s=>String(s||'').replace(/\s+/g,' ').trim();
 const direct=[
+ {"r":["sources","methodology","records"],"p":"방송심의 원본 문서","why":"사용자 직접 수정 지시: 방송심의 원자료 → 방송심의 원본 문서"},
+ {"r":["courts","methodology"],"p":"2026년 9월 18일 국회 제출자료를 인용한 보도에서 취소 사례 30건을 확인했습니다. 각 사례의 판결문과 관련 보도를 찾아 방송일·프로그램명·제재 내용을 대조했습니다.","why":"12월 10일 사용자가 직접 제시한 집계 설명과 일치"},
+ {"r":["sources","methodology"],"p":"기존 데이터가 아닌 원본 의결자료로 분석한 결과입니다. 원본 (의결자료)에 기록된 제재 결과를 집계했으며 재심 결과가 반영된 본편 (웹페이지)의 결과와는 다를 수 있습니다.","why":"12월 10일 사용자가 직접 제시한 원본 분석 설명과 일치"},
+ {"r":["records","sanctions"],"p":"역대 선거 비교","why":"사용자 직접 명칭 변경 지시"},
  {r:['sanctions','records','methodology','lab'],p:'감점 합산',why:'직접 수정 지시: 감점 환산 → 감점 합산'},
  {r:['network','courts'],p:'법원 취소 판결',why:'직접 수정 지시: 개별 취소 근거 확인 → 법원 취소 판결'},
  {r:['network'],p:'위원을 선택하고 원형의 안건을 눌러 실제 의견을 비교합니다.',why:'사용자 직접 제시 문장과 일치'},
