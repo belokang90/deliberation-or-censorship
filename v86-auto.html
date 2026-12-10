@@ -365,7 +365,7 @@ const v86Requested=(location.search.match(/(?:[?&])theme=(light|dark)(?:&|$)/)||
 const v86Mode=v86Requested||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
 if(!/<html\b[^>]*>/i.test(labeled))throw Error('v86 html root missing');
 labeled=labeled.replace(/<html\b([^>]*)>/i,(m,attrs)=>'<html'+attrs+' data-v86-theme="'+v86Mode+'">');
-p.js+="<script id=\"v86-theme-listener\">(function(){if(/[?&]theme=(light|dark)(?:&|$)/.test(location.search))return;const q=matchMedia(\"(prefers-color-scheme: dark)\");const sync=()=>document.documentElement.dataset.v86Theme=q.matches?\"dark\":\"light\";if(q.addEventListener)q.addEventListener(\"change\",sync);else q.addListener(sync);})();</script>";
+p.js+="<script id=\"v86-theme-listener\">(function(){if(/[?&]theme=(light|dark)(?:&|$)/.test(location.search))return;const q=matchMedia(\"(prefers-color-scheme: dark)\");const sync=()=>document.documentElement.dataset.v86Theme=q.matches?\"dark\":\"light\";if(q.addEventListener)q.addEventListener(\"change\",sync);else q.addListener(sync);})();<\/script>";
 
 const next=labeled.replace('</style><header>','</style>'+p.css+p.markup+'<div id="v9-records" hidden><header>').replace('</footer><script>const D=','</footer></div><script>const D=').replace('<\/script></html>','<\/script>'+p.js+'</html>').replace('<title>심의의 연결고리</title>','<title>심의인가 검열인가?</title>');document.open();document.write(next);document.close()}catch(e){document.getElementById('load-status').textContent='화면을 불러오지 못했습니다. 기존 기록 보기(index.html)를 이용해 주세요.';const a=document.createElement('a');a.href='./index.html';a.textContent='기존 기록 보기';document.body.append(a)}})();
 </script></body></html>
