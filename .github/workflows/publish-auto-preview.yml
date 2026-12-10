@@ -31,6 +31,10 @@ jobs:
           git show FETCH_HEAD:v83-auto.html > v83-auto.html
           git show FETCH_HEAD:v83-copy-review.html > v83-copy-review.html
           test -s v83-copy-review.html
+          git show FETCH_HEAD:v83-visual-review.html > v83-visual-review.html
+          test -s v83-visual-review.html
+          python -c "from pathlib import Path; s=Path('v83-visual-review.html').read_text(); Path('/tmp/v83-visual-review.js').write_text(s.split('<script>',1)[1].rsplit('</script>',1)[0])"
+          node --check /tmp/v83-visual-review.js
           # Publish wording review with strict provenance labels and inline numbers.
           test -s v83-auto.html
           test -s v82-auto.html
