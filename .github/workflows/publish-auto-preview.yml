@@ -36,6 +36,10 @@ jobs:
           test -s v85-auto.html
           python -c "from pathlib import Path; s=Path('v85-auto.html').read_text(); Path('/tmp/v85-auto.js').write_text(s.split('<script>',1)[1].rsplit('</script>',1)[0])"
           node --check /tmp/v85-auto.js
+          git show FETCH_HEAD:v86-auto.html > v86-auto.html
+          test -s v86-auto.html
+          python -c "from pathlib import Path; s=Path('v86-auto.html').read_text(); Path('/tmp/v86-auto.js').write_text(s.split('<script>',1)[1].rsplit('</script>',1)[0])"
+          node --check /tmp/v86-auto.js
           # Keep the presentation's v83 public link current, while retaining its original version.
           cp v84-auto.html v83-auto.html
           cmp v84-auto.html v83-auto.html
