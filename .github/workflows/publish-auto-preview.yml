@@ -29,6 +29,13 @@ jobs:
           git show FETCH_HEAD:originals/broadcast-images/2023-10-03-mbc-fukushima-captioned.webp > originals/broadcast-images/2023-10-03-mbc-fukushima-captioned.webp
           git show FETCH_HEAD:v82-auto.html > v82-auto.html
           git show FETCH_HEAD:v83-auto.html > v83-auto.html
+          cp v83-auto.html v83-auto-before-cleanup.html
+          git show FETCH_HEAD:v84-auto.html > v84-auto.html
+          test -s v84-auto.html
+          # Keep the presentation's v83 public link current, while retaining its original version.
+          cp v84-auto.html v83-auto.html
+          cmp v84-auto.html v83-auto.html
+          test -s v83-auto-before-cleanup.html
           git show FETCH_HEAD:v83-copy-review.html > v83-copy-review.html
           test -s v83-copy-review.html
           git show FETCH_HEAD:v83-visual-review.html > v83-visual-review.html
