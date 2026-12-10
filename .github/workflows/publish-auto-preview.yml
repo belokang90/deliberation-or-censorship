@@ -32,6 +32,10 @@ jobs:
           cp v83-auto.html v83-auto-before-cleanup.html
           git show FETCH_HEAD:v84-auto.html > v84-auto.html
           test -s v84-auto.html
+          git show FETCH_HEAD:v85-auto.html > v85-auto.html
+          test -s v85-auto.html
+          python -c "from pathlib import Path; s=Path('v85-auto.html').read_text(); Path('/tmp/v85-auto.js').write_text(s.split('<script>',1)[1].rsplit('</script>',1)[0])"
+          node --check /tmp/v85-auto.js
           # Keep the presentation's v83 public link current, while retaining its original version.
           cp v84-auto.html v83-auto.html
           cmp v84-auto.html v83-auto.html
