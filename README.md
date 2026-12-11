@@ -45,7 +45,7 @@ PC와 스마트폰에서 위 웹사이트 링크를 열면 됩니다. GitHub 계
 | `broadcast-audit.html` | 방송 원본 확인 기록 |
 | [`analysis/`](analysis/README.md) | 분석 코드와 원자료 재분석 결과 |
 | [`originals/`](originals/README.md) · [`archive/`](archive/README.md) | 공개 원자료 |
-| [`history/`](history/README.md) | 이전 웹 버전 87개 |
+| [`history/`](history/README.md) | 이전 웹 버전 88개 |
 | `versions/` | 웹 실행에 필요한 데이터와 검증 기록 |
 | `transfer/` | 기존 HTML 복구용 분할 파일 |
 | `docs/` | 기획·개발·검증 안내 |
