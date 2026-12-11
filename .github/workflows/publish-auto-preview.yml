@@ -4,7 +4,7 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/publish-auto-preview.yml'
-      - 'complete.html'
+      - 'final.html'
       - 'history/**'
       - 'versions/**'
       - 'originals/**'
@@ -26,8 +26,8 @@ jobs:
           ref: main
       - name: Publish approved complete page and historical URLs
         run: |
-          test -s complete.html
-          test "$(git hash-object complete.html)" = "50c2d235c8228e9a564185e521a8220c27911436"
+          test -s final.html
+          test "$(git hash-object final.html)" = "50c2d235c8228e9a564185e521a8220c27911436"
           python - <<'PY'
           from pathlib import Path
           from html.parser import HTMLParser
@@ -38,7 +38,7 @@ jobs:
               def handle_endtag(self, tag):
                   if tag == 'script':
                       self.ends.append(tag)
-          s = Path('complete.html').read_text()
+          s = Path('final.html').read_text()
           p = P()
           p.feed(s)
           assert len(p.ends) == 1, p.ends
@@ -49,8 +49,11 @@ jobs:
           for page in history/v*.html; do
             cp "$page" "$(basename "$page")"
           done
-          cp complete.html v93-auto.html
-          cmp complete.html v93-auto.html
+          cp history/v93-auto.html v93-auto-before-final.html
+          cp final.html complete.html
+          cmp final.html complete.html
+          cp final.html v93-auto.html
+          cmp final.html v93-auto.html
           # Keep the previously published v83 presentation alias and exact original.
           cp history/v83-auto.html v83-auto-before-cleanup.html
           cp history/v84-auto.html v83-auto.html
@@ -66,7 +69,7 @@ jobs:
           from pathlib import Path
           import json
           for page in Path('history').glob('v*.html'):
-              name = 'v83-auto-before-cleanup.html' if page.name == 'v83-auto.html' else page.name
+              name = {'v83-auto.html': 'v83-auto-before-cleanup.html', 'v93-auto.html': 'v93-auto-before-final.html'}.get(page.name, page.name)
               target = json.dumps('../' + name)
               page.write_text('<!doctype html><meta charset="utf-8"><title>Version history</title><script>location.replace(' + target + ' + location.search + location.hash)</script><a href="../' + name + '">Open historical version</a>', encoding='utf-8')
           PY
