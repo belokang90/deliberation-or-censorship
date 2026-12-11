@@ -27,7 +27,7 @@ jobs:
       - name: Publish approved complete page and historical URLs
         run: |
           test -s complete.html
-          test "$(git hash-object complete.html)" = "41c9219aa14907604424548c28a49a95afe890cc"
+          test "$(git hash-object complete.html)" = "50c2d235c8228e9a564185e521a8220c27911436"
           python - <<'PY'
           from pathlib import Path
           from html.parser import HTMLParser
