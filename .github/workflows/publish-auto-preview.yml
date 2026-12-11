@@ -27,7 +27,7 @@ jobs:
       - name: Publish approved complete page and historical URLs
         run: |
           test -s complete.html
-          test "$(git hash-object complete.html)" = "4e3236b698c051b81ed1cb28331fc5f844ee80b2"
+          test "$(git hash-object complete.html)" = "21df10ee8ecd85f5fed4b3c385706a983adcc12c"
           python - <<'PY'
           from pathlib import Path
           from html.parser import HTMLParser
@@ -56,6 +56,7 @@ jobs:
           cp history/v84-auto.html v83-auto.html
           cmp history/v84-auto.html v83-auto.html
           test "$(git hash-object originals/broadcast-images/2023-10-03-mbc-fukushima-captioned.webp)" = "4a60c0a49c8a5b46a698ed3872c362e8e9271649"
+          test "$(git hash-object originals/broadcast-images/2024-02-16-kaist-yonhap.png)" = "c39fdbbf408a1c730e8fdc581ad6850e560cac1b"
           test -s index.html
           test -s versions/v9.html
           test -s versions/v29-patch.json
