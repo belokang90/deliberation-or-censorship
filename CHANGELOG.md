@@ -2,6 +2,10 @@
 
 자세한 버전은 [history](history/README.md)와 [GitHub 커밋 기록](https://github.com/belokang90/deliberation-or-censorship/commits/main/)에서 확인할 수 있습니다.
 
+## 2026-12-14
+
+- 상세페이지와 목차 제목의 물음표를 메인과 같은 고딕체로 통일했습니다. 기존 완성본은 history/v96.html에 보관했습니다.
+
 ## 2026-12-11
 
 - 메인 제목의 물음표에 2안 고딕체를 적용하고 기존 완성본을 history/v95.html에 보관했습니다.
