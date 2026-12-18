@@ -1,0 +1,661 @@
+{
+  "source": {
+    "title": "류희림 재임기간 방송 법정제재 처분 중 불복소송 30건(패소)에 대한 소송비용",
+    "received_date": "2026-12-18",
+    "document_date": "자료 자체에 작성일 미기재",
+    "cost_scope": "원자료 소송 비용(원); 지급 완료·예정 구분 미기재",
+    "result_scope": "원자료 패소 표기; 판결 주문·확정 여부를 별도로 확인하지 않음"
+  },
+  "summary": {
+    "case_count": 30,
+    "total_cost_krw": 384223707,
+    "reported_cases_with_appeal_docket": 15,
+    "new_docket_numbers": 16,
+    "known_distinct_dockets": 45,
+    "first_instance_judgment_originals_missing": 2
+  },
+  "rows": [
+    {
+      "row": 1,
+      "broadcaster": "㈜문화방송",
+      "program": "김종배의 시선집중 (2022.3.7.월,07:05~08:30)",
+      "decision_id": "2023-21-0151",
+      "disposition_date": "2023.12.20.",
+      "reported_result": "패소",
+      "reported_docket": "2025누5796",
+      "cost_krw": 14300000,
+      "case_id": "2023-21-0151",
+      "existing_dockets": [
+        "2024구합54409"
+      ],
+      "updated_dockets": [
+        "2024구합54409",
+        "2025누5796"
+      ],
+      "match_note": "의결번호 일치",
+      "judgment_document_status": "기존 원문 연결 유지",
+      "reported_docket_document_status": "원문 미확보",
+      "payment_status": "자료에 지급 구분 미기재"
+    },
+    {
+      "row": 2,
+      "broadcaster": "㈜문화방송",
+      "program": "MBC 뉴스데스크 (2022.11.10.목,2022.11.16.수,2022.11.18.금,2022.11.21.월,2022.11.22.화,2022.11.23.수19:40~21:00)",
+      "decision_id": "2023-22-0166",
+      "disposition_date": "2024.01.04.",
+      "reported_result": "패소",
+      "reported_docket": "2025누5802",
+      "cost_krw": 23308459,
+      "case_id": "2023-22-0166",
+      "existing_dockets": [
+        "2024구합54829",
+        "2025누5802"
+      ],
+      "updated_dockets": [
+        "2024구합54829",
+        "2025누5802"
+      ],
+      "match_note": "의결번호 일치",
+      "judgment_document_status": "기존 원문 연결 유지",
+      "reported_docket_document_status": "기존 확인",
+      "payment_status": "자료에 지급 구분 미기재"
+    },
+    {
+      "row": 3,
+      "broadcaster": "한국방송공사",
+      "program": "코로나19 통합뉴스룸  KBS 뉴스 9 (2022.3.7.월,21:00~22:00)",
+      "decision_id": "2023-23-0181",
+      "disposition_date": "2024.01.09.",
+      "reported_result": "패소",
+      "reported_docket": "2024구합56887",
+      "cost_krw": 14300000,
+      "case_id": "2023-23-0181",
+      "existing_dockets": [
+        "2024구합56887"
+      ],
+      "updated_dockets": [
+        "2024구합56887"
+      ],
+      "match_note": "의결번호 일치",
+      "judgment_document_status": "기존 원문 연결 유지",
+      "reported_docket_document_status": "기존 확인",
+      "payment_status": "자료에 지급 구분 미기재"
+    },
+    {
+      "row": 4,
+      "broadcaster": "㈜문화방송",
+      "program": "MBC 뉴스데스크 (2022.3.7.월,19:40~21:00)",
+      "decision_id": "2023-23-0182",
+      "disposition_date": "2024.01.09.",
+      "reported_result": "패소",
+      "reported_docket": "2025누7007",
+      "cost_krw": 23309019,
+      "case_id": "2023-23-0182",
+      "existing_dockets": [
+        "2024구합56283"
+      ],
+      "updated_dockets": [
+        "2024구합56283",
+        "2025누7007"
+      ],
+      "match_note": "의결번호 일치",
+      "judgment_document_status": "기존 원문 연결 유지",
+      "reported_docket_document_status": "원문 미확보",
+      "payment_status": "자료에 지급 구분 미기재"
+    },
+    {
+      "row": 5,
+      "broadcaster": "㈜문화방송",
+      "program": "PD수첩 (2022.3.8.화,22:30~23:30)",
+      "decision_id": "2023-23-0183",
+      "disposition_date": "2024.01.09.",
+      "reported_result": "패소",
+      "reported_docket": "2024누65319",
+      "cost_krw": 19800000,
+      "case_id": "2023-23-0183",
+      "existing_dockets": [
+        "2024구합56245"
+      ],
+      "updated_dockets": [
+        "2024구합56245",
+        "2024누65319"
+      ],
+      "match_note": "의결번호 일치",
+      "judgment_document_status": "기존 원문 연결 유지",
+      "reported_docket_document_status": "원문 미확보",
+      "payment_status": "자료에 지급 구분 미기재"
+    },
+    {
+      "row": 6,
+      "broadcaster": "제이티비씨 주식회사",
+      "program": "JTBC뉴스룸 (2022.2.21.월,19:00~20:00 2022.2.28.월,19:30~21:00)",
+      "decision_id": "2023-23-0187",
+      "disposition_date": "2024.01.09.",
+      "reported_result": "패소",
+      "reported_docket": "2024구합56269",
+      "cost_krw": 14300000,
+      "case_id": "2023-23-0187",
+      "existing_dockets": [
+        "2024구합56269"
+      ],
+      "updated_dockets": [
+        "2024구합56269"
+      ],
+      "match_note": "의결번호 일치",
+      "judgment_document_status": "기존 원문 연결 유지",
+      "reported_docket_document_status": "기존 확인",
+      "payment_status": "자료에 지급 구분 미기재"
+    },
+    {
+      "row": 7,
+      "broadcaster": "제이티비씨 주식회사",
+      "program": "JTBC 뉴스룸 (2022.3.7.월,19:30~21:00)",
+      "decision_id": "2023-23-0188",
+      "disposition_date": "2024.01.09.",
+      "reported_result": "패소",
+      "reported_docket": "2025누7357",
+      "cost_krw": 14300000,
+      "case_id": "2023-23-0188",
+      "existing_dockets": [
+        "2024구합56276"
+      ],
+      "updated_dockets": [
+        "2024구합56276",
+        "2025누7357"
+      ],
+      "match_note": "의결번호 일치",
+      "judgment_document_status": "기존 원문 연결 유지",
+      "reported_docket_document_status": "원문 미확보",
+      "payment_status": "자료에 지급 구분 미기재"
+    },
+    {
+      "row": 8,
+      "broadcaster": "㈜와이티엔",
+      "program": "뉴스가 있는 저녁 (2022.3.7.월,19:00~20:30)",
+      "decision_id": "2023-23-0189",
+      "disposition_date": "2024.01.09.",
+      "reported_result": "패소",
+      "reported_docket": "2025누7048",
+      "cost_krw": 14300000,
+      "case_id": "2023-23-0189",
+      "existing_dockets": [
+        "2024구합56870"
+      ],
+      "updated_dockets": [
+        "2024구합56870",
+        "2025누7048"
+      ],
+      "match_note": "의결번호 일치",
+      "judgment_document_status": "기존 원문 연결 유지",
+      "reported_docket_document_status": "원문 미확보",
+      "payment_status": "자료에 지급 구분 미기재"
+    },
+    {
+      "row": 9,
+      "broadcaster": "㈜문화방송",
+      "program": "신장식의 뉴스하이킥 (2023.12.13.수,18:05~20:00)",
+      "decision_id": "2023-총선-02-0005",
+      "disposition_date": "2024.01.30.",
+      "reported_result": "패소",
+      "reported_docket": "2025누7146",
+      "cost_krw": 18910908,
+      "case_id": "2023-총선-02-0005",
+      "existing_dockets": [
+        "2024구합60473"
+      ],
+      "updated_dockets": [
+        "2024구합60473",
+        "2025누7146"
+      ],
+      "match_note": "의결번호 일치",
+      "judgment_document_status": "기존 원문 연결 유지",
+      "reported_docket_document_status": "원문 미확보",
+      "payment_status": "자료에 지급 구분 미기재"
+    },
+    {
+      "row": 10,
+      "broadcaster": "㈜문화방송",
+      "program": "신장식의 뉴스하이킥 (2023.12.20.수,2023.12.21.목,2023.12.22.금,2023.12.25.월,2023.12.26.화,18:05-20:00)",
+      "decision_id": "2023-총선-02-0012",
+      "disposition_date": "2024.02.16.",
+      "reported_result": "패소",
+      "reported_docket": "2025누7201",
+      "cost_krw": 18917520,
+      "case_id": "2024-총선-03-0012",
+      "existing_dockets": [
+        "2024구합62578"
+      ],
+      "updated_dockets": [
+        "2024구합62578",
+        "2025누7201"
+      ],
+      "match_note": "자료 의결번호와 기존 의결번호 상이; 방송사·프로그램·방송일 일치로 연결, 두 번호 보존",
+      "judgment_document_status": "기존 원문 연결 유지",
+      "reported_docket_document_status": "원문 미확보",
+      "payment_status": "자료에 지급 구분 미기재"
+    },
+    {
+      "row": 11,
+      "broadcaster": "㈜문화방송",
+      "program": "신장식의 뉴스하이킥 (2023.12.27.수,18:05~20:00)",
+      "decision_id": "2023-총선-02-0013",
+      "disposition_date": "2024.02.16.",
+      "reported_result": "패소",
+      "reported_docket": "2025누7013",
+      "cost_krw": 18911355,
+      "case_id": "2024-총선-03-0013",
+      "existing_dockets": [
+        "2024구합62615"
+      ],
+      "updated_dockets": [
+        "2024구합62615",
+        "2025누7013"
+      ],
+      "match_note": "자료 의결번호와 기존 의결번호 상이; 방송사·프로그램·방송일 일치로 연결, 두 번호 보존",
+      "judgment_document_status": "기존 원문 연결 유지",
+      "reported_docket_document_status": "원문 미확보",
+      "payment_status": "자료에 지급 구분 미기재"
+    },
+    {
+      "row": 12,
+      "broadcaster": "㈜문화방송",
+      "program": "신장식의 뉴스하이킥 (2024.01.05.금,18:05~20:00)",
+      "decision_id": "2024-총선-04-0026",
+      "disposition_date": "2024.03.05.",
+      "reported_result": "패소",
+      "reported_docket": "2024구합68293",
+      "cost_krw": 11216705,
+      "case_id": "2024-총선-04-0026",
+      "existing_dockets": [
+        "2024구합68293"
+      ],
+      "updated_dockets": [
+        "2024구합68293"
+      ],
+      "match_note": "의결번호 일치",
+      "judgment_document_status": "기존 원문 연결 유지",
+      "reported_docket_document_status": "기존 확인",
+      "payment_status": "자료에 지급 구분 미기재"
+    },
+    {
+      "row": 13,
+      "broadcaster": "㈜문화방송",
+      "program": "신장식의 뉴스하이킥 (2024.01.08.월,18:05~20:00)",
+      "decision_id": "2024-총선-04-0027",
+      "disposition_date": "2024.03.05.",
+      "reported_result": "패소",
+      "reported_docket": "2025누7001",
+      "cost_krw": 15619637,
+      "case_id": "2024-총선-04-0027",
+      "existing_dockets": [
+        "2024구합68330"
+      ],
+      "updated_dockets": [
+        "2024구합68330",
+        "2025누7001"
+      ],
+      "match_note": "의결번호 일치",
+      "judgment_document_status": "기존 원문 연결 유지",
+      "reported_docket_document_status": "원문 미확보",
+      "payment_status": "자료에 지급 구분 미기재"
+    },
+    {
+      "row": 14,
+      "broadcaster": "㈜문화방송",
+      "program": "신장식의 뉴스하이킥 (2024.01.09.화,18:05~20:00)",
+      "decision_id": "2024-총선-04-0028",
+      "disposition_date": "2024.03.05.",
+      "reported_result": "패소",
+      "reported_docket": "2025누6773",
+      "cost_krw": 6600000,
+      "case_id": "2024-총선-04-0028",
+      "existing_dockets": [
+        "2024구합68347"
+      ],
+      "updated_dockets": [
+        "2024구합68347",
+        "2025누6773"
+      ],
+      "match_note": "의결번호 일치",
+      "judgment_document_status": "기존 원문 연결 유지",
+      "reported_docket_document_status": "원문 미확보",
+      "payment_status": "자료에 지급 구분 미기재"
+    },
+    {
+      "row": 15,
+      "broadcaster": "㈜문화방송",
+      "program": "신장식의 뉴스하이킥 (2024.01.11.목,18:05~20:00)",
+      "decision_id": "2024-총선-05-0036",
+      "disposition_date": "2024.03.14.",
+      "reported_result": "패소",
+      "reported_docket": "2025누7845",
+      "cost_krw": 11216526,
+      "case_id": "2024-총선-05-0036",
+      "existing_dockets": [
+        "2024구합68354"
+      ],
+      "updated_dockets": [
+        "2024구합68354",
+        "2025누7845"
+      ],
+      "match_note": "의결번호 일치",
+      "judgment_document_status": "기존 원문 연결 유지",
+      "reported_docket_document_status": "원문 미확보",
+      "payment_status": "자료에 지급 구분 미기재"
+    },
+    {
+      "row": 16,
+      "broadcaster": "(재)기독교방송",
+      "program": "박재홍의 한판 승부 (2024.01.16.화,18:00~19:30)",
+      "decision_id": "2024-총선-05-0038",
+      "disposition_date": "2024.03.19.",
+      "reported_result": "패소",
+      "reported_docket": "2024구합68392",
+      "cost_krw": 11214242,
+      "case_id": "2024-총선-05-0038",
+      "existing_dockets": [],
+      "updated_dockets": [
+        "2024구합68392"
+      ],
+      "match_note": "의결번호 일치",
+      "judgment_document_status": "원문 미확보",
+      "reported_docket_document_status": "원문 미확보",
+      "payment_status": "자료에 지급 구분 미기재"
+    },
+    {
+      "row": 17,
+      "broadcaster": "㈜문화방송",
+      "program": "MBC 뉴스데스크 (2023.10.3.화,19:30~20:00)",
+      "decision_id": "2024-05-0019",
+      "disposition_date": "2024.04.11.",
+      "reported_result": "패소",
+      "reported_docket": "2024구합70401",
+      "cost_krw": 11213574,
+      "case_id": "2024-05-0019",
+      "existing_dockets": [
+        "2024구합70401"
+      ],
+      "updated_dockets": [
+        "2024구합70401"
+      ],
+      "match_note": "의결번호 일치",
+      "judgment_document_status": "기존 원문 연결 유지",
+      "reported_docket_document_status": "기존 확인",
+      "payment_status": "자료에 지급 구분 미기재"
+    },
+    {
+      "row": 18,
+      "broadcaster": "㈜문화방송",
+      "program": "신장식의 뉴스하이킥 (2023.02.13.월,18:05~20:00)",
+      "decision_id": "2024-05-0020",
+      "disposition_date": "2024.04.11.",
+      "reported_result": "패소",
+      "reported_docket": "2025누7553",
+      "cost_krw": 6600000,
+      "case_id": "2024-05-0020",
+      "existing_dockets": [
+        "2024구합70302"
+      ],
+      "updated_dockets": [
+        "2024구합70302",
+        "2025누7553"
+      ],
+      "match_note": "의결번호 일치",
+      "judgment_document_status": "기존 원문 연결 유지",
+      "reported_docket_document_status": "원문 미확보",
+      "payment_status": "자료에 지급 구분 미기재"
+    },
+    {
+      "row": 19,
+      "broadcaster": "울산문화방송㈜",
+      "program": "MBC뉴스데스크 울산 (2024.1.18.목,20:20∼20:35)",
+      "decision_id": "2024-총선-08-0056",
+      "disposition_date": "2024.04.22.",
+      "reported_result": "패소",
+      "reported_docket": "2025누7170",
+      "cost_krw": 6600000,
+      "case_id": "2024-총선-08-0056",
+      "existing_dockets": [
+        "2024구합71466"
+      ],
+      "updated_dockets": [
+        "2024구합71466",
+        "2025누7170"
+      ],
+      "match_note": "의결번호 일치",
+      "judgment_document_status": "기존 원문 연결 유지",
+      "reported_docket_document_status": "원문 미확보",
+      "payment_status": "자료에 지급 구분 미기재"
+    },
+    {
+      "row": 20,
+      "broadcaster": "㈜문화방송",
+      "program": "김종배의 시선집중 (2024.01.15.월,2024.01.17.수,2024.01.18.목,07:05~08:30)",
+      "decision_id": "2024-총선-08-0057",
+      "disposition_date": "2024.04.22.",
+      "reported_result": "패소",
+      "reported_docket": "2024구합71343",
+      "cost_krw": 11210392,
+      "case_id": "2024-총선-08-0057",
+      "existing_dockets": [
+        "2024구합71343"
+      ],
+      "updated_dockets": [
+        "2024구합71343"
+      ],
+      "match_note": "의결번호 일치",
+      "judgment_document_status": "기존 원문 연결 유지",
+      "reported_docket_document_status": "기존 확인",
+      "payment_status": "자료에 지급 구분 미기재"
+    },
+    {
+      "row": 21,
+      "broadcaster": "㈜와이티엔 라디오",
+      "program": "뉴스킹 박지훈입니다 (2024.1.22.월,07:15-09:00)",
+      "decision_id": "2024-총선-08-0059",
+      "disposition_date": "2024.04.22.",
+      "reported_result": "패소",
+      "reported_docket": "2024구합72063",
+      "cost_krw": 6600000,
+      "case_id": "2024-총선-08-0059",
+      "existing_dockets": [
+        "2024구합72063"
+      ],
+      "updated_dockets": [
+        "2024구합72063"
+      ],
+      "match_note": "의결번호 일치",
+      "judgment_document_status": "기존 원문 연결 유지",
+      "reported_docket_document_status": "기존 확인",
+      "payment_status": "자료에 지급 구분 미기재"
+    },
+    {
+      "row": 22,
+      "broadcaster": "㈜문화방송",
+      "program": "신장식의 뉴스하이킥 (2024.01.17.수,18:05~20:00)",
+      "decision_id": "2024-총선-09-0064",
+      "disposition_date": "2024.04.24.",
+      "reported_result": "패소",
+      "reported_docket": "2024구합71398",
+      "cost_krw": 11216517,
+      "case_id": "2024-총선-09-0064",
+      "existing_dockets": [],
+      "updated_dockets": [
+        "2024구합71398"
+      ],
+      "match_note": "의결번호 일치",
+      "judgment_document_status": "원문 미확보",
+      "reported_docket_document_status": "원문 미확보",
+      "payment_status": "자료에 지급 구분 미기재"
+    },
+    {
+      "row": 23,
+      "broadcaster": "(재)가톨릭 평화방송",
+      "program": "김혜영의 뉴스공감 (2024.01.30.화,18:05~19:00)",
+      "decision_id": "2024-총선-09-0067",
+      "disposition_date": "2024.04.24.",
+      "reported_result": "패소",
+      "reported_docket": "2024구합72643",
+      "cost_krw": 6600000,
+      "case_id": "2024-총선-09-0067",
+      "existing_dockets": [
+        "2024구합72643"
+      ],
+      "updated_dockets": [
+        "2024구합72643"
+      ],
+      "match_note": "의결번호 일치",
+      "judgment_document_status": "기존 원문 연결 유지",
+      "reported_docket_document_status": "기존 확인",
+      "payment_status": "자료에 지급 구분 미기재"
+    },
+    {
+      "row": 24,
+      "broadcaster": "(재)기독교방송",
+      "program": "박재홍의 한판 승부 (2024.1.17.수,18:00-19:30)",
+      "decision_id": "2024-총선-07-0046",
+      "disposition_date": "2024.04.24.",
+      "reported_result": "패소",
+      "reported_docket": "2025누7326",
+      "cost_krw": 15608691,
+      "case_id": "2024-총선-07-0046",
+      "existing_dockets": [
+        "2024구합71459"
+      ],
+      "updated_dockets": [
+        "2024구합71459",
+        "2025누7326"
+      ],
+      "match_note": "의결번호 일치",
+      "judgment_document_status": "기존 원문 연결 유지",
+      "reported_docket_document_status": "원문 미확보",
+      "payment_status": "자료에 지급 구분 미기재"
+    },
+    {
+      "row": 25,
+      "broadcaster": "대전문화방송㈜",
+      "program": "MBC 뉴스데스크 대전 (2024.1.31.수,2024.2.1.목,20:45~21:00)",
+      "decision_id": "2024-총선-09-0063",
+      "disposition_date": "2024.04.26.",
+      "reported_result": "패소",
+      "reported_docket": "2024구합72711",
+      "cost_krw": 11216690,
+      "case_id": "2024-총선-09-0063",
+      "existing_dockets": [
+        "2024구합72711"
+      ],
+      "updated_dockets": [
+        "2024구합72711"
+      ],
+      "match_note": "의결번호 일치",
+      "judgment_document_status": "기존 원문 연결 유지",
+      "reported_docket_document_status": "기존 확인",
+      "payment_status": "자료에 지급 구분 미기재"
+    },
+    {
+      "row": 26,
+      "broadcaster": "㈜문화방송",
+      "program": "김종배의 시선집중 (2024.01.29.월,07:05~08:30)",
+      "decision_id": "2024-총선-10-0073",
+      "disposition_date": "2024.04.26.",
+      "reported_result": "패소",
+      "reported_docket": "2024구합72650",
+      "cost_krw": 11216519,
+      "case_id": "2024-총선-10-0073",
+      "existing_dockets": [
+        "2024구합72650"
+      ],
+      "updated_dockets": [
+        "2024구합72650"
+      ],
+      "match_note": "의결번호 일치",
+      "judgment_document_status": "기존 원문 연결 유지",
+      "reported_docket_document_status": "기존 확인",
+      "payment_status": "자료에 지급 구분 미기재"
+    },
+    {
+      "row": 27,
+      "broadcaster": "㈜문화방송",
+      "program": "MBC 뉴스데스크 (2024.2.20.화,2024.2.27.화,2024.2.29.목19:40-21:00)",
+      "decision_id": "2024-총선-10-0072",
+      "disposition_date": "2024.04.26.",
+      "reported_result": "패소",
+      "reported_docket": "2024구합72827",
+      "cost_krw": 11208506,
+      "case_id": "2024-총선-10-0072",
+      "existing_dockets": [
+        "2024구합72827"
+      ],
+      "updated_dockets": [
+        "2024구합72827"
+      ],
+      "match_note": "의결번호 일치",
+      "judgment_document_status": "기존 원문 연결 유지",
+      "reported_docket_document_status": "기존 확인",
+      "payment_status": "자료에 지급 구분 미기재"
+    },
+    {
+      "row": 28,
+      "broadcaster": "(재)기독교방송",
+      "program": "김현정의 뉴스쇼 (2024.1.31.수,07:05~08:30, 2024.2.1.목,07:05~08:30)",
+      "decision_id": "2024-총선-12-0095",
+      "disposition_date": "2024.05.02.",
+      "reported_result": "패소",
+      "reported_docket": "2024구합72537",
+      "cost_krw": 11208447,
+      "case_id": "2024-총선-12-0095",
+      "existing_dockets": [
+        "2024구합72537"
+      ],
+      "updated_dockets": [
+        "2024구합72537"
+      ],
+      "match_note": "의결번호 일치",
+      "judgment_document_status": "기존 원문 연결 유지",
+      "reported_docket_document_status": "기존 확인",
+      "payment_status": "자료에 지급 구분 미기재"
+    },
+    {
+      "row": 29,
+      "broadcaster": "(재)기독교방송",
+      "program": "김현정의 뉴스쇼 (2024.2.2.금,07:20~09:00)",
+      "decision_id": "2024-총선-13-0106",
+      "disposition_date": "2024.05.02.",
+      "reported_result": "패소",
+      "reported_docket": "2024구합72544",
+      "cost_krw": 6600000,
+      "case_id": "2024-총선-13-0106",
+      "existing_dockets": [
+        "2024구합72544"
+      ],
+      "updated_dockets": [
+        "2024구합72544"
+      ],
+      "match_note": "의결번호 일치",
+      "judgment_document_status": "기존 원문 연결 유지",
+      "reported_docket_document_status": "기존 확인",
+      "payment_status": "자료에 지급 구분 미기재"
+    },
+    {
+      "row": 30,
+      "broadcaster": "㈜문화방송",
+      "program": "12 MBC 뉴스, MBC 뉴스데스크 (2022.9.22.목12:00-12:20,2022.9.22.목19:40-21:00,  2022.9.23.금 19:40-21:00)",
+      "decision_id": "2024-08-0034",
+      "disposition_date": "2024.06.11.",
+      "reported_result": "패소",
+      "reported_docket": "2024구합78061",
+      "cost_krw": 6600000,
+      "case_id": "2024-08-0034",
+      "existing_dockets": [
+        "2024구합78061"
+      ],
+      "updated_dockets": [
+        "2024구합78061"
+      ],
+      "match_note": "의결번호 일치",
+      "judgment_document_status": "기존 원문 연결 유지",
+      "reported_docket_document_status": "기존 확인",
+      "payment_status": "자료에 지급 구분 미기재"
+    }
+  ]
+}

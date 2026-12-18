@@ -403,5 +403,76 @@ p.css+="<style id=\"v95-chilling-touch\">#v10-shell .v26-term[data-pinned=\"true
 // v97: use the approved main-title question mark font for all headings, including dynamically rendered detail headings.
 p.css+="<style id=\"v97-heading-question-style\">#v10-shell :is(h1,h2,h3,h4,h5,h6) .v97-questionmark{display:inline-block;letter-spacing:normal;margin-left:.065em;color:inherit;font-family:Arial,\"Malgun Gothic\",\"Noto Sans KR\",sans-serif;font-weight:700;font-style:normal;vertical-align:baseline;white-space:nowrap}</style>";
 p.js+="<script id=\"v97-heading-question-script\">(()=>{const shell=document.getElementById('v10-shell');if(!shell)return;const selector='h1,h2,h3,h4,h5,h6';function format(h){const walker=document.createTreeWalker(h,4);const nodes=[];for(let n=walker.nextNode();n;n=walker.nextNode()){if(/[?？]/.test(n.nodeValue)&&!n.parentElement.closest('.v63-questionmark,.v97-questionmark,script,style'))nodes.push(n)}for(const n of nodes){const fragment=document.createDocumentFragment();for(const part of n.nodeValue.split(/([?？])/)){if(!part)continue;if(part==='?'||part==='？'){const span=document.createElement('span');span.className='v97-questionmark';span.textContent='?';fragment.append(span)}else fragment.append(document.createTextNode(part))}n.replaceWith(fragment)}}function scan(root){if(root.nodeType!==1)return;if(root.matches(selector))format(root);root.querySelectorAll(selector).forEach(format)}scan(shell);new MutationObserver(records=>{const headings=new Set();for(const r of records){const el=r.target.nodeType===1?r.target:r.target.parentElement;const h=el&&el.closest(selector);if(h&&shell.contains(h))headings.add(h);for(const n of r.addedNodes)if(n.nodeType===1)scan(n)}headings.forEach(format)}).observe(shell,{subtree:true,childList:true,characterData:true})})();<\/script>";
+
+// 2026-12-18: reconcile the 30 sanctions with the newly received case-by-case cost document.
+// Keep the original decision IDs and all existing judgment evidence; distinguish docket confirmation from PDF acquisition.
+const litigationResponse=await fetch('./versions/litigation-costs-20261218.json');
+if(!litigationResponse.ok)throw Error('litigation update HTTP '+litigationResponse.status);
+const litigation=await litigationResponse.json(), litRows=litigation.rows;
+if(litRows.length!==30||new Set(litRows.map(r=>r.case_id)).size!==30||litRows.reduce((s,r)=>s+r.cost_krw,0)!==384223707)throw Error('litigation source validation');
+(function updateLitigation(){
+ const start=labeled.indexOf('const D=')+'const D='.length,end=labeled.indexOf(';const C=D.cases',start);
+ if(start<8||end<start)throw Error('litigation case data anchor');
+ const d=JSON.parse(labeled.slice(start,end)),byId=new Map(d.cases.map(c=>[c.id,c]));
+ if(d.cases.length!==93||d.cases.filter(c=>c.b['취소 목록 구분']==='취소 목록').length!==30)throw Error('litigation scope mismatch');
+ for(const row of litRows){
+  const c=byId.get(row.case_id);
+  if(!c||c.b['취소 목록 구분']!=='취소 목록')throw Error('litigation case mismatch '+row.case_id);
+  c.litigation_20261218={source_decision_id:row.decision_id,disposition_date:row.disposition_date,reported_result:row.reported_result,reported_docket:row.reported_docket,cost_krw:row.cost_krw,payment_status:row.payment_status,reported_docket_document_status:row.reported_docket_document_status,match_note:row.match_note};
+  c.b['법원 사건번호']=row.updated_dockets.join(' / ');
+  c.court.case_number=c.b['법원 사건번호'];
+  c.court.reported_result=row.reported_result;
+  if(row.case_id==='2024-총선-09-0064'){
+   c.b['개별 소송 확인 상태']='개별 취소 근거 확인';
+   c.b['판결 근거 위치']='2026.12.18 확보 기관 자료 22번 (판결문 미확보)';
+   c.court.judgment_location=c.b['판결 근거 위치'];
+  }
+  if(row.case_id==='2024-총선-05-0038'){
+   c.b['판결 근거 위치']='미디어오늘 2025.07.31 (판결 이유 보도); 2026.12.18 확보 기관 자료 16번 (사건번호)';
+   c.court.judgment_location=c.b['판결 근거 위치'];
+   c.court.associated_urls.push({url:'https://www.mediatoday.co.kr/news/articleView.html?idxno=327880',role_in_baseline:'2025.07.31 판결 인용 보도'});
+  }
+ }
+ labeled=labeled.slice(0,start)+JSON.stringify(d).replace(/<\/script/gi,'<\\/script')+labeled.slice(end);
+ const replaceOne=(s,a,b)=>{if(s.split(a).length!==2)throw Error('litigation render anchor: '+a.slice(0,70));return s.replace(a,()=>b)};
+ const from="const url=official[n]||pdf[n];if(!url)return '';";
+ const to="const url=official[n]||pdf[n];if(!url)return '';";
+ // Existing sources are untouched. Show missing originals explicitly per docket and add verified case-level costs.
+ const linkStart=labeled.indexOf('function v53CourtLinks(c){'),linkEnd=labeled.indexOf(';function v29CourtLabel(v)',linkStart);
+ if(linkStart<0||linkEnd<0)throw Error('litigation court renderer anchor');
+ let f=labeled.slice(linkStart,linkEnd);
+ f=replaceOne(f,"const sources=(c.court?.associated_urls||[]);","const sources=(c.court?.associated_urls||[]),lit=c.litigation_20261218,missing=nums.filter(n=>!official[n]&&!pdf[n]).map(n=>'<p>'+E(n)+' · 판결문 미확보</p>').join(''),facts=lit?'<p>처분일: '+E(lit.disposition_date)+' · 기관 자료상 정부 패소</p><p>소송비용: <strong>'+E(lit.cost_krw.toLocaleString('ko-KR'))+'원</strong> · 지급 구분 미기재</p>'+(lit.source_decision_id!==c.id?'<p>기관 자료 의결번호: '+E(lit.source_decision_id)+' (기존 의결번호와 표기 상이)</p>':'')+'<p class=\"muted\">출처: 2026.12.18 확보 기관 자료 · <a href=\"./versions/litigation-costs-20261218.csv\">30건 소송비용 내역</a></p>':'';");
+ f=replaceOne(f,"<h3>판결문</h3><p>판결문 미확보</p>'+","<h3>판결문</h3>'+(missing||'<p>판결문 미확보</p>')+facts+");
+ f=replaceOne(f,"<h3>판결문</h3>'+links.join('')+'</section>'","<h3>판결문</h3>'+links.join('')+missing+facts+'</section>'");
+ labeled=labeled.slice(0,linkStart)+f+labeled.slice(linkEnd);
+ const changes=[
+ ["취소 목록 30건은 개별 판결 미확인 1건을 포함한 기존 분석 분류입니다.","2026년 12월 18일 확보한 기관 자료에서 취소 30건의 사건번호와 정부 패소 사실을 확인했습니다."],
+ ["공개된 취소 사례 30건 중 28건은 판결문으로, 1건은 언론 보도로 취소 이유를 확인했습니다. 나머지 1건은 개별 판결을 확인하지 못했습니다.","취소 30건의 사건번호를 모두 확인했습니다. 28건은 판결문, 1건은 언론 보도로 취소 이유를 확인했으며 1건은 판결 이유 미확인입니다. 새로 확인한 항소심 번호 14개는 원문 미확보 상태입니다."],
+ ["판결문 목록 보기</a></p>","판결문 목록 보기</a></p><p><a href=\"./versions/litigation-costs-20261218.csv\">30건 사건번호·처분일·소송비용 전체 내역 (2026.12.18 확보)</a></p>"]
+ ];
+ for(const [a,b] of changes){if(p.markup.includes(a))p.markup=replaceOne(p.markup,a,b);else if(p.js.includes(a))p.js=replaceOne(p.js,a,b);else throw Error('litigation narrative anchor '+a.slice(0,60))}
+})();
+p.css+='<style id="litigation-20261218-style">#litigation-cost-rows .litigation-table-wrap{overflow-x:auto}#litigation-cost-rows table{min-width:640px}#litigation-cost-rows td:last-child,#litigation-cost-rows th:last-child{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}#litigation-cost-rows td:nth-child(2),#litigation-cost-rows td:nth-child(3){white-space:nowrap}#litigation-cost-rows .litigation-amount{font-size:clamp(20px,3.5vw,32px);display:block;margin:12px 0}</style>';
+p.js+="<script id=\"litigation-20261218-script\">("+function(){
+ function mount(){
+  const box=document.getElementById('v64-costs');
+  if(!box||document.getElementById('litigation-cost-rows'))return false;
+  const rows=C.filter(c=>c.litigation_20261218).sort((a,b)=>a.litigation_20261218.disposition_date.localeCompare(b.litigation_20261218.disposition_date)||a.id.localeCompare(b.id));
+  if(rows.length!==30)throw Error('litigation display scope');
+  const sum=rows.reduce((s,c)=>s+c.litigation_20261218.cost_krw,0).toLocaleString('ko-KR');
+  const header=box.querySelector('.cost-total');
+  if(header){header.querySelector('strong').textContent='3억 8,422만 3,707원';const notes=header.querySelectorAll('small');notes[0].textContent='30건 소송비용 합계 (기관 자료)';notes[1].textContent='2026년 12월 18일 확보 · 지급 구분 미기재';}
+  const introduction=[...box.querySelectorAll('p')].find(x=>x.textContent.includes('2026년 10월 10일 공개자료 기준'));
+  if(introduction)introduction.textContent='법정제재 취소 30건 · 2026년 12월 18일 확보 자료';
+  const oldBar=box.querySelector('.cost-bar');if(oldBar)oldBar.insertAdjacentHTML('beforebegin','<h4>지급 구분별 비용 (2026년 10월 10일 보도 기준)</h4><p class="v38-note">신규 기관 자료에는 지급 완료·예정 구분이 없어 기존 보도 집계를 별도로 유지했습니다.</p>');
+  const oldSource=[...box.querySelectorAll('p')].find(x=>x.textContent.includes('원자료 전체 및 최신 금액 미확보'));if(oldSource)oldSource.innerHTML=oldSource.innerHTML.replace(' | 원자료 전체 및 최신 금액 미확보',' | 지급 구분은 당시 보도 기준');
+  const section=document.createElement('section');section.id='litigation-cost-rows';
+  section.innerHTML='<h4>제재별 소송비용</h4><strong class="litigation-amount">'+E(sum)+'원</strong><p>출처: 류희림 재임기간 방송 법정제재 처분 중 불복소송 30건(패소)에 대한 소송비용 (2026.12.18 확보). 원자료의 비용을 합산했으며 지급 완료액이나 최종 확정액만을 뜻하지 않습니다.</p><details><summary>30건 상세 내역 보기</summary><div class="litigation-table-wrap"><table><thead><tr><th>방송사 · 프로그램</th><th>처분일</th><th>기관 자료 사건번호</th><th>소송비용(원)</th></tr></thead><tbody>'+rows.map(c=>{const r=c.litigation_20261218;return '<tr><td><button type="button" class="v42-record" data-record-id="'+E(c.id)+'">'+E(B(c,'방송사')+' · '+B(c,'프로그램'))+'</button></td><td>'+E(r.disposition_date)+'</td><td>'+E(r.reported_docket)+'</td><td>'+E(r.cost_krw.toLocaleString('ko-KR'))+'</td></tr>'}).join('')+'</tbody><tfoot><tr><th colspan="3">합계 (30건)</th><td><strong>'+E(sum)+'</strong></td></tr></tfoot></table></div></details><p><a href="./versions/litigation-costs-20261218.csv">30건 전체 내역 CSV</a></p>';
+  header.insertAdjacentElement('afterend',section);
+  return true;
+ }
+ if(!mount()){const o=new MutationObserver(()=>{if(mount())o.disconnect()});o.observe(document.documentElement,{childList:true,subtree:true})}
+}.toString()+")();<\/script>";
+
 const next=labeled.replace('</style><header>','</style>'+p.css+p.markup+'<div id="v9-records" hidden><header>').replace('</footer><script>const D=','</footer></div><script>const D=').replace('<\/script></html>','<\/script>'+p.js+'</html>').replace('<title>심의의 연결고리</title>','<title>심의인가 검열인가?</title>');document.open();document.write(next);document.close()}catch(e){document.getElementById('load-status').textContent='화면을 불러오지 못했습니다. 기존 기록 보기(index.html)를 이용해 주세요.';const a=document.createElement('a');a.href='./index.html';a.textContent='기존 기록 보기';document.body.append(a)}})();
 </script></body></html>
